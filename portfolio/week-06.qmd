@@ -1,25 +1,112 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
-## Evidence wajib
+## Target map
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+Dalam koordinasi publikasi eksternal untuk kegiatan **Parade Wisuda Oktober ITB 2025**, terdapat empat pihak utama yang terlibat dalam alur pengambilan keputusan dan distribusi informasi:
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| **PIC Media Partner (Tribun Jabar)** | Memiliki kanal berita dan media sosial dengan jangkauan audiens Bandung dan Jawa Barat yang sangat relevan untuk menyebarluaskan informasi acara wisuda kepada publik luas. | Memegang kendali atas ketersediaan slot publikasi, ketentuan *rate card*, serta persetujuan skema kerja sama media partner. | *Unaware* (belum mengetahui detail agenda dan tawaran kerja sama Parade Wisuda Oktober ITB 2025). |
+| **Kasubdiv Ekstrakampus** | Bertanggung jawab menentukan daftar target media partner prioritas serta mengawasi kesesuaian kerja sama dengan kebutuhan publikasi divisi. | Memiliki kewenangan menyetujui atau menolak skema kerja sama serta alokasi anggaran publikasi (pagu maksimal Rp2.000.000). | *Problem aware* (mengetahui kebutuhan publikasi eksternal dan batas anggaran, namun menunggu hasil penjajakan dari staf). |
+| **Panitia Inti Wisuda Oktober ITB 2025** | Membutuhkan eksposur publik agar rangkaian perayaan wisuda dapat diketahui dan dihadiri oleh civitas akademika serta masyarakat umum. | Pemilik resmi identitas acara, jadwal kegiatan, serta hak penempatan logo pada atribut event (bendera, kaos, media sosial). | *Problem aware* (menyediakan materi dan paket *benefit* publikasi dalam bentuk proposal resmi). |
+| **Audiens Publik & Massa Kampus** | Sasaran akhir informasi kegiatan agar mengetahui jadwal parade dan berpartisipasi memeriahkan acara. | Menentukan tingkat atensi dan kehadiran di lapangan, namun tidak memiliki kewenangan dalam negosiasi kerja sama. | *Unaware* (belum menerima informasi resmi kegiatan). |
 
-{{< include ../includes/evidence-template.md >}}
+**Alasan memilih satu target:**
+
+Saya memilih **PIC Media Partner Tribun Jabar** sebagai target utama karena pihak ini merupakan pemegang pintu masuk (*gatekeeper*) langsung terhadap kanal distribusi berita berskala regional yang ditargetkan oleh divisi Ekstrakampus. Tanpa respons dan kejelasan syarat publikasi dari PIC Tribun Jabar, Kasubdiv maupun panitia tidak dapat mengambil keputusan alokasi anggaran maupun menyusun jadwal rilis informasi acara.
+
+## Problem/opportunity pitch dan evidence
+
+### Konteks dan *attention pitch*
+
+Pada **26 September 2025 pukul 10.03 WIB**, saya menghubungi kontak resmi **MedPar "Tribun Jabar"** melalui WhatsApp sebagai perwakilan staf divisi Ekstrakampus Parade Wisuda Oktober ITB 2025. Untuk menarik perhatian sekaligus membuktikan kredibilitas acara sejak pesan pertama, saya menyusun *attention pitch* yang memadukan konteks skala kegiatan ITB, tawaran *mutual benefit* eksposur merek di seluruh atribut fisik maupun digital acara, serta lampiran dokumen proposal resmi:
+
+> *"Selamat Pagi Tribun Jabar, perkenalkan saya Ahmad Ibrahim Alhakim (Hakim), sebagai perwakilan dari divisi Ekstrakampus Parade Wisuda Oktober ITB 2025.*
+>
+> *Parade Wisuda Oktober ITB 2025 adalah rangkaian kegiatan yang dilaksanakan untuk mengapresiasi wisudawan/i Institut Teknologi Bandung (ITB). Selain menjadi wadah untuk meresmikan kelulusan wisudawan/i, kegiatan ini merupakan suatu wadah apresiasi dari massa kampus kepada para wisudawan/i yang telah melalui perjalanan panjangnya sekaligus menjadi momen berharga yang tidak terlupakan bagi wisudawan dan seluruh civitas akademika Institut Teknologi Bandung (ITB).*
+>
+> *Sehubungan dengan pemaparan tersebut, saya bermaksud untuk menawarkan nama media untuk bekerja sama dalam bentuk media partner dengan Parade Wisuda Okt..."*
+
+**Nilai tukar (*value proposition*) yang ditawarkan:**
+- Penempatan logo **Tribun Jabar** pada seluruh atribut fisik acara (bendera parade, kaos panitia/atribut event) yang memiliki visibilitas tinggi di lingkungan kampus dan publik.
+- Publikasi dan promosi khusus akun media partner melalui unggahan *feed* Instagram dan *Instagram Story* resmi kegiatan.
+- Lampiran langsung **`Proposal Kerjasama Media Partner Parade Wisuda Oktober 2025.pdf`** (39 halaman) sebagai bukti kesiapan acara dan rincian skema kerja sama.
+
+### Artefak evidence
+
+![Tangkapan layar pesan awal attention pitch dan pengiriman proposal kerja sama kepada PIC MedPar Tribun Jabar pada 26 September 2025.](images/evidenceweek6.png){#fig-evidence-wa width="80%"}
+
+**Keterangan artefak dan kontribusi individual:**
+1. **Bukti pengiriman *pitch* dan proposal (@fig-evidence-wa):** Tangkapan layar percakapan WhatsApp tanggal 26/09/2025 pukul 10.03 WIB menunjukkan inisiatif komunikasi langsung yang saya lakukan secara mandiri sebagai staf Ekstrakampus, lengkap dengan lampiran `Proposal Kerjasama Media Partner Parade Wisuda Oktober 2025.pdf`.
+2. **Dokumen *rate card* Tribun Jabar (`.pdf`) & rekonstruksi lanjutan percakapan:** Riwayat pesan di bawah pesan pembuka terhapus dari perangkat WhatsApp, namun alur interaksi berikutnya terdokumentasi melalui file `.pdf` *rate card* yang dikirimkan oleh pihak Tribun Jabar sebagai balasan resmi atas *pitch* tersebut.
+
+## Response, state sesudah pitch, dan adaptation
+
+### Response dan dinamika negosiasi
+
+1. **Respons awal target:** PIC Tribun Jabar merespons pesan pembuka tersebut secara positif dengan menyatakan kesediaan untuk mempublikasikan informasi kegiatan Parade Wisuda Oktober ITB 2025, disertai pengiriman dokumen `.pdf` *rate card* resmi sebagai syarat kerja sama.
+2. **Hambatan kesesuaian harga:** Setelah meninjau *rate card* tersebut, biaya publikasi untuk satu kali penayangan (*single post*) dipatok sebesar **Rp4.000.000**, sedangkan batas anggaran (*budget*) maksimal dari divisi Ekstrakampus hanya sebesar **Rp2.000.000**.
+3. **Upaya negosiasi dan keputusan akhir:** Saya mengajukan negosiasi kepada PIC Tribun Jabar untuk menurunkan tarif agar mendekati pagu Rp2.000.000 dengan menekankan paket *benefit* promosi di atribut acara dan kanal media sosial panitia. Namun, pihak Tribun Jabar mengonfirmasi bahwa tarif *rate card* bersifat tetap (*fixed*) dan tidak dapat diturunkan. Saya kemudian melaporkan hasil negosiasi tersebut kepada Kasubdiv Ekstrakampus; karena selisih biaya melebihi pagu anggaran, Kasubdiv memutuskan untuk tidak melanjutkan kerja sama, dan saya menyampaikan penolakan secara sopan (*turn down offer*) kepada pihak Tribun Jabar.
+
+### State assessment
+
+| Tahap interaksi | State target & internal | Evidence / indikator yang diamati |
+|---|---|---|
+| **Sebelum pitch** | *Unaware* | PIC Tribun Jabar belum menerima informasi resmi maupun proposal terkait Parade Wisuda Oktober ITB 2025. |
+| **Sesudah attention pitch** | *Problem/Opportunity Aware* → *Interest* | Target merespons pesan WhatsApp dan mengirimkan dokumen `.pdf` *rate card* sebagai bentuk ketertarikan komersial terhadap proposal yang diajukan. |
+| **Saat negosiasi harga** | *Evaluation / Price Constraint* | Terjadi pembahasan penyesuaian tarif dari Rp4.000.000 menuju kisaran Rp2.000.000, namun target mempertahankan kebijakan harga tetap (*fixed rate*). |
+| **Sesudah konfirmasi Kasubdiv** | *Closed / Polite Decline* | Negosiasi diakhiri secara profesional setelah batas anggaran terkonfirmasi tidak terpenuhi, tanpa merusak hubungan baik antarinstitusi. |
+
+### Adaptation dan *next practice*
+
+- **Adaptasi selama proses berlangsung:** Ketika mengetahui bahwa target memiliki standar harga tetap (*fixed rate*) sebagai media arus utama berskala besar, saya tidak memaksakan komitmen sepihak, melainkan segera melakukan eskalasi informasi berbasis data (*rate card* Rp4.000.000 vs pagu Rp2.000.000) kepada Kasubdiv agar keputusan pembatalan dapat diambil secara cepat dan tepat waktu.
+- **Perilaku spesifik yang akan dilatih berikutnya (*next practice*):** Pada negosiasi dengan media partner berkapasitas besar di masa mendatang, alih-alih langsung menawar penurunan harga tunai secara linear, saya akan mengajukan **skema barter non-tunai atau liputan berita (*press release* / *media coverage*)** yang relevan dengan nilai berita (*news value*) acara kampus, sekaligus memetakan sejak awal perbandingan antara media komersial besar dan media komunitas/kampus agar sesuai dengan pagu anggaran divisi.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memilih PIC MedPar Tribun Jabar sebagai *gatekeeper* yang relevan dengan target audiens regional, serta memahami karakter institusinya sebagai media besar dengan standar tarif komersial yang ketat. |
+| **Objective & state** | Tujuan awal adalah menarik atensi dan menjajaki kerja sama publikasi; berhasil menggeser *state* target dari *unaware* menjadi *interest* (dibuktikan dengan balasan *rate card*), sebelum akhirnya berhenti pada tahap evaluasi anggaran. |
+| **Repertoire & language** | Menggunakan bahasa formal-persuasif yang terstruktur di WhatsApp dengan menyertakan identitas jelas, nilai acara ITB, serta lampiran proposal 39 halaman untuk membangun kredibilitas sejak kalimat pertama. |
+| **Response & adaptation** | Merespons hambatan selisih harga Rp2.000.000 melalui upaya negosiasi terlebih dahulu, lalu beradaptasi cepat dengan mengonsultasikan data *rate card* kepada Kasubdiv ketika target menyatakan harga bersifat *fixed*. |
+| **Agreement/action** | Kesepakatan kerja sama berbayar tidak tercapai karena kendala pagu anggaran, namun menghasilkan keputusan tegas (*turn down offer*) sehingga tim dapat segera mengalihkan fokus ke media partner lain yang sesuai anggaran. |
+| **Relationship outcome** | Komunikasi ditutup secara etis dan profesional setelah mendapatkan keputusan Kasubdiv, menjaga reputasi baik panitia Wisuda Oktober ITB 2025 di mata pihak eksternal. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif dan asisten penyusunan struktur penulisan portofolio Quarto.
+- **Prompt atau instruksi penting:** Menginstruksikan AI untuk mewawancarai pengalaman nyata saya sebagai staf Ekstrakampus Parade Wisuda Oktober ITB 2025, memetakan aktor yang terlibat, serta menyusun hasil analisis ke dalam format dokumen Markdown/Quarto sesuai rubrik KIPP.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan struktur tabel *target map*, *state assessment*, dan penyusunan narasi analisis yang disusun AI berdasarkan fakta yang saya berikan; menyesuaikan rincian konteks negosiasi harga (Rp4.000.000 vs pagu Rp2.000.000), tawaran *benefit* atribut acara, serta menyertakan artefak tangkapan layar asli (`evidenceweek6.png`).
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh detail kejadian (nama kegiatan, tanggal 26/09/2025, nama media partner, nominal anggaran, serta nama file proposal) akurat sesuai fakta lapangan, dan memastikan tangkapan layar tidak menampilkan nomor telepon pribadi PIC secara terbuka.
+- **Apa yang tetap dipelajari sebagai manusia:** Memahami secara langsung dinamika negosiasi profesional dengan institusi media besar, pentingnya memvalidasi kecocokan anggaran sejak tahap pemetaan target, serta cara menutup negosiasi yang tidak menemui titik temu secara etis.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan 4 pihak relevan secara spesifik dan memilih PIC MedPar Tribun Jabar sebagai pemegang kewenangan kanal publikasi eksternal. |
+| **Objective & State** | 4 | Berhasil menggeser *state* target dari *unaware* menjadi *interest* (dibuktikan lewat tangkapan layar pengiriman proposal dan balasan *rate card* resmi) serta memetakan perubahan *state* di setiap tahap. |
+| **Repertoire, Language & AI** | 4 | Menyusun *attention pitch* tertulis yang kredibel dengan dukungan artefak proposal 39 halaman dan mencantumkan deklarasi penggunaan AI secara transparan. |
+| **Response & Adaptation** | 3 | Melakukan upaya negosiasi harga dan eskalasi cepat ke Kasubdiv saat menemui tarif tetap (*fixed rate*), dengan catatan perlunya mengeksplorasi alternatif skema *barter/press release* di kesempatan berikutnya. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan keputusan pembatalan kerja sama yang jelas berbasis data anggaran (*turn down offer*) serta menjaga hubungan profesional dengan pihak media partner. |
+
+**Total:** 18 / 20
+
+**Prioritas perbaikan:**  
+Pada penjajakan kerja sama media partner berikutnya, melakukan pra-kualifikasi kecocokan anggaran dan menyiapkan opsi alternatif berbasis *news value* (seperti pengiriman *press release* gratis atau barter eksposur non-tunai) sebelum melakukan negosiasi penurunan harga langsung pada media komersial berskala besar.
