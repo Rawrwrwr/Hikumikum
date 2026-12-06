@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -278,16 +307,24 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#personcharacterstate-map-dan-performance-plan" id="toc-personcharacterstate-map-dan-performance-plan" class="nav-link" data-scroll-target="#personcharacterstate-map-dan-performance-plan">Person/character/state map dan performance plan</a>
+  <ul class="collapse">
+  <li><a href="#konteks-latihan-capstone-dan-keterkaitan-dengan-paket-uas" id="toc-konteks-latihan-capstone-dan-keterkaitan-dengan-paket-uas" class="nav-link" data-scroll-target="#konteks-latihan-capstone-dan-keterkaitan-dengan-paket-uas">Konteks latihan <em>capstone</em> dan keterkaitan dengan paket UAS</a></li>
+  <li><a href="#pemetaan-person-character-dan-state" id="toc-pemetaan-person-character-dan-state" class="nav-link" data-scroll-target="#pemetaan-person-character-dan-state">Pemetaan <em>person</em>, <em>character</em>, dan <em>state</em></a></li>
+  <li><a href="#performance-plan-terintegrasi" id="toc-performance-plan-terintegrasi" class="nav-link" data-scroll-target="#performance-plan-terintegrasi"><em>Performance plan</em> terintegrasi</a></li>
+  </ul></li>
+  <li><a href="#rekamantranscript-observer-feedback-serta-decisive-adaptation" id="toc-rekamantranscript-observer-feedback-serta-decisive-adaptation" class="nav-link" data-scroll-target="#rekamantranscript-observer-feedback-serta-decisive-adaptation">Rekaman/transcript, observer feedback, serta decisive adaptation</a>
+  <ul class="collapse">
+  <li><a href="#rekaman-bukti-review-dan-uji-pengguna-observer-feedback" id="toc-rekaman-bukti-review-dan-uji-pengguna-observer-feedback" class="nav-link" data-scroll-target="#rekaman-bukti-review-dan-uji-pengguna-observer-feedback">Rekaman bukti review dan uji pengguna (<em>observer feedback</em>)</a></li>
+  <li><a href="#decisive-adaptation-yang-dieksekusi" id="toc-decisive-adaptation-yang-dieksekusi" class="nav-link" data-scroll-target="#decisive-adaptation-yang-dieksekusi"><em>Decisive adaptation</em> yang dieksekusi</a></li>
+  </ul></li>
+  <li><a href="#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection" id="toc-agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection" class="nav-link" data-scroll-target="#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection">Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection</a>
+  <ul class="collapse">
+  <li><a href="#kesepakatan-tindakan-agreement-action-dan-bukti-repositori" id="toc-kesepakatan-tindakan-agreement-action-dan-bukti-repositori" class="nav-link" data-scroll-target="#kesepakatan-tindakan-agreement-action-dan-bukti-repositori">Kesepakatan tindakan (<em>agreement &amp; action</em>) dan bukti repositori</a></li>
+  </ul></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
-  <ul class="collapse">
-  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
-  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
   </ul>
 </nav>
     </div>
@@ -322,47 +359,150 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><strong>Nama:</strong> Ahmad Ibrahim Alhakim<br>
+<strong>NIM:</strong> 18225013</p>
 <section id="kompetensi-target" class="level2">
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
 <p>Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.</p>
 </section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
-<p>Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai <a href="../lk/lk-UAS/index.html">UAS</a> dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.</p>
+<section id="personcharacterstate-map-dan-performance-plan" class="level2">
+<h2 class="anchored" data-anchor-id="personcharacterstate-map-dan-performance-plan">Person/character/state map dan performance plan</h2>
+<section id="konteks-latihan-capstone-dan-keterkaitan-dengan-paket-uas" class="level3">
+<h3 class="anchored" data-anchor-id="konteks-latihan-capstone-dan-keterkaitan-dengan-paket-uas">Konteks latihan <em>capstone</em> dan keterkaitan dengan paket UAS</h3>
+<p>Halaman ini mendokumentasikan performa integratif Minggu 15 beserta tindak lanjut pengembangan modul bahan ajar pada paket resmi <a href="../lk/lk-UAS/index.html">UAS</a>. Artefak nyata yang dikembangkan adalah modul <strong><code>K-R01</code> (<em>Struktur paper dan pembacaan kritis</em>, indeks <code>02.01.01</code>, tema <em>research</em>)</strong> pada repositori <code>azral1962/kipp-triune-academic-commons</code> untuk Tim 03, yang memandu mahasiswa sarjana membedah anatomi paper riset empiris (<em>Abstract, Methods, Results, Discussion</em>), menerapkan strategi <em>Three-Pass Approach</em>, serta mengaudit tanda bahaya klaim ilmiah (<em>red flags</em> korelasi vs.&nbsp;kausalitas dan <em>self-report</em> vs.&nbsp;indikator objektif).</p>
+</section>
+<section id="pemetaan-person-character-dan-state" class="level3">
+<h3 class="anchored" data-anchor-id="pemetaan-person-character-dan-state">Pemetaan <em>person</em>, <em>character</em>, dan <em>state</em></h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Aktor / Pihak</th>
+<th>Karakter &amp; orientasi komunikasi</th>
+<th>Objective (tujuan)</th>
+<th>State saat interaksi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ahmad Ibrahim Alhakim (<code>Rawrwrwr</code> — Penulis Modul <code>K-R01</code>, Tim 03)</strong></td>
+<td>Analitis, berorientasi pada kejelasan struktur pedagogis, serta ketat menjaga verifikasi data empiris dan batas penggunaan AI.</td>
+<td>Menyusun modul <em>Struktur paper dan pembacaan kritis</em> yang mudah dipahami mahasiswa sarjana, lolos tinjauan lintas tim, dan siap digabungkan ke repositori kelas melalui <em>Pull Request</em> individual.</td>
+<td><strong>Action &amp; Revision Ready:</strong> Modul telah melalui peninjauan lintas tim, uji pengguna, serta revisi konten dan siap diperiksa koordinator untuk <em>merge</em>.</td>
+</tr>
+<tr class="even">
+<td><strong>Grasella (Reviewer Lintas Tim — Tim 05, Tema 03 <em>Academic Writing</em>)</strong></td>
+<td>Kritis, teliti terhadap kejelasan redaksi soal, validitas tautan rujukan, dan kebersihan metadata <em>Pull Request</em>.</td>
+<td>Memastikan modul <code>K-R01</code> memenuhi standar kelengkapan bukti <em>peer review</em>, tidak mengandung ambiguitas angka sampel, dan bersih dari <em>placeholder</em>.</td>
+<td><strong>Evaluative &amp; Constructive:</strong> Memberikan empat catatan perbaikan substantif pada proses peninjauan lintas tim.</td>
+</tr>
+<tr class="odd">
+<td><strong>3 Responden Awal &amp; 2 Penguji Mandiri (Mahasiswa Sarjana di Luar Tim 03, Anonim)</strong></td>
+<td>Pembaca sasaran dengan latar belakang non-pakar metode kuantitatif yang membutuhkan penjelasan istilah statistik dan contoh klaim konkret.</td>
+<td>Memahami perbedaan klaim judul vs.&nbsp;bukti tabel <em>Results</em> tanpa terhambat jargon statistik maupun format laporan internal.</td>
+<td><strong>Testing &amp; Feedback:</strong> Menguji keterbacaan modul selama sekitar 7 menit tanpa kunci jawaban dan memberikan umpan balik langsung.</td>
+</tr>
+<tr class="even">
+<td><strong>Koordinator &amp; Dosen Pengampu (<code>azral1962/kipp-triune-academic-commons</code>)</strong></td>
+<td>Penjaga standar kualitas repositori terbuka kelas dan integritas akademik penggunaan AI.</td>
+<td>Memverifikasi kelayakan penggabungan PR <code>#40</code> (terkait Issue <code>#43</code>) serta memastikan kepatuhan pada etika hak cipta dan privasi data.</td>
+<td><strong>Reviewing:</strong> Meninjau draf final sebelum penggabungan (<em>merge</em>).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="performance-plan-terintegrasi" class="level3">
+<h3 class="anchored" data-anchor-id="performance-plan-terintegrasi"><em>Performance plan</em> terintegrasi</h3>
+<ol type="1">
+<li><strong>Pemetaan kebutuhan berbasis bukti (<em>discovery</em>):</strong> Mengidentifikasi tiga hambatan utama pembaca dari wawancara anonim 3 mahasiswa sarjana di luar Tim 03 (navigasi <em>Methods/Discussion</em>, risiko ringkasan AI tanpa cek PDF asli, dan kebutuhan contoh <em>strong vs.&nbsp;weak claims</em>).</li>
+<li><strong>Penyusunan modul &amp; verifikasi multi-sumber:</strong> Menyusun materi berbasis perbandingan 5 rujukan pada topik konsumsi video pendek dan atensi, dengan memisahkan secara tegas 3 studi PDF <em>open-access</em> terverifikasi (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dari 2 artikel berbayar/paywalled (Zhai et al., 2025; Reshma et al., 2026) tanpa mengekstrapolasi angka yang tidak terbuka.</li>
+<li><strong>Siklus <em>peer review</em>, uji pengguna, dan revisi PR:</strong> Membuka modul untuk ditinjau rekan lintas tim dan diuji oleh 2 mahasiswa sasaran, lalu mengeksekusi seluruh revisi pada PR <code>#40</code>.</li>
+</ol>
+</section>
+</section>
+<section id="rekamantranscript-observer-feedback-serta-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="rekamantranscript-observer-feedback-serta-decisive-adaptation">Rekaman/transcript, observer feedback, serta decisive adaptation</h2>
+<section id="rekaman-bukti-review-dan-uji-pengguna-observer-feedback" class="level3">
+<h3 class="anchored" data-anchor-id="rekaman-bukti-review-dan-uji-pengguna-observer-feedback">Rekaman bukti review dan uji pengguna (<em>observer feedback</em>)</h3>
+<p>Sebagai bukti pengembangan menuju paket UAS, modul <code>K-R01</code> memperoleh umpan balik dari dua sumber evaluasi nyata:</p>
 <ul>
-<li>Person/character/state map dan performance plan.</li>
-<li>Rekaman/transcript, observer feedback, serta decisive adaptation.</li>
-<li>Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.</li>
+<li><strong>Umpan balik <em>peer reviewer</em> lintas tim (Grasella — Tim 05):</strong>
+<ol type="1">
+<li>Melengkapi bagian <em>peer review</em> dan uji pengguna secara eksplisit.</li>
+<li>Memperjelas redaksi Pertanyaan 2 agar angka gabungan 1.559 responden terbaca jelas berasal dari dua survei terpisah (<span class="math inline">\(N = 1.047 + 512\)</span>).</li>
+<li>Memastikan tautan DOI artikel berbayar dapat diakses secara aktif.</li>
+<li>Menghapus <em>placeholder</em> <code>Closes #XX</code> pada deskripsi <em>Pull Request</em>.</li>
+</ol></li>
+<li><strong>Umpan balik uji pengguna mandiri (Penguji 1 dan Penguji 2 di luar Tim 03):</strong>
+<ul>
+<li>Kedua penguji menyelesaikan pembacaan dalam waktu sekitar <strong>7 menit</strong> dan berhasil menjawab Pertanyaan 1 (identifikasi temuan non-signifikan pada tes perilaku ANT di studi EEG Yan et al., 2024) serta Pertanyaan 2 (identifikasi 3 <em>red flags</em>: klaim kausal dari desain <em>cross-sectional</em>, kesalahan instrumen <em>self-report</em>, dan generalisasi sampel Tiongkok) tanpa kunci jawaban.</li>
+<li>Keduanya menilai tabel perbandingan dan contoh <em>Strong Claim vs.&nbsp;Weak Claim</em> paling membantu, tetapi mencatat bahwa istilah neurofisiologi dan statistik (<em>resting-state EEG</em>, gelombang <em>theta</em> frontal, <em>serial mediation</em>, nilai <span class="math inline">\(r\)</span>, dan 95% CI) perlu glosarium singkat, serta Penguji 2 menyarankan agar bagian <em>Masalah dan relevansi</em> ditulis mengalir murni sebagai bahan ajar tanpa istilah laporan internal.</li>
+</ul></li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-15.html">Buka contoh fiktif Minggu 15</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<section id="decisive-adaptation-yang-dieksekusi" class="level3">
+<h3 class="anchored" data-anchor-id="decisive-adaptation-yang-dieksekusi"><em>Decisive adaptation</em> yang dieksekusi</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Masukan pengamat &amp; penguji</th>
+<th>Tindakan adaptasi langsung (<em>decisive adaptation</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Istilah statistik dan neurofisiologi (<em>theta</em> frontal, <em>serial mediation</em>, <span class="math inline">\(r\)</span>, 95% CI) memperlambat pemahaman pembaca awam.</td>
+<td>Menambahkan blok <strong>Panduan Singkat Membaca Istilah &amp; Statistik Tabel</strong> tepat di bawah matriks perbandingan 5 rujukan.</td>
+</tr>
+<tr class="even">
+<td>Bagian <em>Masalah dan relevansi</em> masih terasa seperti laporan internal tim.</td>
+<td>Menyunting ulang seluruh paragraf pembuka agar mengalir alami sebagai bahan ajar langsung bagi pembaca.</td>
+</tr>
+<tr class="odd">
+<td>Potensi salah tafsir angka 1.559 responden gabungan dan tautan DOI yang belum terformat klik.</td>
+<td>Memperjelas penjumlahan sampel dua studi (<span class="math inline">\(N = 1.047 + 512 = 1.559\)</span>) pada soal latihan dan membungkus seluruh URL DOI dengan <code>&lt;...&gt;</code> agar aktif diklik.</td>
+</tr>
+<tr class="even">
+<td>Kebersihan dokumentasi pengumpulan pada repositori kelas.</td>
+<td>Menghapus <em>placeholder</em> <code>Closes #XX</code> dan menautkan kontribusi secara eksplisit pada <strong>Issue <code>#43</code></strong> serta <strong>Pull Request <code>#40</code></strong> (<code>azral1962/kipp-triune-academic-commons</code>).</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
+</section>
+<section id="agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection">Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection</h2>
+<section id="kesepakatan-tindakan-agreement-action-dan-bukti-repositori" class="level3">
+<h3 class="anchored" data-anchor-id="kesepakatan-tindakan-agreement-action-dan-bukti-repositori">Kesepakatan tindakan (<em>agreement &amp; action</em>) dan bukti repositori</h3>
+<ul>
+<li><strong>Tindakan yang telah dieksekusi (<em>Action</em>):</strong> Seluruh revisi hasil tinjauan Grasella dan uji dua pengguna telah diterapkan pada berkas modul <code>K-R01</code> dan diajukan melalui:
+<ul>
+<li><strong>Issue:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43" class="uri">https://github.com/azral1962/kipp-triune-academic-commons/issues/43</a></li>
+<li><strong>Pull Request:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780" class="uri">https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780</a></li>
+</ul></li>
+<li><strong>Pengelolaan <em>specific disagreement</em> / batasan sumber:</strong> Alih-alih memaksakan ringkasan isi dari dua artikel yang terkunci <em>paywall</em> (Zhai et al., 2025 dan Reshma et al., 2026) demi kelengkapan tabel, saya mengambil sikap tegas untuk hanya mencantumkan metadata terverifikasi dari halaman jurnal resmi dan menuliskan secara eksplisit bahwa detail statistik tidak diekstrapolasi karena PDF tidak terbuka.</li>
+<li><strong>Relationship outcome:</strong> Kolaborasi lintas tim dengan reviewer Tim 05 (Grasella) serta keterlibatan 5 partisipan luar tim (3 responden wawancara + 2 penguji mandiri) berjalan saling mendukung dan menghasilkan bahan ajar yang lebih empatik terhadap kebutuhan pembaca pemula.</li>
+<li><strong>AI critique (evaluasi kritis penggunaan AI):</strong> AI membantu menyusun kerangka awal <em>Three-Pass Approach</em>, struktur tabel, glosarium statistik, dan draf soal latihan. Namun, AI tidak dapat dipercaya untuk memverifikasi angka statistik mentah, membedakan artikel <em>open-access</em> vs.&nbsp;<em>paywalled</em>, maupun menguji keterbacaan nyata bagi mahasiswa; seluruh validasi angka, DOI, penghapusan <em>placeholder</em> PR, dan uji pengguna dilakukan langsung oleh manusia.</li>
+<li><strong>Refleksi menyeluruh (Minggu 06–15):</strong> Rangkaian pembelajaran dari negosiasi anggaran media (<em>Week 06</em>), penegakan aturan berbasis empati (<em>Week 07</em>), koordinasi teknis tim dan lintaskomunitas (<em>Week 09–12</em>), publikasi edukasi bertanggung jawab (<em>Week 13</em>), hingga perancangan batas penggunaan AI dan pengembangan modul <code>K-R01</code> (<em>Week 14–15</em>) membuktikan bahwa komunikasi yang efektif selalu mengutamakan pemahaman terhadap kebutuhan audiens (<em>person</em>), kejujuran atas batas bukti, dan kesediaan merevisi karya berdasarkan umpan balik nyata.</li>
+</ul>
+</section>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -371,52 +511,50 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Person &amp; character</strong></td>
+<td>Menyesuaikan tingkat penjelasan teknis pada modul <code>K-R01</code> dengan profil pembaca mahasiswa sarjana yang membutuhkan panduan praktis membaca <em>Methods</em> dan <em>Results</em>.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Objective &amp; state</strong></td>
+<td>Mengarahkan penyusunan bahan ajar dari temuan masalah pembaca (<em>discovery</em>) menuju modul teruji yang siap digabungkan pada PR <code>#40</code>.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Repertoire &amp; language</strong></td>
+<td>Mengubah gaya bahasa laporan internal menjadi bahasa pedagogis yang mengalir serta menambahkan panduan istilah statistik ringkas berdasarkan temuan uji pengguna.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Response &amp; adaptation</strong></td>
+<td>Menindaklanjuti seluruh poin masukan reviewer lintas tim (Grasella) dan dua penguji mandiri secara konkret dalam revisi PR <code>#40</code>.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Agreement/action</strong></td>
+<td>Menghasilkan artefak modul terverifikasi pada Issue <code>#43</code> dan PR <code>#40</code> dengan perlindungan privasi responden anonim dan kepatuhan hak cipta PDF.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Relationship outcome</strong></td>
+<td>Membangun interaksi lintas tim yang konstruktif di repositori kelas serta menjaga kredibilitas akademik di hadapan koordinator dan penguji.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran AI:</strong> Menggunakan model bahasa besar (LLM) untuk membantu menyusun kerangka penjelasan <em>Three-Pass Approach</em>, matriks perbandingan metode, glosarium statistik ringkas, draf soal latihan modul <code>K-R01</code>, serta struktur halaman <em>Capstone Performance Portfolio</em> Minggu 15.</li>
+<li><strong>Prompt atau instruksi penting:</strong> Menginstruksikan AI menyusun kerangka pedagogis bahan ajar pembacaan kritis paper serta merangkum proses <em>peer review</em>, uji pengguna, dan revisi PR <code>#40</code> ke dalam struktur Minggu 15 Quarto.</li>
+<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong> Menggunakan struktur tabel pemetaan aktor, matriks adaptasi revisi, dan kerangka refleksi; menolak ekstrapolasi isi dua paper berbayar (<em>paywalled</em>) serta memverifikasi manual seluruh angka sampel (<span class="math inline">\(N\)</span>), nilai statistik (<span class="math inline">\(r\)</span>, <span class="math inline">\(p\)</span>, 95% CI), DOI, dan tautan GitHub.</li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Memastikan seluruh angka dan kutipan sesuai dengan PDF terbuka dan metadata jurnal resmi, menjaga anonimitas 3 responden awal serta 2 penguji mandiri, dan tidak mengunggah salinan PDF berhak cipta ke repositori publik.</li>
+<li><strong>Apa yang tetap dipelajari sebagai manusia:</strong> Memahami bahwa kualitas sebuah artefak komunikasi edukatif tidak ditentukan oleh seberapa cepat draf pertama selesai, melainkan oleh ketelitian memverifikasi bukti primer dan keterbukaan merevisi karya setelah diuji langsung oleh pembaca sasaran.</li>
 </ul>
-</section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -426,40 +564,35 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Merancang modul <code>K-R01</code> sesuai kebutuhan nyata mahasiswa sarjana hasil wawancara awal dan uji dua pengguna luar tim.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menyelesaikan siklus pengembangan modul dari identifikasi masalah hingga siap <em>merge</em> pada PR <code>#40</code> (Issue <code>#43</code>).</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menyajikan penjelasan terstruktur disertai glosarium statistik, verifikasi manual 5 DOI, dan pemisahan tegas studi terbuka vs.&nbsp;berbayar.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengeksekusi lima revisi konkret berdasarkan masukan reviewer Tim 05 (Grasella) dan dua penguji mandiri.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menjaga anonimitas partisipan uji, kepatuhan hak cipta, dan kolaborasi lintas tim yang konstruktif di repositori kelas.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
-<section id="assessment-dosen" class="level3 assessor-only">
-<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
-</section>
+<p><strong>Total:</strong> 18 / 20</p>
+<p><strong>Prioritas perbaikan:</strong><br>
+Memantau pemeriksaan akhir koordinator pada PR <code>#40</code> hingga status berubah dari <em>draft</em> menjadi <em>merged</em> di repositori utama kelas.</p>
 
 
 </section>
