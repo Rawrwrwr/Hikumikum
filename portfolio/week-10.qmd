@@ -1,25 +1,94 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
 Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
 
-## Evidence wajib
+## Barrier dan authority map
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+### Konteks tugas dan *desire–action gap*
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Dalam pengerjaan proyek UAS mata kuliah KIPP untuk membangun platform pembelajaran (*web/app*), dosen membagi kelas ke dalam beberapa kelompok sesuai topik masing-masing. **Kelompok 3** mendapatkan pembagian subtopik terkait analisis kesulitan mahasiswa dalam membaca *paper* untuk tugas perkuliahan, di mana saya bertugas meriset dan menyusun bagian eksplorasi masalah tersebut.
 
-{{< include ../includes/evidence-template.md >}}
+Meskipun seluruh anggota kelompok sudah memiliki keinginan yang sama untuk menyelesaikan bagian masing-masing tepat waktu (*desire*), muncul **desire–action gap** dalam koordinasi teknis akibat panduan `README` pada repositori utama dosen yang mewajibkan alur pengerjaan individual (*clone* repo dosen → buat *branch* → *pull request* langsung ke repo dosen). Akibatnya, progres antaranggota tercecer di halaman *Pull Request* (PR) dosen dan menyulitkan tim untuk saling memeriksa hasil kerja secara langsung.
+
+### Pemetaan *barrier* dan *authority*
+
+| Aktor / Pihak | Peran dalam kelompok | Authority (kewenangan) | Barrier yang dihadapi |
+|---|---|---|---|
+| **Kekez (Pemilik *fork* repo kelompok)** | Pemegang repositori hasil *fork* dari repositori utama dosen yang dijadikan pusat koordinasi Kelompok 3. | Pemegang kendali penuh (*repository admin*) untuk mengundang anggota lain menjadi *contributor* di repositori *fork* miliknya. | **Hambatan fisik/akses perangkat:** Saat diskusi berlangsung pukul 11.50 WIB, Kekez sedang berada di luar rumah dan belum memegang laptop untuk mengakses pengaturan GitHub. |
+| **Erin (Rekan anggota Kelompok 3)** | Pengusul alur kerja terpusat di repositori milik Kekez agar pemantauan progres kelompok lebih efisien. | Dapat mengusulkan kesepakatan alur kerja kelompok, namun tidak memiliki akses admin untuk menambahkan *contributor* di repo Kekez. | Kesulitan memantau progres rekan lain karena harus bolak-balik mengganti tab peramban pada daftar PR dosen dan menyalin kode manual ke VS Code. |
+| **Ahmad Ibrahim Alhakim (`Rawrwrwr`) & Anggota Lain (`SilinderPejal`, `Archilune`)** | Pengembang bagian/topik masing-masing di dalam Kelompok 3 (bagian saya: riset kesulitan mahasiswa membaca *paper*). | Berwenang menyusun konten/kode di *branch* masing-masing serta mengirimkan *Pull Request* akhir secara individual ke repo dosen. | Tidak dapat melakukan *push* langsung ke repositori *fork* bersama sebelum mendapatkan undangan *contributor* dari Kekez. |
+| **Dosen Pengampu** | Penentu spesifikasi tugas dan pengelola repositori utama kelas. | Pemegang kewenangan mutlak atas penggabungan (*merge*) PR akhir dari masing-masing mahasiswa ke repositori utama. | Aturan pengumpulan akhir tetap mewajibkan PR individual, sehingga alur internal kelompok tidak boleh melanggar ketentuan pengumpulan dosen. |
+
+## Options dan trade-off yang dibahas
+
+Untuk menjembatani kebutuhan koordinasi kelompok tanpa melanggar aturan `README` repositori dosen, tim membahas dua opsi alur kerja beserta konsekuensinya (*trade-off*):
+
+| Opsi alur kerja | Mekanisme teknis | Keuntungan (*benefit*) | Kekurangan / *trade-off* |
+|---|---|---|---|
+| **Opsi A: Alur murni individual langsung ke repo dosen** | Setiap anggota langsung melakukan *clone* dan membuka PR terpisah di repositori utama dosen sejak awal. | Mematuhi instruksi `README` dosen secara langsung tanpa langkah perantara. | Anggota sulit melihat progres rekan satu kelompok; harus bolak-balik membuka tab PR di peramban dan menyalin kode manual ke VS Code. |
+| **Opsi B: Kolaborasi terpusat di *fork* repo ketua + PR akhir individual (Dipilih)** | Kekez melakukan *fork* dari repo dosen dan mengundang seluruh anggota sebagai *contributor* untuk berkolaborasi di satu repo bersama, lalu masing-masing tetap mengajukan PR individual ke repo dosen saat finalisasi. | Seluruh anggota dapat memantau pekerjaan satu sama lain dalam satu repositori secara langsung tanpa buka-tutup banyak tab PR. | Membutuhkan langkah awal pengumpulan *username* GitHub dan persetujuan *invite contributor* dari pemilik *fork* repo (Kekez) sebelum anggota bisa melakukan *push* bersama. |
+
+## Agreement dan action evidence
+
+### Kesepakatan eksplisit (*agreement*)
+
+Melalui diskusi di grup WhatsApp **"kelompok 3 uas kipp"**, tim menyepakati penerapan **Opsi B** dengan pembagian peran dan langkah tindak lanjut sebagai berikut:
+
+1. **Owner koordinasi repo bersama:** **Kekez** bertugas mengirimkan undangan *contributor* pada repositori *fork* miliknya segera setelah memegang laptop (karena saat diskusi pukul 11.50 WIB masih berada di luar).
+2. **Owner penyetoran identitas akun & pengerjaan modul:** Seluruh anggota (**Erin / `SilinderPejal`**, **Fariz / `Archilune`**, dan **Ahmad / `Rawrwrwr`**) langsung menyetorkan *username* GitHub masing-masing di grup sebagai syarat aktivasi akses, lalu mengerjakan topik bagian masing-masing di repo tersebut sebelum melakukan PR individual ke repo dosen.
+3. **Status eksekusi saat dokumentasi:** Tahap pengumpulan *username* GitHub telah tuntas dilakukan seluruh anggota (termasuk akun saya `Rawrwrwr` pada pukul 12.05 WIB), sementara proses *invite contributor* oleh Kekez sedang menunggu ketersediaan akses laptop setelah kembali dari luar.
+
+### Artefak evidence
+
+![Tangkapan layar diskusi grup WhatsApp Kelompok 3 UAS KIPP terkait kesepakatan kolaborasi di repositori fork, pengumpulan username GitHub anggota, serta identifikasi hambatan perangkat admin repo.](images/evidenceweek10.jpg){#fig-evidence-w10 width="85%"}
+
+**Keterangan artefak dan kontribusi individual:**
+- **Kontribusi individual saya (@fig-evidence-w10):** Menyepakati alur kerja terpusat untuk memudahkan integrasi topik riset kesulitan mahasiswa membaca *paper*, serta langsung menindaklanjuti kesepakatan dengan mengirimkan *username* GitHub pribadi (`Rawrwrwr`) pada pukul 12.05 WIB agar siap menerima undangan *contributor* begitu admin repo mengakses laptop.
+- **Kontribusi rekan tim:** Erin menginisiasi usulan kolaborasi di repo *fork* untuk menghilangkan hambatan pindah-pindah tab PR dosen; Fariz dan Erin menyetorkan *username* GitHub lebih awal; Kekez mengonfirmasi kendala posisi di luar rumah sehingga *timeline* eksekusi undangan tetap transparan bagi seluruh anggota.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memahami dinamika kerja rekan satu kelompok yang berorientasi pada efisiensi teknis dan saling mendukung secara fleksibel ketika salah satu anggota (Kekez) mengalami kendala akses perangkat di luar rumah. |
+| **Objective & state** | Berhasil menutup *desire–action gap* pada tahap perencanaan teknis dengan mengubah keluhan koordinasi (*"ribet ganti-ganti tab Chrome"*) menjadi kesepakatan alur kerja terpusat yang jelas (*agreement*). |
+| **Repertoire & language** | Menggunakan komunikasi kelompok yang ringkas, egaliter, dan langsung pada tindakan (*"gw jg / Rawrwrwr / add"*), meminimalkan hambatan birokrasi internal sehingga tindak lanjut berjalan cepat. |
+| **Response & adaptation** | Beradaptasi secara realistis terhadap hambatan sementara Kekez yang masih di luar rumah tanpa memaksakan eksekusi instan, sembari memastikan prasyarat dari sisi anggota (daftar *username* GitHub) sudah lengkap 100%. |
+| **Agreement/action** | Terbentuk kesepakatan eksplisit mengenai pembagian *owner* (Kekez sebagai admin *invite*, seluruh anggota sebagai kontributor dan pengirim PR individual akhir) disertai bukti pengiriman seluruh *username* GitHub di grup koordinasi (@fig-evidence-w10). |
+| **Relationship outcome** | Menjaga suasana kerja kelompok tetap kooperatif dan suportif (*"aman"*), sehingga kendala teknis sementara tidak menimbulkan gesekan antaranggota. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan pengalaman koordinasi tugas kelompok ke dalam kerangka analisis *barrier–authority*, *options–trade-off*, dan *agreement* Quarto.
+- **Prompt atau instruksi penting:** Menginstruksikan AI membedah kasus nyata koordinasi repositori GitHub Kelompok 3 UAS KIPP beserta bukti tangkapan layar grup WhatsApp (`evidenceweek10.jpg`) ke dalam struktur portofolio Minggu 10.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel pemetaan *barrier–authority*, perbandingan opsi *trade-off*, dan struktur analisis komunikasi yang disusun AI; menyesuaikan seluruh detail fakta lapangan (topik riset kesulitan membaca *paper*, aturan PR individual di `README` dosen, daftar *username* GitHub anggota, serta status Kekez yang masih di luar rumah sehingga belum mengirimkan *invite*).
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh informasi akurat sesuai tangkapan layar percakapan grup Kelompok 3 UAS KIPP dan meninjau ulang pertimbangan privasi informasi kontak pada gambar sebelum publikasi repositori.
+- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa menjembatani *desire–action gap* dalam tim teknis membutuhkan pemetaan kewenangan (*authority*) yang jelas sejak awal serta penentuan *trade-off* alur kerja yang mematuhi aturan eksternal (dosen) tanpa mengorbankan efisiensi internal tim.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan peran, kewenangan teknis (*admin fork repo* vs kontributor), dan kendala situasional tiap anggota Kelompok 3 secara akurat. |
+| **Objective & State** | 4 | Mengidentifikasi *desire–action gap* akibat alur PR individual yang menyulitkan pemantauan progres kelompok dan mengarahkannya ke solusi kolaborasi terpusat. |
+| **Repertoire, Language & AI** | 4 | Menyajikan perbandingan *options & trade-off* secara terstruktur dengan bukti percakapan asli (`evidenceweek10.jpg`) serta deklarasi penggunaan AI yang transparan. |
+| **Response & Adaptation** | 3 | Menyesuaikan ekspektasi *timeline* eksekusi undangan *contributor* secara fleksibel saat admin repo masih berada di luar rumah tanpa laptop. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan kesepakatan alur kerja yang eksplisit dan menyelesaikan aksi prasyarat pengumpulan *username* GitHub (`Rawrwrwr`), menunggu penyelesaian tahap *invite* dan *review* berikutnya. |
+
+**Total:** 18 / 20
+
+**Prioritas perbaikan:**  
+Menindaklanjuti konfirmasi penerimaan undangan *contributor* serta melakukan pengecekan *push* pertama di repositori *fork* kelompok setelah admin repo mengakses laptop sebagai bukti penutup siklus eksekusi (*action review*).

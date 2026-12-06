@@ -1,25 +1,112 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
-## Evidence wajib
+## Attention evidence dan problem–solution link
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+### Konteks masalah (*problem*) dan *attention evidence*
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Dalam penyusunan aturan kerja divisi MSDM/MSDAT untuk kepanitiaan **DINAMIKA 2026**, tim menghadapi kebingungan dalam merumuskan bentuk sanksi (*punishment*) bagi panitia yang melanggar Standar Operasional Prosedur (SOP) hari-H (*day*). Tim menginginkan sanksi yang cukup tegas untuk menjaga kedisiplinan, namun tetap manusiawi dan realistis bagi kondisi keuangan mahasiswa.
 
-{{< include ../includes/evidence-template.md >}}
+Perhatian awal tim (*attention evidence*) terlihat saat pembahasan draf dokumen **`SOP DAY PANITIA DINAMIKA 2026.pdf`** di grup koordinasi internal divisi (**MSDAT Santuy Club**, beranggotakan 4 orang), di mana seluruh anggota aktif meninjau pasal per pasal terkait mekanisme perizinan dan sanksi pelanggaran.
+
+### Hubungan masalah dengan mekanisme solusi (*problem–solution link*)
+
+Untuk menjembatani dilema antara ketegasan aturan dan sisi kemanusiaan, saya mengajukan mekanisme **denda progresif bertahap** (*graduated fine mechanism*):
+
+| Komponen | Rincian mekanisme | Keterkaitan dengan masalah & *value* |
+|---|---|---|
+| **Pelanggaran pertama** | Denda awal sebesar **Rp5.000** | Memberikan ruang toleransi (*grace margin*) bagi panitia yang melakukan kekhilafan pertama kali agar sanksi terasa ringan dan tidak menghakimi. |
+| **Pelanggaran berulang** | Penambahan nominal sebesar **Rp2.000 – Rp5.000** setiap kali pelanggaran diulangi pada hari berikutnya | Menciptakan efek jera (*deterrent effect*) yang terukur sehingga panitia terdorong memperbaiki kedisiplinan setelah peringatan pertama. |
+| **Batas atas (*cap*)** | **Maksimal Rp10.000** (hasil penyesuaian bersama rekan tim, Afifah) | Menjaga agar sanksi tetap terjangkau bagi mahasiswa, jelas batas akhirnya secara tertulis di SOP, dan dananya dapat dialokasikan kembali untuk kebutuhan bersama (*kas/konsumsi ringan* tim). |
+
+## Interest pitch dan evidence
+
+### Penyampaian *interest pitch* dan sinyal ketertarikan
+
+Dalam diskusi penyusunan SOP bersama rekan-rekan divisi MSDM/MSDAT, saya memaparkan logika *interest pitch* bahwa sanksi denda tetap (*flat fine*) yang terlalu besar sejak awal akan memicu resistensi panitia, sedangkan teguran lisan saja kurang efektif mencegah pelanggaran berulang. Dengan **skema progresif mulai dari Rp5.000 yang bertambah Rp2.000–Rp5.000 jika diulangi**, panitia tetap diberi toleransi manusiawi di awal, namun memiliki insentif kuat untuk tidak mengulangi kesalahan.
+
+Sinyal ketertarikan (*Interest*) dan persetujuan tim terlihat dari diadopsinya mekanisme denda bertahap tersebut ke dalam draf **`SOP DAY PANITIA DINAMIKA 2026.pdf`**, serta diskusi lanjutan untuk menyempurnakan batas maksimal nominalnya sebelum SOP disahkan.
+
+### Artefak evidence
+
+![Tangkapan layar diskusi grup koordinasi MSDAT Santuy Club saat meninjau draf SOP DAY PANITIA DINAMIKA 2026.pdf dan mengunci klausul batas maksimal denda Rp10.000.](images/evidenceweek7.png){#fig-evidence-w7 width="85%"}
+
+**Keterangan artefak dan kontribusi individual:**
+- **Kontribusi individual saya:** Menginisiasi konsep mekanisme **denda progresif bertahap** (Rp5.000 untuk pelanggaran awal dengan kenaikan Rp2.000–Rp5.000 pada pengulangan) serta melakukan pengecekan ulang pada draf **`SOP DAY PANITIA DINAMIKA 2026.pdf`** pukul 20.27 WIB (@fig-evidence-w7) untuk memastikan klausul tambahan `"(maksimal 10 rb)"` tertulis eksplisit di akhir kalimat aturan denda agar tidak menimbulkan ambiguitas saat pelaksanaan hari-H.
+- **Kontribusi rekan tim:** Rekan satu divisi (**Afifah**) memberikan masukan penyempurnaan berupa pembatasan pagu maksimal denda sebesar **Rp10.000**, sementara anggota tim lainnya (**Gibeee**) membagikan file draf SOP untuk ditinjau bersama.
+
+## Response, state assessment, hidden concern, dan adaptation
+
+### Response dan *hidden concern*
+
+1. **Respons awal tim:** Rekan-rekan MSDM/MSDAT menyambut positif konsep denda bertahap karena dinilai lebih adil dibandingkan denda langsung besar, namun sempat muncul diskusi lanjutan mengenai batas akumulasi denda.
+2. **Kekhawatiran tersembunyi (*hidden concern*):** Tanpa batas atas (*ceiling*), denda yang terus bertambah setiap kali panitia melakukan kesalahan dikhawatirkan dapat menumpuk terlalu besar dan memberatkan panitia secara finansial, sehingga berpotensi menimbulkan penolakan atau perdebatan saat penagihan di lapangan.
+3. **Adaptation:** Menyikapi kekhawatiran tersebut, ketika rekan saya (**Afifah**) mengusulkan pembatasan total denda maksimal sebesar **Rp10.000**, saya langsung menyetujui dan mengintegrasikannya ke dalam mekanisme solusi. Selanjutnya, saat peninjauan draf **`SOP DAY PANITIA DINAMIKA 2026.pdf`** di grup WhatsApp, saya secara spesifik mengingatkan tim untuk menuliskan keterangan `"(maksimal 10 rb)"` di akhir kalimat aturan denda agar kesepakatan adaptif tersebut terkunci secara tertulis.
+
+### State assessment
+
+| Tahap interaksi | State target (tim MSDM/MSDAT) | Evidence / indikator yang diamati |
+|---|---|---|
+| **Sebelum pitch** | *Problem Aware* (kebingungan) | Tim menyadari perlunya sanksi pelanggaran SOP DINAMIKA 2026, tetapi belum menemukan format hukuman yang tegas sekaligus manusiawi. |
+| **Sesudah interest pitch** | *Interest* | Tim menerima logika denda progresif bertahap (awal Rp5.000, naik Rp2.000–Rp5.000) dan mulai membahas parameter pelaksanaannya. |
+| **Saat muncul *hidden concern*** | *Evaluation / Refinement* | Muncul kebutuhan membatasi akumulasi denda agar tidak memberatkan mahasiswa; tim menyepakati usulan batas atas **Rp10.000** dari Afifah. |
+| **Sesudah peninjauan draf SOP** | *Agreement / Action* | Klausul batas maksimal Rp10.000 dipastikan tertulis eksplisit di akhir kalimat aturan denda dalam file `SOP DAY PANITIA DINAMIKA 2026.pdf` (@fig-evidence-w7). |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Berkomunikasi dengan rekan sejawat sesama divisi MSDM/MSDAT dalam suasana kolaboratif dan egaliter, sehingga masukan dapat disampaikan secara terbuka tanpa hambatan hierarki yang kaku. |
+| **Objective & state** | Berhasil menggeser *state* diskusi tim dari kebingungan menentukan sanksi (*problem aware*) menjadi kesepakatan aturan tertulis (*agreement*) melalui mekanisme denda progresif yang jelas. |
+| **Repertoire & language** | Menggunakan gaya bahasa percakapan rekan sebaya yang ringkas dan langsung pada inti solusi (*"sama denda yg 5000 trus nambah itu kan kmrn kita setujunya maks 10 rb, nah itu tambahin aja diakhir kalimat (maksimal 10 rb) gt"*), sesuai dengan konteks komunikasi internal tim. |
+| **Response & adaptation** | Terbuka menerima usulan batas atas Rp10.000 dari rekan tim (Afifah) untuk meredam *hidden concern* terkait akumulasi denda, lalu menindaklanjutinya dengan memastikan redaksi tersebut tertulis di dokumen SOP. |
+| **Agreement/action** | Terbentuk kesepakatan operasional yang terdokumentasi di dalam `SOP DAY PANITIA DINAMIKA 2026.pdf`, lengkap dengan mekanisme pencatatan pelanggaran dan batas nominal maksimal. |
+| **Relationship outcome** | Keputusan dirasakan sebagai hasil kepemilikan bersama (*shared ownership*) antara pengusul ide awal (saya), penyempurna batas atas (Afifah), dan penyusun draf SOP (Gibeee), sehingga memperkuat kekompakan tim MSDM/MSDAT. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk menggali detail pengalaman organisasi serta membantu menyusun kerangka penulisan portofolio Quarto.
+- **Prompt atau instruksi penting:** Meminta AI mengajukan pertanyaan terstruktur mengenai masalah penyusunan sanksi SOP DINAMIKA 2026, mekanisme solusi yang saya usulkan, dinamika diskusi kelompok, serta mengonversi jawaban saya ke dalam format dokumen Markdown/Quarto sesuai rubrik Week 07.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel *problem–solution link*, *state assessment*, dan struktur analisis komunikasi dari AI; menyesuaikan seluruh detail fakta lapangan (skema denda Rp5.000 naik Rp2.000–Rp5.000, usulan batas atas Rp10.000 dari Afifah, nama dokumen `SOP DAY PANITIA DINAMIKA 2026.pdf`, serta tangkapan layar `evidenceweek7.png`).
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh informasi sesuai dengan isi percakapan di grup MSDAT Santuy Club, tidak menampilkan data pribadi sensitif maupun isi rahasia internal kepanitiaan di luar konteks aturan denda, serta membedakan secara jelas kontribusi ide awal saya dengan masukan rekan tim.
+- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa sebuah solusi kebijakan internal tidak cukup hanya logis secara konsep, tetapi juga membutuhkan batas pengaman (*guardrail* seperti batas maksimal Rp10.000) untuk menjawab kekhawatiran praktis pihak lain serta verifikasi redaksi tertulis agar tidak multitafsir.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**  
+Rekan tim (Afifah) memberikan masukan agar skema denda progresif tidak dibiarkan tanpa batas atas, melainkan dikunci pada nominal maksimal **Rp10.000**.
+
+**Adaptation/replay:**  
+Mengintegrasikan batas maksimal Rp10.000 ke dalam usulan denda progresif dan melakukan pengecekan ulang terhadap draf `SOP DAY PANITIA DINAMIKA 2026.pdf` (@fig-evidence-w7) untuk memastikan frasa `"(maksimal 10 rb)"` tercantum eksplisit di akhir kalimat aturan denda.
+
+**Next practice:**  
+Saat mengajukan usulan kebijakan atau aturan teknis di rapat tim berikutnya, saya akan langsung menyertakan **parameter batas atas/bawah (*edge cases*)** sejak *pitch* awal sehingga potensi kekhawatiran tim dapat diantisipasi sebelum muncul resistensi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memahami karakter rekan divisi MSDM/MSDAT yang mengutamakan keseimbangan antara ketegasan SOP dan sisi manusiawi bagi mahasiswa. |
+| **Objective & State** | 4 | Berhasil menggeser *state* tim dari kebingungan merumuskan sanksi menuju kesepakatan aturan tertulis dalam `SOP DAY PANITIA DINAMIKA 2026.pdf`. |
+| **Repertoire, Language & AI** | 4 | Menghubungkan *problem–solution mechanism* secara jelas melalui argumen denda progresif yang diperkuat bukti tangkapan layar grup koordinasi serta deklarasi AI yang lengkap. |
+| **Response & Adaptation** | 3 | Mengakomodasi masukan batas maksimal Rp10.000 dari rekan tim (Afifah) untuk menjawab *hidden concern* dan memastikan pencantumannya di draf SOP. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan kesepakatan aturan SOP yang jelas dan memperkuat rasa kepemilikan bersama di dalam tim MSDM/MSDAT. |
+
+**Total:** 18 / 20
+
+**Prioritas perbaikan:**  
+Menyertakan antisipasi batasan ekstrem (*edge cases*) dan simulasi skenario penerapan sejak pertama kali memaparkan ide solusi agar proses *refinement* berjalan lebih cepat.

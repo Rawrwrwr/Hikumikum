@@ -1,25 +1,102 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
 Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
 
-## Evidence wajib
+## Public character, target, objective, dan TAIDA map
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+### Konteks publikasi dan karakter publik
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Artefak publik pada Minggu 13 adalah rangkaian infografis edukasi sejarah berbentuk *carousel* Instagram berjudul **"Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?"** yang dipublikasikan melalui akun `@sretstgshs` pada **7 Desember 2024** sebagai bagian dari publikasi tugas sejarah ke ruang terbuka. Karena membahas peristiwa sejarah nasional yang sensitif dan memiliki beragam tafsir, komunikasi publik harus dirancang secara ringkas, visual, akurat, serta menggunakan diksi yang hati-hati agar tidak memicu kesalahpahaman maupun bias sepihak.
+
+### Pemetaan *public target*, *objective*, dan alur TAIDA
+
+| Dimensi | Uraian |
+|---|---|
+| **Public character & target** | Audiens terbuka pengguna Instagram, meliputi rekan sebaya/teman sekelas yang mengetahui konteks penugasan sejarah maupun pembaca umum di luar lingkaran pertemanan yang menemukan unggahan secara acak. |
+| **Objective** | Menyampaikan inti pemahaman (*core meaning*) mengenai pengertian, isi pokok, dan enam faktor utama yang membuat Surat Perintah Sebelas Maret (1966) menjadi kontroversial secara ringkas dan mudah dicerna dalam format visual 5 *slide*. |
+| **Attention** | Menggunakan judul pertanyaan langsung yang memicu rasa ingin tahu (*"Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?"*) dipadukan ilustrasi visual bersih dan warna hangat. |
+| **Interest** | Menyusun alur informasi secara runtut: mulai dari definisi dasar (11 Maret 1966), isi kewenangan surat pasca-peristiwa 1965, hingga enam poin kontroversi yang dinomori secara sistematis. |
+| **Desire** | Mendorong pembaca menggulir seluruh *slide* (*carousel*) untuk memahami alasan mengapa dokumen sejarah tersebut terus diperdebatkan dari sisi arsip, proses penyerahan, hingga implikasi demokrasi. |
+| **Action** | Publikasi terbuka di *feed* Instagram (`@sretstgshs`) disertai interaksi respons pembaca pada kolom suka (*likes*) dan komentar publik. |
+
+## Public artifact serta sumber evidence
+
+### Rincian artefak publik
+
+- **Platform & Akun:** Instagram (`@sretstgshs`), unggahan publik tertanggal **7 Desember 2024**.
+- **Format Artefak:** *Carousel* infografis edukasi 5 *slide* dengan struktur ringkas per poin:
+  1. **Slide 1 (`eviweek13-1.jpeg`):** Pengertian dasar Supersemar (Surat Perintah Sebelas Maret, 11 Maret 1966).
+  2. **Slide 2 (`evweek13-2.jpeg`):** Isi pokok surat terkait pemberian kewenangan kepada Soeharto untuk menjaga keamanan dan ketertiban negara di tengah situasi politik pasca-G30S/PKI 1965.
+  3. **Slide 3 (`evweek13-3.jpeg`):** Empat alasan pertama kontroversi (hilangnya dokumen asli, rumusan isi yang umum, dugaan tekanan/paksaan politik, serta dampak politik drastis pasca-surat).
+  4. **Slide 4 (`evweek13-4.jpeg`):** Lanjutan poin kontroversi (misteri perbedaan versi penyerahan surat oleh tokoh militer seperti Basuki Rachmat, M. Jusuf, dan Amir Machmud, serta implikasi terhadap demokrasi).
+
+::: {#fig-evidence-w13 layout-ncol=2}
+
+![Slide 1: Judul pertanyaan pemantik dan definisi dasar Supersemar.](images/eviweek13-1.jpeg){#fig-w13-1}
+
+![Slide 2: Ringkasan isi pokok Supersemar dan konteks situasi tahun 1965–1966.](images/evweek13-2.jpeg){#fig-w13-2}
+
+![Slide 3: Poin 1–4 alasan mengapa Supersemar menjadi kontroversial dalam sejarah.](images/evweek13-3.jpeg){#fig-w13-3}
+
+![Slide 4: Poin 5–6 mengenai misteri versi penyerahan surat dan implikasi demokrasi.](images/evweek13-4.jpeg){#fig-w13-4}
+
+Artefak publik infografis edukasi Supersemar pada akun Instagram `@sretstgshs` (7 Desember 2024).
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Context-collapse/reputation check, response, dan correction bila diperlukan
+
+### Evaluasi *context collapse* dan reputasi
+
+| Aspek evaluasi | Temuan dan langkah mitigasi |
+|---|---|
+| **Risiko *context collapse*** | Pada kolom takarir (*caption*), tertulis *"Ceritanya tugas sejarah..."* yang ditujukan bagi rekan sebaya yang memahami konteks akademik di balik unggahan tersebut. Namun, karena unggahan bersifat publik dan memuat topik politik-sejarah sensitif (transisi Orde Lama ke Orde Baru), pembaca di luar lingkaran pertemanan dapat membacanya sebagai opini politik pribadi tanpa konteks tugas sekolah. |
+| **Penjagaan akurasi & reputasi** | Untuk menjaga kredibilitas dan reputasi di ruang publik, materi infografis tidak memaksakan satu kesimpulan tunggal pada bagian yang masih diperdebatkan sejarawan. Diksi epistemik yang hati-hati digunakan secara konsisten, seperti *"hingga kini belum ditemukan"*, *"Ada spekulasi..."*, dan *"Versi sejarah yang beredar... berbeda-beda"*, sehingga membedakan secara jelas antara fakta kronologis dan diskursus historis. |
+| **Respons audiens** | Unggahan memperoleh respons positif dari audiens terdekat (9 *likes* dan komentar dari `@zippiela`: *"WKWKWKWKWK DI POST"*), yang menunjukkan keterlibatan rekan sebaya sekaligus mengonfirmasi bahwa audiens internal mengenali konteks penugasan tersebut. |
+| **Rencana koreksi (*correction plan*)** | Apabila di kemudian hari muncul koreksi akademis atau pertanyaan publik terkait rujukan historiografi pada kolom komentar, perbaikan dapat dilakukan melalui penambahan catatan rujukan buku sejarah Indonesia di takarir (*caption*) atau penyematan komentar klarifikasi (*pinned comment*) tanpa menghapus jejak diskusi. |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memahami karakteristik pembaca media sosial yang cenderung memindai informasi secara cepat, sehingga materi sejarah yang kompleks dipecah menjadi potongan poin bernomor dengan ilustrasi pendukung (@fig-evidence-w13). |
+| **Objective & state** | Berhasil mentransformasikan tugas sejarah individual menjadi artefak edukasi publik yang mudah dibaca oleh masyarakat luas sambil tetap menjaga netralitas penyajian. |
+| **Repertoire & language** | Menggunakan bahasa Indonesia baku yang lugas pada isi infografis untuk menjaga bobot edukatif, dipadukan dengan pilihan diksi hati-hati (*"spekulasi"*, *"versi sejarah yang beredar"*) pada isu kontroversial, meskipun takarir (*caption*) masih bergaya santai (*"Ceritanya tugas sejarah..."*). |
+| **Response & adaptation** | Menyadari potensi perbedaan pemaknaan antara teman dekat dan publik umum (*context collapse*) dan mengantisipasinya melalui penyajian sudut pandang sejarah yang seimbang di dalam *slide*. |
+| **Agreement/action** | Artefak telah dipublikasikan secara terbuka dan dapat diakses publik (@fig-evidence-w13) sebagai kontribusi literasi sejarah ringkas. |
+| **Relationship outcome** | Memperkuat interaksi positif dengan rekan sebaya sekaligus membangun jejak rekam digital yang informatif dan bertanggung jawab pada akun publik. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan artefak unggahan infografis Instagram ke dalam kerangka analisis *Public Contribution Challenge* (TAIDA publik, *context collapse*, dan *reputation check*).
+- **Prompt atau instruksi penting:** Menginstruksikan AI menganalisis empat tangkapan layar unggahan infografis Supersemar (`eviweek13-1.jpeg` hingga `evweek13-4.jpeg`) ke dalam struktur portofolio Minggu 13 Quarto.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel pemetaan TAIDA publik, matriks *context-collapse/reputation check*, dan tata letak galeri gambar Quarto dari AI; memverifikasi seluruh kutipan teks pada *slide*, nama akun (`@sretstgshs`), tanggal publikasi (7 Desember 2024), serta komentar pembaca agar sesuai persis dengan bukti gambar.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh kutipan teks pada *slide* infografis akurat sesuai sumber unggahan asli dan menggunakan artefak milik pribadi.
+- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa ketika mengunggah materi edukasi atau tugas kuliah ke ruang publik terbuka, penulis harus memperhitungkan fenomena *context collapse*—yakni memastikan isi konten tetap akurat, berimbang, dan dapat dipertanggungjawabkan bahkan ketika dibaca oleh audiens yang tidak mengetahui konteks penugasan awalnya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Menyesuaikan format visual *carousel* bernomor dengan kebiasaan baca audiens media sosial tanpa menyederhanakan substansi sejarah secara berlebihan. |
+| **Objective & State** | 4 | Menyampaikan *core meaning* pengertian, isi, dan enam faktor kontroversi Supersemar secara runtut dalam alur TAIDA publik. |
+| **Repertoire, Language & AI** | 3 | Menggunakan bahasa informatif yang hati-hati pada *slide* infografis beserta 4 bukti visual lengkap (@fig-evidence-w13), meski takarir unggahan masih bersifat kasual. |
+| **Response & Adaptation** | 4 | Mengidentifikasi risiko *context collapse* pada topik sejarah sensitif dan mengimbanginya dengan diksi epistemik yang netral serta rencana klarifikasi rujukan. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan artefak publik nyata yang mendapat respons positif dari audiens, dengan ruang pengembangan pada pencantuman daftar pustaka singkat di takarir unggahan. |
+
+**Total:** 18 / 20
+
+**Prioritas perbaikan:**  
+Menambahkan daftar sumber rujukan historiografi ringkas pada bagian takarir (*caption*) atau *slide* penutup setiap kali memublikasikan konten edukasi publik bertema sejarah agar akuntabilitas akademis semakin kuat.

@@ -1,27 +1,107 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
-## Evidence wajib
+## Person/character/state map dan performance plan
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+### Konteks latihan *capstone* dan keterkaitan dengan paket UAS
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+Halaman ini mendokumentasikan performa integratif Minggu 15 beserta tindak lanjut pengembangan modul bahan ajar pada paket resmi [UAS](../lk/lk-UAS/index.qmd). Artefak nyata yang dikembangkan adalah modul **`K-R01` (*Struktur paper dan pembacaan kritis*, indeks `02.01.01`, tema *research*)** pada repositori `azral1962/kipp-triune-academic-commons` untuk Tim 03, yang memandu mahasiswa sarjana membedah anatomi paper riset empiris (*Abstract, Methods, Results, Discussion*), menerapkan strategi *Three-Pass Approach*, serta mengaudit tanda bahaya klaim ilmiah (*red flags* korelasi vs. kausalitas dan *self-report* vs. indikator objektif).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+### Pemetaan *person*, *character*, dan *state*
 
-{{< include ../includes/evidence-template.md >}}
+| Aktor / Pihak | Karakter & orientasi komunikasi | Objective (tujuan) | State saat interaksi |
+|---|---|---|---|
+| **Ahmad Ibrahim Alhakim (`Rawrwrwr` — Penulis Modul `K-R01`, Tim 03)** | Analitis, berorientasi pada kejelasan struktur pedagogis, serta ketat menjaga verifikasi data empiris dan batas penggunaan AI. | Menyusun modul *Struktur paper dan pembacaan kritis* yang mudah dipahami mahasiswa sarjana, lolos tinjauan lintas tim, dan siap digabungkan ke repositori kelas melalui *Pull Request* individual. | **Action & Revision Ready:** Modul telah melalui peninjauan lintas tim, uji pengguna, serta revisi konten dan siap diperiksa koordinator untuk *merge*. |
+| **Grasella (Reviewer Lintas Tim — Tim 05, Tema 03 *Academic Writing*)** | Kritis, teliti terhadap kejelasan redaksi soal, validitas tautan rujukan, dan kebersihan metadata *Pull Request*. | Memastikan modul `K-R01` memenuhi standar kelengkapan bukti *peer review*, tidak mengandung ambiguitas angka sampel, dan bersih dari *placeholder*. | **Evaluative & Constructive:** Memberikan empat catatan perbaikan substantif pada proses peninjauan lintas tim. |
+| **3 Responden Awal & 2 Penguji Mandiri (Mahasiswa Sarjana di Luar Tim 03, Anonim)** | Pembaca sasaran dengan latar belakang non-pakar metode kuantitatif yang membutuhkan penjelasan istilah statistik dan contoh klaim konkret. | Memahami perbedaan klaim judul vs. bukti tabel *Results* tanpa terhambat jargon statistik maupun format laporan internal. | **Testing & Feedback:** Menguji keterbacaan modul selama sekitar 7 menit tanpa kunci jawaban dan memberikan umpan balik langsung. |
+| **Koordinator & Dosen Pengampu (`azral1962/kipp-triune-academic-commons`)** | Penjaga standar kualitas repositori terbuka kelas dan integritas akademik penggunaan AI. | Memverifikasi kelayakan penggabungan PR `#40` (terkait Issue `#43`) serta memastikan kepatuhan pada etika hak cipta dan privasi data. | **Reviewing:** Meninjau draf final sebelum penggabungan (*merge*). |
+
+### *Performance plan* terintegrasi
+
+1. **Pemetaan kebutuhan berbasis bukti (*discovery*):** Mengidentifikasi tiga hambatan utama pembaca dari wawancara anonim 3 mahasiswa sarjana di luar Tim 03 (navigasi *Methods/Discussion*, risiko ringkasan AI tanpa cek PDF asli, dan kebutuhan contoh *strong vs. weak claims*).
+2. **Penyusunan modul & verifikasi multi-sumber:** Menyusun materi berbasis perbandingan 5 rujukan pada topik konsumsi video pendek dan atensi, dengan memisahkan secara tegas 3 studi PDF *open-access* terverifikasi (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dari 2 artikel berbayar/paywalled (Zhai et al., 2025; Reshma et al., 2026) tanpa mengekstrapolasi angka yang tidak terbuka.
+3. **Siklus *peer review*, uji pengguna, dan revisi PR:** Membuka modul untuk ditinjau rekan lintas tim dan diuji oleh 2 mahasiswa sasaran, lalu mengeksekusi seluruh revisi pada PR `#40`.
+
+## Rekaman/transcript, observer feedback, serta decisive adaptation
+
+### Rekaman bukti review dan uji pengguna (*observer feedback*)
+
+Sebagai bukti pengembangan menuju paket UAS, modul `K-R01` memperoleh umpan balik dari dua sumber evaluasi nyata:
+
+- **Umpan balik *peer reviewer* lintas tim (Grasella — Tim 05):**
+  1. Melengkapi bagian *peer review* dan uji pengguna secara eksplisit.
+  2. Memperjelas redaksi Pertanyaan 2 agar angka gabungan 1.559 responden terbaca jelas berasal dari dua survei terpisah ($N = 1.047 + 512$).
+  3. Memastikan tautan DOI artikel berbayar dapat diakses secara aktif.
+  4. Menghapus *placeholder* `Closes #XX` pada deskripsi *Pull Request*.
+- **Umpan balik uji pengguna mandiri (Penguji 1 dan Penguji 2 di luar Tim 03):**
+  - Kedua penguji menyelesaikan pembacaan dalam waktu sekitar **7 menit** dan berhasil menjawab Pertanyaan 1 (identifikasi temuan non-signifikan pada tes perilaku ANT di studi EEG Yan et al., 2024) serta Pertanyaan 2 (identifikasi 3 *red flags*: klaim kausal dari desain *cross-sectional*, kesalahan instrumen *self-report*, dan generalisasi sampel Tiongkok) tanpa kunci jawaban.
+  - Keduanya menilai tabel perbandingan dan contoh *Strong Claim vs. Weak Claim* paling membantu, tetapi mencatat bahwa istilah neurofisiologi dan statistik (*resting-state EEG*, gelombang *theta* frontal, *serial mediation*, nilai $r$, dan 95% CI) perlu glosarium singkat, serta Penguji 2 menyarankan agar bagian *Masalah dan relevansi* ditulis mengalir murni sebagai bahan ajar tanpa istilah laporan internal.
+
+### *Decisive adaptation* yang dieksekusi
+
+| Masukan pengamat & penguji | Tindakan adaptasi langsung (*decisive adaptation*) |
+|---|---|
+| Istilah statistik dan neurofisiologi (*theta* frontal, *serial mediation*, $r$, 95% CI) memperlambat pemahaman pembaca awam. | Menambahkan blok **Panduan Singkat Membaca Istilah & Statistik Tabel** tepat di bawah matriks perbandingan 5 rujukan. |
+| Bagian *Masalah dan relevansi* masih terasa seperti laporan internal tim. | Menyunting ulang seluruh paragraf pembuka agar mengalir alami sebagai bahan ajar langsung bagi pembaca. |
+| Potensi salah tafsir angka 1.559 responden gabungan dan tautan DOI yang belum terformat klik. | Memperjelas penjumlahan sampel dua studi ($N = 1.047 + 512 = 1.559$) pada soal latihan dan membungkus seluruh URL DOI dengan `<...>` agar aktif diklik. |
+| Kebersihan dokumentasi pengumpulan pada repositori kelas. | Menghapus *placeholder* `Closes #XX` dan menautkan kontribusi secara eksplisit pada **Issue `#43`** serta **Pull Request `#40`** (`azral1962/kipp-triune-academic-commons`). |
+
+## Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection
+
+### Kesepakatan tindakan (*agreement & action*) dan bukti repositori
+
+- **Tindakan yang telah dieksekusi (*Action*):** Seluruh revisi hasil tinjauan Grasella dan uji dua pengguna telah diterapkan pada berkas modul `K-R01` dan diajukan melalui:
+  - **Issue:** <https://github.com/azral1962/kipp-triune-academic-commons/issues/43>
+  - **Pull Request:** <https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780>
+- **Pengelolaan *specific disagreement* / batasan sumber:** Alih-alih memaksakan ringkasan isi dari dua artikel yang terkunci *paywall* (Zhai et al., 2025 dan Reshma et al., 2026) demi kelengkapan tabel, saya mengambil sikap tegas untuk hanya mencantumkan metadata terverifikasi dari halaman jurnal resmi dan menuliskan secara eksplisit bahwa detail statistik tidak diekstrapolasi karena PDF tidak terbuka.
+- **Relationship outcome:** Kolaborasi lintas tim dengan reviewer Tim 05 (Grasella) serta keterlibatan 5 partisipan luar tim (3 responden wawancara + 2 penguji mandiri) berjalan saling mendukung dan menghasilkan bahan ajar yang lebih empatik terhadap kebutuhan pembaca pemula.
+- **AI critique (evaluasi kritis penggunaan AI):** AI membantu menyusun kerangka awal *Three-Pass Approach*, struktur tabel, glosarium statistik, dan draf soal latihan. Namun, AI tidak dapat dipercaya untuk memverifikasi angka statistik mentah, membedakan artikel *open-access* vs. *paywalled*, maupun menguji keterbacaan nyata bagi mahasiswa; seluruh validasi angka, DOI, penghapusan *placeholder* PR, dan uji pengguna dilakukan langsung oleh manusia.
+- **Refleksi menyeluruh (Minggu 06–15):** Rangkaian pembelajaran dari negosiasi anggaran media (*Week 06*), penegakan aturan berbasis empati (*Week 07*), koordinasi teknis tim dan lintaskomunitas (*Week 09–12*), publikasi edukasi bertanggung jawab (*Week 13*), hingga perancangan batas penggunaan AI dan pengembangan modul `K-R01` (*Week 14–15*) membuktikan bahwa komunikasi yang efektif selalu mengutamakan pemahaman terhadap kebutuhan audiens (*person*), kejujuran atas batas bukti, dan kesediaan merevisi karya berdasarkan umpan balik nyata.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Menyesuaikan tingkat penjelasan teknis pada modul `K-R01` dengan profil pembaca mahasiswa sarjana yang membutuhkan panduan praktis membaca *Methods* dan *Results*. |
+| **Objective & state** | Mengarahkan penyusunan bahan ajar dari temuan masalah pembaca (*discovery*) menuju modul teruji yang siap digabungkan pada PR `#40`. |
+| **Repertoire & language** | Mengubah gaya bahasa laporan internal menjadi bahasa pedagogis yang mengalir serta menambahkan panduan istilah statistik ringkas berdasarkan temuan uji pengguna. |
+| **Response & adaptation** | Menindaklanjuti seluruh poin masukan reviewer lintas tim (Grasella) dan dua penguji mandiri secara konkret dalam revisi PR `#40`. |
+| **Agreement/action** | Menghasilkan artefak modul terverifikasi pada Issue `#43` dan PR `#40` dengan perlindungan privasi responden anonim dan kepatuhan hak cipta PDF. |
+| **Relationship outcome** | Membangun interaksi lintas tim yang konstruktif di repositori kelas serta menjaga kredibilitas akademik di hadapan koordinator dan penguji. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) untuk membantu menyusun kerangka penjelasan *Three-Pass Approach*, matriks perbandingan metode, glosarium statistik ringkas, draf soal latihan modul `K-R01`, serta struktur halaman *Capstone Performance Portfolio* Minggu 15.
+- **Prompt atau instruksi penting:** Menginstruksikan AI menyusun kerangka pedagogis bahan ajar pembacaan kritis paper serta merangkum proses *peer review*, uji pengguna, dan revisi PR `#40` ke dalam struktur Minggu 15 Quarto.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan struktur tabel pemetaan aktor, matriks adaptasi revisi, dan kerangka refleksi; menolak ekstrapolasi isi dua paper berbayar (*paywalled*) serta memverifikasi manual seluruh angka sampel ($N$), nilai statistik ($r$, $p$, 95% CI), DOI, dan tautan GitHub.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh angka dan kutipan sesuai dengan PDF terbuka dan metadata jurnal resmi, menjaga anonimitas 3 responden awal serta 2 penguji mandiri, dan tidak mengunggah salinan PDF berhak cipta ke repositori publik.
+- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa kualitas sebuah artefak komunikasi edukatif tidak ditentukan oleh seberapa cepat draf pertama selesai, melainkan oleh ketelitian memverifikasi bukti primer dan keterbukaan merevisi karya setelah diuji langsung oleh pembaca sasaran.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Merancang modul `K-R01` sesuai kebutuhan nyata mahasiswa sarjana hasil wawancara awal dan uji dua pengguna luar tim. |
+| **Objective & State** | 4 | Menyelesaikan siklus pengembangan modul dari identifikasi masalah hingga siap *merge* pada PR `#40` (Issue `#43`). |
+| **Repertoire, Language & AI** | 3 | Menyajikan penjelasan terstruktur disertai glosarium statistik, verifikasi manual 5 DOI, dan pemisahan tegas studi terbuka vs. berbayar. |
+| **Response & Adaptation** | 4 | Mengeksekusi lima revisi konkret berdasarkan masukan reviewer Tim 05 (Grasella) dan dua penguji mandiri. |
+| **Agreement, Action & Relationship** | 3 | Menjaga anonimitas partisipan uji, kepatuhan hak cipta, dan kolaborasi lintas tim yang konstruktif di repositori kelas. |
+
+**Total:** 18 / 20
+
+**Prioritas perbaikan:**  
+Memantau pemeriksaan akhir koordinator pada PR `#40` hingga status berubah dari *draft* menjadi *merged* di repositori utama kelas.
