@@ -1,13 +1,14 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 03 (*Hikumikum*) — Ahmad Ibrahim Alhakim (18225013) | Tema 02: *AI for Literature Research* (`02-literature-research`) | Artefak Triune: `K-R01` ([Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) · [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)) | Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons> | Periode: Desember 2026 | Status: **Siap dinilai**.
 
-
+- [Laporan Paper TAIDA (`paper.qmd`)](paper.qmd)
+- [Presentasi Slides TAIDA (`slides.qmd`)](slides.qmd)
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
@@ -15,10 +16,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi anggota dapat ditelusuri (`K-R01` — Issue #43 & PR #40).
+- [x] Review tim lain (Tim 05), uji 2 pengguna, perubahan dan validasi tercatat.
+- [x] Laporan `paper.qmd` dan presentasi `slides.qmd` berbasis TAIDA tertaut pada indeks.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Metadata status diubah menjadi **Siap dinilai**.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

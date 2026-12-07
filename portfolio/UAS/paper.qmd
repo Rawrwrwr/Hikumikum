@@ -1,0 +1,53 @@
+---
+title: "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01"
+subtitle: "Laporan Artefak UAS KIPP Triune Academic Commons — Pendekatan TAIDA (Fokus: Problem Akademik)"
+author: "Ahmad Ibrahim Alhakim (18225013) — Tim 03"
+date: "2026-12-07"
+---
+
+[Kembali ke Indeks UAS](index.qmd) · [Buka Versi Slide Deck](slides.qmd)
+
+## Abstrak
+Pemanfaatan kecerdasan buatan (AI) untuk meringkas literatur ilmiah mempercepat proses studi pustaka mahasiswa, tetapi sering memicu problem akademik serius: mengutip klaim kausal atau menyamaratakan temuan hanya dari judul dan abstrak tanpa memeriksa bagian *Methods* dan *Results* pada paper asli. Laporan ini memaparkan perancangan dan validasi artefak pengetahuan **`K-R01` (*Struktur paper dan pembacaan kritis*, kode indeks `02.01.01`)** pada repositori *KIPP Triune Academic Commons*. Menggunakan kerangka komunikasi **TAIDA** (*Target, Attention, Interest, Desire, Action*), laporan ini menjelaskan bagaimana `K-R01` membekali mahasiswa dengan strategi pembacaan tiga tahap (*Three-Pass Approach*) dan daftar periksa empat tanda bahaya (*Critical Reading Red Flags*). Hasil *peer review* lintas tim dan uji coba terhadap dua pengguna eksternal menunjukkan modul ini dapat dipelajari dalam waktu ±7 menit dan efektif melatih pembaca mengaudit klaim ilmiah secara kritis sebelum mengutipnya.
+
+---
+
+## 1. Target (*Target*)
+Artefak `K-R01` ditujukan kepada **mahasiswa sarjana (S1)** dari berbagai disiplin ilmu yang sedang menyusun tinjauan pustaka, makalah kuliah, maupun proposal tugas akhir dengan bantuan AI, serta dosen atau asisten mata kuliah yang membutuhkan bahan ajar terstruktur untuk melatih ketelitian membaca artikel riset empiris.
+
+## 2. Perhatian (*Attention* — Problem Akademik yang Terjadi)
+Dalam praktik penulisan akademik mahasiswa, terdapat kesenjangan antara kecepatan memperoleh ringkasan literatur berbantuan AI dan ketepatan memahami bukti ilmiah yang sebenarnya. Ketika mahasiswa hanya mengandalkan **Judul**, **Abstrak**, atau **ringkasan AI**, muncul tiga kesalahan sitasi yang berulang:
+
+1. **Menganggap korelasi statistik sebagai hubungan sebab-akibat:** Mahasiswa kerap menulis kalimat *"penelitian membuktikan X merusak Y"* dari studi survei satu waktu (*cross-sectional*) yang sebenarnya hanya mengukur korelasi.
+2. **Menyamakan persepsi diri (*self-report*) dengan kapasitas kognitif aktual:** Skor kuesioner mengenai seberapa fokus seseorang merasa dirinya bekerja dikutip seolah-olah merupakan hasil pengujian performa otak di laboratorium.
+3. **Melewatkan indikator perilaku yang tidak signifikan:** Sebagai bukti konkret yang diaudit dalam modul ini, studi EEG oleh Yan et al. (2024) berjudul *"Mobile phone short video use negatively impacts attention functions: an EEG study"* memberi kesan bahwa penggunaan video pendek langsung menurunkan performa perhatian. Namun, pemeriksaan pada subbab *Results* (3.2.2) membuktikan bahwa skor kecepatan reaksi perilaku pada *Attention Network Test* (ANT) **tidak berkorelasi signifikan ($p > 0,05$)**; korelasi negatif hanya muncul pada daya gelombang *theta* frontal saat konflik kognitif ($r = -0,395, p = 0,007$). Demikian pula, survei *cross-sectional* oleh Xie et al. (2023, $N = 1.047$) dan Wang et al. (2026, $N = 512$) menggunakan kuesioner *self-report* yang mengukur *persepsi* kontrol atensi, bukan kapasitas objektif.
+
+Jika ringkasan AI diterima tanpa audit manusia, nuansa metodologis seperti ini hilang dan menghasilkan argumen akademik yang keliru.
+
+## 3. Minat (*Interest* — Solusi yang Dibangun dalam Artefak `K-R01`)
+Untuk memutus kebiasaan pembacaan dangkal tersebut, disusun modul pengetahuan **`K-R01` (*Struktur paper dan pembacaan kritis*)** pada jalur pembelajaran *AI for Literature Research* (`topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd`) dengan empat komponen utama:
+
+- **Anatomi Empat Bagian Inti Paper Empiris:** Tabel referensi praktis yang memetakan fungsi serta titik pemeriksaan wajib pada bagian **Abstrak, Metode, Hasil, dan Diskusi**.
+- **Strategi Pembacaan Tiga Tahap (*Three-Pass Approach*):**
+  - *Pass 1 — Pemindaian Struktur (5–10 menit):* Membaca Judul, Abstrak, seluruh subjudul, dan penutup Diskusi untuk menangkap klaim utama dan jenis desain penelitian.
+  - *Pass 2 — Pemeriksaan Bukti (Methods & Results):* Memeriksa ukuran dan karakteristik sampel ($N$), jenis instrumen (tes objektif/EEG vs. kuesioner *self-report*), serta membedakan hasil yang signifikan ($p < 0,05$) dari yang non-signifikan.
+  - *Pass 3 — Audit Kritis (Discussion & Limitations):* Mencocokkan interpretasi penulis dengan tabel data hasil serta membaca paragraf keterbatasan (*Limitations*).
+- **Daftar Periksa Empat Tanda Bahaya (*Critical Reading Red Flags*):** Panduan mendeteksi judul kausal pada studi potong lintang, bias penyamaan *self-report* dengan fungsi biologis, pengabaian temuan non-signifikan, serta generalisasi sampel terbatas ke seluruh populasi dunia.
+- **Matriks Komparatif 5 Paper & Panduan Statistik Ringkas:** Penerapan langsung pada lima rujukan bertema video pendek dan atensi (Xie et al., 2023; Yan et al., 2024; Zhai et al., 2025; Wang et al., 2026; Reshma et al., 2026) yang memisahkan secara ketat 3 PDF *open-access* terverifikasi dari 2 artikel berbayar (*paywalled*), dilengkapi kotak panduan membaca koefisien $r$, 95% CI, *serial mediation*, dan gelombang *theta* frontal, serta contoh koreksi *Weak Claim* menjadi *Strong Claim*.
+
+## 4. Keinginan (*Desire* — Bukti Validasi dan Batasan Artefak)
+Kelayakan dan efektivitas `K-R01` didukung oleh empat bukti verifikasi berlapis:
+
+1. **Pemetaan Kebutuhan (*Discovery*):** Wawancara anonim terhadap 3 mahasiswa S1 di luar Tim 03 mengonfirmasi bahwa hambatan terbesar mahasiswa adalah menavigasi istilah teknis di bagian *Methods*/*Discussion* serta membutuhkan contoh konkret mengaudit klaim AI.
+2. **Validasi Struktur Repositori:** Berkas `02-01-01-k-r01.qmd` lolos pemeriksaan otomatis melalui `python scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`).
+3. ***Peer Review* Lintas Tim:** Reviewer dari Tim 05 (Grasella — Tema 03 *Academic Writing*) memeriksa kelengkapan modul pada [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100). Masukan reviewer ditindaklanjuti dengan memperjelas bahwa angka $1.559$ responden pada soal latihan merupakan gabungan dua survei terpisah (Xie et al., 2023 dengan $N = 1.047$ dan Wang et al., 2026 dengan $N = 512$), memformat seluruh URL DOI agar aktif diklik, serta menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43).
+4. **Uji Pengguna Eksternal:** Dua mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2) membaca modul dan mengerjakan 2 soal latihan secara mandiri tanpa kunci jawaban. Keduanya menyelesaikan bacaan dalam **±7 menit** dan menjawab seluruh soal studi kasus secara tepat. Umpan balik penguji mengenai istilah statistik dan neurofisiologi juga telah ditindaklanjuti dengan menambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel**.
+
+**Batasan Artefak:** Modul ini difokuskan pada artikel riset empiris kuantitatif dan belum mencakup rubrik evaluasi khusus untuk tinjauan sistematis (*systematic review*) maupun penelitian kualitatif murni.
+
+## 5. Tindakan (*Action* — Ajakan Penggunaan Artefak)
+Mahasiswa, peneliti pemula, maupun tim pengembang lain dapat langsung menerapkan `K-R01` dalam alur kerja akademik melalui tiga langkah berikut:
+
+1. **Akses dan Pelajari Modul:** Buka `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` pada repositori [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)) dan kerjakan dua soal latihan di bagian akhir untuk menguji ketelitian bacaan Anda.
+2. **Jadikan Daftar Periksa Sebelum Sitasi:** Terapkan alur *Three-Pass Approach* dan empat *Red Flags* setiap kali memeriksa ringkasan jurnal dari AI sebelum menyalinnya ke dalam tugas kuliah.
+3. **Lanjutkan ke Rangkaian Artefak Tim 03:** Setelah menguasai fondasi konseptual di `K-R01`, lanjutkan ke keterampilan pembacaan berbantuan AI pada **`S-R01`** (`02.02.01`), templat *prompt* **`P-R01`** (`02.03.01`), dan studi kasus sintesis lima paper **`C-R01`** (`02.04.01`).

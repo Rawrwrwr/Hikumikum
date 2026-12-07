@@ -1,0 +1,70 @@
+---
+title: "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)"
+subtitle: "Pendekatan TAIDA — Fokus: Problem Akademik"
+author: "Ahmad Ibrahim Alhakim (18225013) — Tim 03"
+date: "2026-12-07"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: slide
+    scrollable: true
+---
+
+## Target: Siapa yang Membutuhkan `K-R01`?
+
+- **Mahasiswa Sarjana (S1)** yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan AI.
+- **Dosen & Asisten Mata Kuliah** yang membutuhkan bahan ajar praktis mengenai pembacaan kritis jurnal empiris.
+- **Peran dalam Kurikulum:** Modul fondasi (`02.01.01`) sebelum keterampilan `S-R01`, *prompt* `P-R01`, dan studi kasus `C-R01`.
+
+---
+
+## Attention: Problem Akademik Saat Mengutip Paper
+
+Mahasiswa sering mengutip **Judul**, **Abstrak**, atau **ringkasan AI** tanpa memeriksa bagian *Methods* dan *Results*:
+
+- **Korelasi Dianggap Kausalitas:** Menyimpulkan *"X merusak Y"* dari survei satu waktu (*cross-sectional*).
+- **Persepsi Dianggap Kapasitas Aktual:** Menyamakan skor kuesioner *self-report* dengan tes kognitif objektif.
+- **Bukti Nyata (Yan et al., 2024):**
+  - Judul menyebut: *"Mobile phone short video use negatively impacts attention functions"*.
+  - Data di subbab *Results*: Kecepatan reaksi perilaku (ANT) **tidak signifikan ($p > 0,05$)**; korelasi hanya muncul pada gelombang otak *theta* frontal ($r = -0,395$).
+
+---
+
+## Interest: Solusi dalam Modul `K-R01`
+
+1. **Anatomi 4 Bagian Paper Empiris:** Matriks fokus audit pada *Abstrak, Metode, Hasil,* dan *Diskusi*.
+2. **Strategi *Three-Pass Approach*:**
+   - **Pass 1 (5–10 mnt):** Pindai struktur, jenis desain studi, dan klaim utama.
+   - **Pass 2 (*Methods* & *Results*):** Audit sampel ($N$), instrumen (tes/EEG vs. *self-report*), dan signifikansi ($p$, $r$, 95% CI).
+   - **Pass 3 (*Discussion* & *Limitations*):** Cocokkan klaim dengan data serta cek keterbatasan studi.
+3. **4 *Critical Reading Red Flags*:** Daftar periksa cepat untuk mendeteksi klaim berlebihan sebelum sitasi.
+
+---
+
+## Penerapan Nyata & Transparansi Sumber
+
+- **Audit 5 Rujukan (Video Pendek & Atensi):**
+  - **3 PDF *Open-Access* Terverifikasi:** Xie et al. (2023, $N=1.047$), Yan et al. (2024, $N=45$), dan Wang et al. (2026, $N=512$).
+  - **2 Sumber Berbayar (*Paywalled*):** Zhai et al. (2025) & Reshma et al. (2026) dibatasi ketat pada metadata publik tanpa menebak angka statistik.
+- **Fitur Ramah Pembaca:** Kotak panduan membaca istilah statistik/EEG ($r$, 95% CI, *serial mediation*, gelombang *theta*) serta kontras *Weak Claim vs. Strong Claim*.
+
+---
+
+## Desire: Bukti Validasi & Hasil Uji Pengguna
+
+- **Lolos Skrip Repositori:** `python scripts/check_artifacts.py` berstatus **PASS** pada [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40).
+- ***Peer Review* Lintas Tim (Grasella, Tim 05):**
+  - Memperjelas sampel gabungan ($N = 1.047 + 512 = 1.559$) pada soal latihan.
+  - Mengaktifkan seluruh tautan DOI dan menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43).
+- **Uji 2 Pengguna Eksternal (di luar Tim 03):**
+  - Waktu baca **±7 menit** dengan ketepatan 100% pada 2 soal studi kasus.
+  - Menghasilkan penambahan glosarium statistik/EEG bagi pembaca pemula.
+
+---
+
+## Action: Gunakan `K-R01` Sebelum Mengutip Paper
+
+1. **Akses Artefak:** Buka `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` di [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)).
+2. **Audit PDF Asli:** Terapkan *Three-Pass Approach* dan 4 *Red Flags* setiap kali memakai ringkasan AI untuk tinjauan pustaka.
+3. **Lanjutkan Alur Tim 03:** Gunakan `K-R01` bersama `S-R01`, `P-R01`, dan `C-R01` untuk menyusun sintesis literatur yang akurat.
