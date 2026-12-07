@@ -2115,6 +2115,55 @@
     "text": "Tindak lanjut dan batas bukti\n\n\n\n\n\n\n\n\n\n\n\nLangkah\nPenanggung jawab\nWaktu\nDukungan\nIndikator/cara evaluasi\nStatus rencana/pelaksanaan\n\n\n\n\nPenerapan CTE pada tugas database\nAhmad Ibrahim Alhakim\nPengerjaan Tugas\nMySQL/MariaDB Docs\nQuery berhasil di-execute per modul\nRencana Pelaksanaan\n\n\n\nKonfirmasi akhir: Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap."
   },
   {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "",
+    "text": "Kembali ke Indeks UAS · Buka Versi Slide Deck"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#abstrak",
+    "href": "portfolio/UAS/paper.html#abstrak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "Abstrak",
+    "text": "Abstrak\nPemanfaatan kecerdasan buatan (AI) untuk meringkas literatur ilmiah mempercepat proses studi pustaka mahasiswa, tetapi sering memicu problem akademik serius: mengutip klaim kausal atau menyamaratakan temuan hanya dari judul dan abstrak tanpa memeriksa bagian Methods dan Results pada paper asli. Laporan ini memaparkan perancangan dan validasi artefak pengetahuan K-R01 (Struktur paper dan pembacaan kritis, kode indeks 02.01.01) pada repositori KIPP Triune Academic Commons. Menggunakan kerangka komunikasi TAIDA (Target, Attention, Interest, Desire, Action), laporan ini menjelaskan bagaimana K-R01 membekali mahasiswa dengan strategi pembacaan tiga tahap (Three-Pass Approach) dan daftar periksa empat tanda bahaya (Critical Reading Red Flags). Hasil peer review lintas tim dan uji coba terhadap dua pengguna eksternal menunjukkan modul ini dapat dipelajari dalam waktu ±7 menit dan efektif melatih pembaca mengaudit klaim ilmiah secara kritis sebelum mengutipnya."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#target-target",
+    "href": "portfolio/UAS/paper.html#target-target",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "1. Target (Target)",
+    "text": "1. Target (Target)\nArtefak K-R01 ditujukan kepada mahasiswa sarjana (S1) dari berbagai disiplin ilmu yang sedang menyusun tinjauan pustaka, makalah kuliah, maupun proposal tugas akhir dengan bantuan AI, serta dosen atau asisten mata kuliah yang membutuhkan bahan ajar terstruktur untuk melatih ketelitian membaca artikel riset empiris."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#perhatian-attention-problem-akademik-yang-terjadi",
+    "href": "portfolio/UAS/paper.html#perhatian-attention-problem-akademik-yang-terjadi",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "2. Perhatian (Attention — Problem Akademik yang Terjadi)",
+    "text": "2. Perhatian (Attention — Problem Akademik yang Terjadi)\nDalam praktik penulisan akademik mahasiswa, terdapat kesenjangan antara kecepatan memperoleh ringkasan literatur berbantuan AI dan ketepatan memahami bukti ilmiah yang sebenarnya. Ketika mahasiswa hanya mengandalkan Judul, Abstrak, atau ringkasan AI, muncul tiga kesalahan sitasi yang berulang:\n\nMenganggap korelasi statistik sebagai hubungan sebab-akibat: Mahasiswa kerap menulis kalimat “penelitian membuktikan X merusak Y” dari studi survei satu waktu (cross-sectional) yang sebenarnya hanya mengukur korelasi.\nMenyamakan persepsi diri (self-report) dengan kapasitas kognitif aktual: Skor kuesioner mengenai seberapa fokus seseorang merasa dirinya bekerja dikutip seolah-olah merupakan hasil pengujian performa otak di laboratorium.\nMelewatkan indikator perilaku yang tidak signifikan: Sebagai bukti konkret yang diaudit dalam modul ini, studi EEG oleh Yan et al. (2024) berjudul “Mobile phone short video use negatively impacts attention functions: an EEG study” memberi kesan bahwa penggunaan video pendek langsung menurunkan performa perhatian. Namun, pemeriksaan pada subbab Results (3.2.2) membuktikan bahwa skor kecepatan reaksi perilaku pada Attention Network Test (ANT) tidak berkorelasi signifikan (\\(p &gt; 0,05\\)); korelasi negatif hanya muncul pada daya gelombang theta frontal saat konflik kognitif (\\(r = -0,395, p = 0,007\\)). Demikian pula, survei cross-sectional oleh Xie et al. (2023, \\(N = 1.047\\)) dan Wang et al. (2026, \\(N = 512\\)) menggunakan kuesioner self-report yang mengukur persepsi kontrol atensi, bukan kapasitas objektif.\n\nJika ringkasan AI diterima tanpa audit manusia, nuansa metodologis seperti ini hilang dan menghasilkan argumen akademik yang keliru."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#minat-interest-solusi-yang-dibangun-dalam-artefak-k-r01",
+    "href": "portfolio/UAS/paper.html#minat-interest-solusi-yang-dibangun-dalam-artefak-k-r01",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "3. Minat (Interest — Solusi yang Dibangun dalam Artefak K-R01)",
+    "text": "3. Minat (Interest — Solusi yang Dibangun dalam Artefak K-R01)\nUntuk memutus kebiasaan pembacaan dangkal tersebut, disusun modul pengetahuan K-R01 (Struktur paper dan pembacaan kritis) pada jalur pembelajaran AI for Literature Research (topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd) dengan empat komponen utama:\n\nAnatomi Empat Bagian Inti Paper Empiris: Tabel referensi praktis yang memetakan fungsi serta titik pemeriksaan wajib pada bagian Abstrak, Metode, Hasil, dan Diskusi.\nStrategi Pembacaan Tiga Tahap (Three-Pass Approach):\n\nPass 1 — Pemindaian Struktur (5–10 menit): Membaca Judul, Abstrak, seluruh subjudul, dan penutup Diskusi untuk menangkap klaim utama dan jenis desain penelitian.\nPass 2 — Pemeriksaan Bukti (Methods & Results): Memeriksa ukuran dan karakteristik sampel (\\(N\\)), jenis instrumen (tes objektif/EEG vs. kuesioner self-report), serta membedakan hasil yang signifikan (\\(p &lt; 0,05\\)) dari yang non-signifikan.\nPass 3 — Audit Kritis (Discussion & Limitations): Mencocokkan interpretasi penulis dengan tabel data hasil serta membaca paragraf keterbatasan (Limitations).\n\nDaftar Periksa Empat Tanda Bahaya (Critical Reading Red Flags): Panduan mendeteksi judul kausal pada studi potong lintang, bias penyamaan self-report dengan fungsi biologis, pengabaian temuan non-signifikan, serta generalisasi sampel terbatas ke seluruh populasi dunia.\nMatriks Komparatif 5 Paper & Panduan Statistik Ringkas: Penerapan langsung pada lima rujukan bertema video pendek dan atensi (Xie et al., 2023; Yan et al., 2024; Zhai et al., 2025; Wang et al., 2026; Reshma et al., 2026) yang memisahkan secara ketat 3 PDF open-access terverifikasi dari 2 artikel berbayar (paywalled), dilengkapi kotak panduan membaca koefisien \\(r\\), 95% CI, serial mediation, dan gelombang theta frontal, serta contoh koreksi Weak Claim menjadi Strong Claim."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#keinginan-desire-bukti-validasi-dan-batasan-artefak",
+    "href": "portfolio/UAS/paper.html#keinginan-desire-bukti-validasi-dan-batasan-artefak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "4. Keinginan (Desire — Bukti Validasi dan Batasan Artefak)",
+    "text": "4. Keinginan (Desire — Bukti Validasi dan Batasan Artefak)\nKelayakan dan efektivitas K-R01 didukung oleh empat bukti verifikasi berlapis:\n\nPemetaan Kebutuhan (Discovery): Wawancara anonim terhadap 3 mahasiswa S1 di luar Tim 03 mengonfirmasi bahwa hambatan terbesar mahasiswa adalah menavigasi istilah teknis di bagian Methods/Discussion serta membutuhkan contoh konkret mengaudit klaim AI.\nValidasi Struktur Repositori: Berkas 02-01-01-k-r01.qmd lolos pemeriksaan otomatis melalui python scripts/check_artifacts.py (PASS: 42 artifacts, 6 learning paths).\nPeer Review Lintas Tim: Reviewer dari Tim 05 (Grasella — Tema 03 Academic Writing) memeriksa kelengkapan modul pada PR #40. Masukan reviewer ditindaklanjuti dengan memperjelas bahwa angka \\(1.559\\) responden pada soal latihan merupakan gabungan dua survei terpisah (Xie et al., 2023 dengan \\(N = 1.047\\) dan Wang et al., 2026 dengan \\(N = 512\\)), memformat seluruh URL DOI agar aktif diklik, serta menautkan Issue #43.\nUji Pengguna Eksternal: Dua mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2) membaca modul dan mengerjakan 2 soal latihan secara mandiri tanpa kunci jawaban. Keduanya menyelesaikan bacaan dalam ±7 menit dan menjawab seluruh soal studi kasus secara tepat. Umpan balik penguji mengenai istilah statistik dan neurofisiologi juga telah ditindaklanjuti dengan menambahkan kotak Panduan Singkat Membaca Istilah & Statistik Tabel.\n\nBatasan Artefak: Modul ini difokuskan pada artikel riset empiris kuantitatif dan belum mencakup rubrik evaluasi khusus untuk tinjauan sistematis (systematic review) maupun penelitian kualitatif murni."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#tindakan-action-ajakan-penggunaan-artefak",
+    "href": "portfolio/UAS/paper.html#tindakan-action-ajakan-penggunaan-artefak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "5. Tindakan (Action — Ajakan Penggunaan Artefak)",
+    "text": "5. Tindakan (Action — Ajakan Penggunaan Artefak)\nMahasiswa, peneliti pemula, maupun tim pengembang lain dapat langsung menerapkan K-R01 dalam alur kerja akademik melalui tiga langkah berikut:\n\nAkses dan Pelajari Modul: Buka topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd pada repositori KIPP Triune Academic Commons (PR #40) dan kerjakan dua soal latihan di bagian akhir untuk menguji ketelitian bacaan Anda.\nJadikan Daftar Periksa Sebelum Sitasi: Terapkan alur Three-Pass Approach dan empat Red Flags setiap kali memeriksa ringkasan jurnal dari AI sebelum menyalinnya ke dalam tugas kuliah.\nLanjutkan ke Rangkaian Artefak Tim 03: Setelah menguasai fondasi konseptual di K-R01, lanjutkan ke keterampilan pembacaan berbantuan AI pada S-R01 (02.02.01), templat prompt P-R01 (02.03.01), dan studi kasus sintesis lima paper C-R01 (02.04.01)."
+  },
+  {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
@@ -6136,7 +6185,7 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: Tim 03 (Hikumikum) — Ahmad Ibrahim Alhakim (18225013) | Tema 02: AI for Literature Research (02-literature-research) | Artefak Triune: K-R01 (Issue #43 · PR #40) | Repo resmi: https://github.com/azral1962/kipp-triune-academic-commons | Periode: Desember 2026 | Status: Siap dinilai.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -6147,11 +6196,53 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi anggota dapat ditelusuri (K-R01 — Issue #43 & PR #40).\nReview tim lain (Tim 05), uji 2 pengguna, perubahan dan validasi tercatat.\nLaporan paper.qmd dan presentasi slides.qmd berbasis TAIDA tertaut pada indeks.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nMetadata status diubah menjadi Siap dinilai.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#target-siapa-yang-membutuhkan-k-r01",
+    "href": "portfolio/UAS/slides.html#target-siapa-yang-membutuhkan-k-r01",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Target: Siapa yang Membutuhkan K-R01?",
+    "text": "Target: Siapa yang Membutuhkan K-R01?\n\nMahasiswa Sarjana (S1) yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan AI.\nDosen & Asisten Mata Kuliah yang membutuhkan bahan ajar praktis mengenai pembacaan kritis jurnal empiris.\nPeran dalam Kurikulum: Modul fondasi (02.01.01) sebelum keterampilan S-R01, prompt P-R01, dan studi kasus C-R01."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#attention-problem-akademik-saat-mengutip-paper",
+    "href": "portfolio/UAS/slides.html#attention-problem-akademik-saat-mengutip-paper",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Attention: Problem Akademik Saat Mengutip Paper",
+    "text": "Attention: Problem Akademik Saat Mengutip Paper\nMahasiswa sering mengutip Judul, Abstrak, atau ringkasan AI tanpa memeriksa bagian Methods dan Results:\n\nKorelasi Dianggap Kausalitas: Menyimpulkan “X merusak Y” dari survei satu waktu (cross-sectional).\nPersepsi Dianggap Kapasitas Aktual: Menyamakan skor kuesioner self-report dengan tes kognitif objektif.\nBukti Nyata (Yan et al., 2024):\n\nJudul menyebut: “Mobile phone short video use negatively impacts attention functions”.\nData di subbab Results: Kecepatan reaksi perilaku (ANT) tidak signifikan (\\(p &gt; 0,05\\)); korelasi hanya muncul pada gelombang otak theta frontal (\\(r = -0,395\\))."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#interest-solusi-dalam-modul-k-r01",
+    "href": "portfolio/UAS/slides.html#interest-solusi-dalam-modul-k-r01",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Interest: Solusi dalam Modul K-R01",
+    "text": "Interest: Solusi dalam Modul K-R01\n\nAnatomi 4 Bagian Paper Empiris: Matriks fokus audit pada Abstrak, Metode, Hasil, dan Diskusi.\nStrategi Three-Pass Approach:\n\nPass 1 (5–10 mnt): Pindai struktur, jenis desain studi, dan klaim utama.\nPass 2 (Methods & Results): Audit sampel (\\(N\\)), instrumen (tes/EEG vs. self-report), dan signifikansi (\\(p\\), \\(r\\), 95% CI).\nPass 3 (Discussion & Limitations): Cocokkan klaim dengan data serta cek keterbatasan studi.\n\n4 Critical Reading Red Flags: Daftar periksa cepat untuk mendeteksi klaim berlebihan sebelum sitasi."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#penerapan-nyata-transparansi-sumber",
+    "href": "portfolio/UAS/slides.html#penerapan-nyata-transparansi-sumber",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Penerapan Nyata & Transparansi Sumber",
+    "text": "Penerapan Nyata & Transparansi Sumber\n\nAudit 5 Rujukan (Video Pendek & Atensi):\n\n3 PDF Open-Access Terverifikasi: Xie et al. (2023, \\(N=1.047\\)), Yan et al. (2024, \\(N=45\\)), dan Wang et al. (2026, \\(N=512\\)).\n2 Sumber Berbayar (Paywalled): Zhai et al. (2025) & Reshma et al. (2026) dibatasi ketat pada metadata publik tanpa menebak angka statistik.\n\nFitur Ramah Pembaca: Kotak panduan membaca istilah statistik/EEG (\\(r\\), 95% CI, serial mediation, gelombang theta) serta kontras Weak Claim vs. Strong Claim."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#desire-bukti-validasi-hasil-uji-pengguna",
+    "href": "portfolio/UAS/slides.html#desire-bukti-validasi-hasil-uji-pengguna",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Desire: Bukti Validasi & Hasil Uji Pengguna",
+    "text": "Desire: Bukti Validasi & Hasil Uji Pengguna\n\nLolos Skrip Repositori: python scripts/check_artifacts.py berstatus PASS pada PR #40.\nPeer Review Lintas Tim (Grasella, Tim 05):\n\nMemperjelas sampel gabungan (\\(N = 1.047 + 512 = 1.559\\)) pada soal latihan.\nMengaktifkan seluruh tautan DOI dan menautkan Issue #43.\n\nUji 2 Pengguna Eksternal (di luar Tim 03):\n\nWaktu baca ±7 menit dengan ketepatan 100% pada 2 soal studi kasus.\nMenghasilkan penambahan glosarium statistik/EEG bagi pembaca pemula."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#action-gunakan-k-r01-sebelum-mengutip-paper",
+    "href": "portfolio/UAS/slides.html#action-gunakan-k-r01-sebelum-mengutip-paper",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Action: Gunakan K-R01 Sebelum Mengutip Paper",
+    "text": "Action: Gunakan K-R01 Sebelum Mengutip Paper\n\nAkses Artefak: Buka topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd di KIPP Triune Academic Commons (PR #40).\nAudit PDF Asli: Terapkan Three-Pass Approach dan 4 Red Flags setiap kali memakai ringkasan AI untuk tinjauan pustaka.\nLanjutkan Alur Tim 03: Gunakan K-R01 bersama S-R01, P-R01, dan C-R01 untuk menyusun sintesis literatur yang akurat."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225013.html",
