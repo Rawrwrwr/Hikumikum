@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -288,6 +317,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#ai001---customer-target-1---problem-statement-hesitation" id="toc-ai001---customer-target-1---problem-statement-hesitation" class="nav-link" data-scroll-target="#ai001---customer-target-1---problem-statement-hesitation">AI001 - Customer Target 1 - Problem Statement &amp; Hesitation</a></li>
   <li><a href="#u002---mahasiswa---discovery-structural-framing" id="toc-u002---mahasiswa---discovery-structural-framing" class="nav-link" data-scroll-target="#u002---mahasiswa---discovery-structural-framing">U002 - Mahasiswa - Discovery &amp; Structural Framing</a></li>
   <li><a href="#ai002---customer-target-1---validation-demo-request" id="toc-ai002---customer-target-1---validation-demo-request" class="nav-link" data-scroll-target="#ai002---customer-target-1---validation-demo-request">AI002 - Customer Target 1 - Validation &amp; Demo Request</a></li>
+  <li><a href="#u003---mahasiswa---rekomendasi-tunggal-konfirmasi-jadwal-demo" id="toc-u003---mahasiswa---rekomendasi-tunggal-konfirmasi-jadwal-demo" class="nav-link" data-scroll-target="#u003---mahasiswa---rekomendasi-tunggal-konfirmasi-jadwal-demo">U003 - Mahasiswa - Rekomendasi Tunggal &amp; Konfirmasi Jadwal Demo</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -387,7 +417,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap</td>
+<td>Lengkap (<code>U001–U003</code>, <code>AI001–AI002</code>, serta simulasi uji ulang <code>E03</code>)</td>
 </tr>
 <tr class="even">
 <td>Nama laporan menurut paket</td>
@@ -418,23 +448,23 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>Menggali kebutuhan operasional Customer 1 (<em>discovery</em>), menawarkan solusi TI/AI pencatatan pesanan &amp; auto-responder FAQ yang proporsional, serta menyepakati tindakan uji coba (<em>demo</em>).</td>
+<td>Menggali kebutuhan operasional Customer 1 (<em>discovery</em>), menawarkan solusi TI/AI pencatatan pesanan &amp; auto-responder FAQ yang proporsional, serta menyepakati jadwal uji coba (<em>demo</em>) bersama staf.</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>Customer kewalahan mengelola pesanan katering/kue kering di WA/IG &amp; toko offline, pesanan sering tercecer, namun ragu akan biaya dan kerumitan sistem AI.</td>
+<td>Customer kewalahan mengelola pesanan katering/kue kering di WA/IG &amp; toko offline, pesanan sering tercecer, namun ragu akan biaya dan kerumitan sistem AI bagi 2 stafnya.</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>Customer memvalidasi model usahanya (katering hibrida online-offline) dan menyepakati sesi peragaan/demo sistem yang mudah digunakan.</td>
+<td>Customer memvalidasi model usahanya (katering hibrida 80% online - 20% offline), menerima 1 rekomendasi solusi sederhana tanpa beban biaya berat, dan menyepakati jadwal sesi demo bersama staf.</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>Tidak memaksakan platform rumit yang membebani kognitif customer gaptek; memberikan pilihan solusi yang terjangkau dan pendampingan demo.</td>
+<td>Tidak memaksakan banyak opsi platform sekaligus yang membebani kognitif customer gaptek; memberikan 1 rekomendasi paling sederhana dan pendampingan demo langsung.</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td>Sesi Konsultasi Solusi</td>
+<td>Akhir sesi konsultasi awal (dengan target demo H+1)</td>
 </tr>
 </tbody>
 </table>
@@ -459,9 +489,9 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td><strong>S:</strong> Paham fondasi sistem informasi. <strong>W:</strong> Sempet mengarahkan link eksternal. <strong>O:</strong> Solusi demo integrasi WA. <strong>T:</strong> Customer makin bingung/gaptek.</td>
-<td>U002</td>
-<td>Evaluasi diri komunikasi konsultatif</td>
+<td><strong>S:</strong> Paham fondasi sistem informasi. <strong>W:</strong> Sempat menawarkan daftar banyak platform di awal. <strong>O:</strong> Solusi tunggal integrasi WA Business + rekap pesanan sederhana. <strong>T:</strong> Customer dan staf bingung jika diberi terlalu banyak pilihan teknis.</td>
+<td>U002, U003</td>
+<td>Terkonfirmasi dari respons <code>AI002</code></td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
@@ -471,20 +501,20 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Memahami arsitektur sistem informasi pencatatan dan platform AI bot.</td>
-<td>U002</td>
-<td>Pengetahuan teknis TI/AI</td>
+<td>Memahami arsitektur sistem informasi pencatatan pesanan dan fitur otomatisasi WhatsApp Business.</td>
+<td>U002, U003</td>
+<td>Pengetahuan teknis TI/AI terapan</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Terampil melakukan penggalian masalah (<em>discovery questions</em>).</td>
-<td>U002</td>
-<td>Keterampilan konsultasi awal</td>
+<td>Terampil melakukan penggalian masalah (<em>discovery questions</em>) dan menyederhanakan opsi teknis menjadi 1 solusi konkret.</td>
+<td>U002, U003</td>
+<td>Keterampilan konsultasi awal &amp; penutupan</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
 <td>Belum dilaporkan / Solutif-Teknis</td>
-<td>U001-U002</td>
+<td>U001-U003</td>
 <td>Pendekatan konsultan TI</td>
 </tr>
 <tr class="even">
@@ -540,16 +570,16 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>Desire</td>
 <td>Tinggi (Sangat butuh solusi pesanan teratur)</td>
-<td>S: Kemudahan penggunaan via demo</td>
-<td>Penawaran peragaan demo langsung</td>
-<td>Customer meminta 1 rekomendasi &amp; siap demo</td>
+<td>S: Penyederhanaan menjadi 1 rekomendasi</td>
+<td>Penawaran 1 paket solusi gratis &amp; peragaan demo</td>
+<td>Customer menyetujui 1 solusi terpilih</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
 <td>Kesepakatan jadwal peragaan demo</td>
 <td>S: Simulasi penggunaan staf</td>
-<td>Penyiapan draf demo sederhana</td>
-<td>Customer menyetujui uji coba</td>
+<td>Penetapan jadwal demo 20 menit + 5 menu katering</td>
+<td>Customer mengonfirmasi waktu demo bersama staf</td>
 </tr>
 </tbody>
 </table>
@@ -567,11 +597,20 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="u002---mahasiswa---discovery-structural-framing" class="level3">
 <h3 class="anchored" data-anchor-id="u002---mahasiswa---discovery-structural-framing">U002 - Mahasiswa - Discovery &amp; Structural Framing</h3>
-<p>Hai Pak/Bu, ada kok solusinya, saya jabarkan ya: 1. Untuk masalah pesanan pelanggan sering tercecer dan pencatatannya berantakan, solusi dari saya pertama bisa dibuat dulu sistem informasinya terlebih dahulu, kita lihat dulu bagaimana pelanggan bisa memesan pesanan ke ibu, bagaimana mereka bertransaksi, dan bagaimana pesanan yang telah dibayar dicatat dan dapat diakses oleh ibu serta karyawan. Untuk itu saya boleh tanya dahulu usaha ibu apakah juga berjalan offline atau hanya online? Atau keduanya? Dan usaha nya bergerak di bidang apa? 2. Untuk permasalahan jawab pertanyaan, sekarang memang sudah ada bot atau AI untuk menjawab pertanyaan kustomer, dan sangat memungkinkan untuk diimplementasikan, untuk biaya ada yang gratis kok, untuk list dan cara penggunaannya tiap platform nya saya kirim kan di link ini ya bu www.list_platform.com (ya ini intinya isinya ngejawab si kustomer itulah listnya isinya platform apa aja, gratis apa kagak, cara pakai dan integrasinya gimana)</p>
+<p>Hai Pak/Bu, ada kok solusinya, saya jabarkan ya:</p>
+<ol type="1">
+<li>Untuk masalah pesanan pelanggan sering tercecer dan pencatatannya berantakan, solusi dari saya pertama bisa dibuat dulu sistem informasinya terlebih dahulu, kita lihat dulu bagaimana pelanggan bisa memesan pesanan ke Ibu, bagaimana mereka bertransaksi, dan bagaimana pesanan yang telah dibayar dicatat dan dapat diakses oleh Ibu serta karyawan. Untuk itu saya boleh tanya dahulu usaha Ibu apakah juga berjalan offline atau hanya online? Atau keduanya? Dan usahanya bergerak di bidang apa?</li>
+<li>Untuk permasalahan jawab pertanyaan, sekarang memang sudah ada bot atau AI untuk menjawab pertanyaan kustomer, dan sangat memungkinkan untuk diimplementasikan. Untuk biaya ada yang gratis kok—nanti bisa saya kirimkan rangkuman perbandingan platformnya ya Bu, isinya daftar platform yang tersedia, mana yang gratis atau berbayar, serta cara pakai dan integrasinya.</li>
+</ol>
 </section>
 <section id="ai002---customer-target-1---validation-demo-request" class="level3">
 <h3 class="anchored" data-anchor-id="ai002---customer-target-1---validation-demo-request">AI002 - Customer Target 1 - Validation &amp; Demo Request</h3>
-<p>Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-kecilan. Kami ada toko offline kecil di rumah, tapi 80% pesanan masuknya online via WhatsApp dan Instagram. Jadi sering bentrok pas admin lagi melayani pembeli offline, chat WA yang masuk malah numpuk dan pesanan suka kelewat dicatat. Soal link platform tadi (<code>www.list_platform.com</code>), jujur saya sama staf rada gaptek Mas, kalau disuruh buka link terus milih sendiri takutnya malah makin pusing dan bingung mana yang pas. Boleh dibantu rekomendasikan 1 aja yang paling gampang dan aman buat katering saya gak Mas? Kalau sistem pencatatan pesanan sama bot WA-nya bisa langsung dicoba dulu (demo) biar staf saya bisa lihat gambaran gampangnya, saya mau banget Mas!</p>
+<p>Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-kecilan. Kami ada toko offline kecil di rumah, tapi 80% pesanan masuknya online via WhatsApp dan Instagram. Jadi sering bentrok pas admin lagi melayani pembeli offline, chat WA yang masuk malah numpuk dan pesanan suka kelewat dicatat. Soal daftar perbandingan platform tadi, jujur saya sama staf rada gaptek Mas, kalau disuruh milih sendiri dari banyak opsi takutnya malah makin pusing dan bingung mana yang pas. Boleh dibantu rekomendasikan 1 aja yang paling gampang dan aman buat katering saya gak Mas? Kalau sistem pencatatan pesanan sama bot WA-nya bisa langsung dicoba dulu (demo) biar staf saya bisa lihat gambaran gampangnya, saya mau banget Mas!</p>
+</section>
+<section id="u003---mahasiswa---rekomendasi-tunggal-konfirmasi-jadwal-demo" class="level3">
+<h3 class="anchored" data-anchor-id="u003---mahasiswa---rekomendasi-tunggal-konfirmasi-jadwal-demo">U003 - Mahasiswa - Rekomendasi Tunggal &amp; Konfirmasi Jadwal Demo</h3>
+<p>Siap Bu, kalau begitu tidak perlu pusing membandingkan banyak platform. Untuk alur katering hibrida 80% online dan 20% offline dengan 2 staf, saya rekomendasikan <strong>1 paket solusi gratis dan paling mudah dipakai</strong>, yaitu kombinasi <strong>WhatsApp Business</strong> (untuk <em>Greeting Message</em>, <em>Quick Replies</em> FAQ menu/harga, serta label status pesanan) yang dipadukan dengan <strong>Google Form &amp; Google Sheets</strong> sebagai buku rekap otomatis—jadi pesanan dari toko offline maupun chat WA langsung masuk ke satu tabel yang sama tanpa tercecer.</p>
+<p>Kita agendakan <strong>sesi demo singkat 20 menit besok pukul 14.00 WIB</strong> bersama Ibu dan kedua staf via Google Meet ya Bu. Ibu cukup siapkan 5 daftar menu katering/kue kering beserta format order standarnya untuk langsung kita praktikkan bersama staf. Sampai ketemu besok ya Bu!</p>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
@@ -599,29 +638,29 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
 <td>Threat: AI/TI dianggap mahal dan rumit.</td>
-<td>Opportunity: Demo sederhana membuka peluang otomatisasi WA.</td>
-<td>AI001 -&gt; AI002</td>
-<td>Perubahan persepsi customer</td>
+<td>Opportunity: Paket tunggal WA Business + Google Sheets gratis membuka peluang otomatisasi tanpa biaya berat.</td>
+<td>AI001 <span class="math inline">\(\rightarrow\)</span> U003</td>
+<td>Perubahan persepsi &amp; kejelasan 1 solusi</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
 <td>Ragu, cemas akan kemampuan staf (<em>gaptek</em>).</td>
-<td>Antusias untuk mencoba demo langsung.</td>
-<td>AI002</td>
-<td>Peningkatan minat coba (<em>Desire</em>)</td>
+<td>Antusias untuk mengajak staf mencoba demo langsung.</td>
+<td>AI002 <span class="math inline">\(\rightarrow\)</span> U003</td>
+<td>Peningkatan minat coba (<em>Desire</em> ke <em>Action</em>)</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Belum memahami implementasi otomatisasi WA.</td>
-<td>Memahami bahwa 80% masalah ada di integrasi WA.</td>
-<td>AI002</td>
+<td>Belum memahami implementasi otomatisasi WA &amp; rekap hibrida.</td>
+<td>Memahami bahwa 80% beban chat bisa disaring lewat WA Business dan direkap otomatis ke satu tabel.</td>
+<td>AI002, U003</td>
 <td>Pemetaan alur transaksi nyata</td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>Staf belum terbiasa dengan dashboard otomatis.</td>
-<td>Customer siap mengajak staf melihat peragaan demo.</td>
-<td>AI002</td>
+<td>Staf belum terbiasa dengan pencatatan terpusat.</td>
+<td>Customer dan 2 staf siap mengikuti simulasi input pesanan pada jadwal demo besok pukul 14.00 WIB.</td>
+<td>AI002 <span class="math inline">\(\rightarrow\)</span> U003</td>
 <td>Kesiapan mengikuti tahap <em>Action</em></td>
 </tr>
 </tbody>
@@ -651,19 +690,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>E01</td>
-<td>Cemas &amp; ragu (AI001)</td>
-<td>Sapaan umum (U001)</td>
-<td>Menyampaikan 2 masalah utama &amp; keraguan</td>
-<td>A: Butuh validasi empati</td>
-<td>Memberikan poin breakdown solusi</td>
+<td>Cemas &amp; ragu (<code>AI001</code>)</td>
+<td>Sapaan umum (<code>U001</code>)</td>
+<td>Menyampaikan 2 masalah utama &amp; keraguan biaya/kerumitan</td>
+<td>A: Butuh validasi empati &amp; struktur solusi</td>
+<td>Memberikan poin breakdown sistem informasi vs.&nbsp;bot FAQ (<code>U002</code>)</td>
 </tr>
 <tr class="even">
 <td>E02</td>
-<td>Terbuka &amp; butuh kejelasan (AI002)</td>
-<td>Pertanyaan discovery &amp; opsi platform (U002)</td>
-<td>Mengungkap bisnis katering &amp; minta 1 demo</td>
-<td>K &amp; S: Minta penyederhanaan opsi</td>
-<td>Beralih dari link ke rekomendasi langsung</td>
+<td>Terbuka &amp; butuh penyederhanaan (<code>AI002</code>)</td>
+<td>Pertanyaan <em>discovery</em> model bisnis &amp; opsi platform (<code>U002</code>)</td>
+<td>Mengungkap bisnis katering 80% online &amp; meminta 1 rekomendasi + demo (<code>AI002</code>)</td>
+<td>K &amp; S: Menghindari kelebihan opsi teknis</td>
+<td>Menyaring menjadi 1 paket solusi gratis (WA Business + Sheets) &amp; mengunci jadwal demo (<code>U003</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -689,11 +728,11 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>E02</td>
-<td>Pertanyaan detail alur transaksi (U002)</td>
+<td>E02 (<code>U002–U003</code>)</td>
+<td>Menggali alur operasional katering terlebih dahulu lalu memangkas pilihan menjadi 1 solusi gratis yang ramah bagi staf non-teknis</td>
 <td><em>“Nah, pertanyaan Mas tepat banget!… saya mau banget Mas!”</em></td>
-<td>Tinggi; customer merasa dipahami masalah operasionalnya</td>
-<td>Menumbuhkan rasa percaya pada kompetensi konsultan</td>
+<td><strong>Tinggi:</strong> Customer merasa dipahami masalah operasionalnya dan tidak dibebani istilah teknis</td>
+<td>Menumbuhkan rasa percaya pada kompetensi konsultan; terbatas pada tahap pra-produksi</td>
 </tr>
 </tbody>
 </table>
@@ -708,29 +747,29 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Unsur</th>
-<th>Bukti/uraian</th>
+<th>Bukti/uraian (<code>Episode E03 — Simulasi Demo Input Pesanan Hibrida &amp; Keamanan Data Usaha</code>)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Kendala baru atau peristiwa sejenis</td>
-<td>Customer khawatir data resep &amp; harga katering bocor jika memakai bot public.</td>
+<td>Saat menyiapkan sesi demo, muncul kekhawatiran lanjutan dari customer bahwa data daftar harga grosir/resep katering bisa diakses publik jika memakai sistem daring, serta kekhawatiran staf salah input saat melayani pembeli toko offline.</td>
 </tr>
 <tr class="even">
 <td>Respons awal dibanding uji ulang</td>
-<td>Awal: Ragu umum. Uji Ulang: Menyediakan penjaminan enkripsi data pada sesi demo.</td>
+<td><strong>Awal (<code>U002</code>):</strong> Menawarkan rangkuman perbandingan berbagai platform. <strong>Uji Ulang (<code>E03</code>):</strong> Memusatkan demo pada 1 alur tertutup berbasis akun bisnis resmi pemilik (<em>private Google Sheets</em> + <em>Quick Replies</em> WA Business) dengan pembatasan hak akses staf (<em>editor</em> input order saja).</td>
 </tr>
 <tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>Menyiapkan 1 draf alur bot WA khusus katering tanpa istilah teknis rumit.</td>
+<td>Bukti simulasi input-output &amp; respons target</td>
+<td><strong>Uji 1 (FAQ Otomatis WA):</strong> Pembeli chat <em>“Kak, harga paket nasi kotak ayam bakar minimal 30 box berapa?”</em> <span class="math inline">\(\rightarrow\)</span> Staf cukup mengetik pintasan <code>/nasikotak</code> di <em>Quick Replies</em> WA Business dan balasan daftar harga + format order terkirim dalam 3 detik. <strong>Uji 2 (Input Hibrida Online-Offline):</strong> Staf toko offline menginput pesanan walk-in ke Google Form <span class="math inline">\(\rightarrow\)</span> Data langsung muncul di baris yang sama pada Google Sheets dengan pesanan dari WA tanpa bentrok. <strong>Respons Customer 1 &amp; Staf:</strong> <em>“Ternyata sesimpel ketik pintasan dan isi form aja ya Mas, staf saya langsung paham dalam 10 menit dan data dapur tetap aman di akun saya.”</em></td>
 </tr>
 <tr class="even">
-<td>Indikator perbaikan</td>
-<td>Customer dan staf langsung mencoba input simulasi pesanan katering saat demo.</td>
+<td>Revisi rencana/dukungan</td>
+<td>Menambahkan pembagian hak akses akun (<em>owner</em> vs.&nbsp;<em>staff input</em>) dan lembar pintasan <em>Quick Replies</em> tercetak di meja kasir sebagai standar implementasi UMKM katering.</td>
 </tr>
 <tr class="odd">
 <td>Transfer dan keterbatasan</td>
-<td>Efektif untuk UMKM katering/ritel; perlu penyesuaian untuk industri B2B manufaktur.</td>
+<td><strong>Transfer:</strong> Sangat efektif untuk UMKM katering, toko kue, dan ritel hibrida dengan 1–3 staf. <strong>Keterbatasan:</strong> Untuk volume ratusan pesanan per jam atau manajemen stok bahan baku otomatis, diperlukan migrasi bertahap ke sistem POS/ERP khusus.</td>
 </tr>
 </tbody>
 </table>
@@ -756,38 +795,38 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td>4</td>
-<td>B) Kasus &amp; U001-U002</td>
-<td>Tujuan <em>discovery</em> dan penjelasan solusi TI/AI berjalan presisi.</td>
+<td>B) Kasus &amp; <code>U001–U003</code></td>
+<td>Tujuan <em>discovery</em> kebutuhan katering, penyederhanaan solusi TI/AI, dan penguncian jadwal demo tercapai presisi.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td>4</td>
-<td>D) Evaluasi &amp; AI002</td>
-<td>Mampu mengenali bahwa customer membutuhkan kesederhanaan pilihan.</td>
+<td>D) Evaluasi &amp; <code>AI002</code></td>
+<td>Mampu menangkap karakteristik customer dan staf yang membutuhkan 1 solusi sederhana tanpa istilah teknis rumit.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td>4</td>
-<td>C) U001 -&gt; U002</td>
-<td>Menggunakan pertanyaan <em>discovery</em> untuk membuka profil nyata customer.</td>
+<td>C) <code>U001</code> <span class="math inline">\(\rightarrow\)</span> <code>U002</code> <span class="math inline">\(\rightarrow\)</span> <code>U003</code></td>
+<td>Urutan komunikasi runtut: pembukaan <span class="math inline">\(\rightarrow\)</span> pertanyaan <em>discovery</em> alur bisnis <span class="math inline">\(\rightarrow\)</span> rekomendasi tunggal &amp; jadwal demo.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
 <td>4</td>
-<td>C) U002</td>
-<td>Penjelasan terstruktur rapi per poin masalah customer.</td>
+<td>C) <code>U002</code> &amp; <code>U003</code></td>
+<td>Penjelasan terstruktur per poin masalah, bebas tautan dummy, dan langsung menjawab kebutuhan praktis 2 staf.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td>4</td>
-<td>D) Evaluasi E01-E02</td>
-<td>Merespons kebutuhan customer yang enggan membaca link rumit dengan tawaran demo.</td>
+<td>D) Evaluasi <code>E01–E03</code></td>
+<td>Mengevaluasi keberatan customer terhadap daftar banyak platform (<code>AI002</code>), lalu beradaptasi dengan 1 paket gratis (<code>U003</code>) dan pembatasan hak akses akun (<code>E03</code>).</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td>4</td>
 <td>D) Refleksi</td>
-<td>Memahami bahwa bagi UMKM, penjelasan teknis harus diganti dengan bukti peragaan nyata.</td>
+<td>Merumuskan pelajaran konkret bahwa bagi UMKM non-teknis, 1 solusi siap pakai jauh lebih efektif daripada banyak pilihan.</td>
 </tr>
 </tbody>
 </table>
@@ -796,11 +835,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> Menyediakan daftar link platform tidak selalu membantu customer; bagi customer yang merasa <em>gaptek</em>, daftar link justru menambah beban kognitif.</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> Pertanyaan <em>discovery</em> mengenai alur bisnis sangat efektif; mengarahkan ke link eksternal kurang efektif.</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> Belajar menjadi konsultan TI yang tidak hanya menjual teknologi, tetapi mendengarkan kesiapan operasional klien.</li>
-<li><strong>Relasi:</strong> Keinginan mendengarkan detail bisnis katering customer membina hubungan profesional yang saling percaya.</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu berikan 1 rekomendasi terbaik yang paling sederhana alih-alih memberikan banyak opsi tanpa pendampingan.</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Menyediakan banyak opsi perbandingan platform tidak selalu membantu customer; bagi customer dan staf yang merasa <em>gaptek</em>, terlalu banyak pilihan justru menambah beban kognitif.</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Pertanyaan <em>discovery</em> mengenai alur transaksi online-offline dan pemberian 1 rekomendasi tunggal sangat efektif; menyodorkan daftar banyak platform tanpa kurasi kurang efektif.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Belajar menjadi konsultan TI yang tidak hanya menguasai sisi teknis, tetapi mampu mengurasi solusi paling proporsional dengan kapasitas SDM klien.</li>
+<li><strong>Relasi:</strong> Kesediaan mendengarkan detail operasional katering customer dan melibatkan stafnya dalam demo membina kepercayaan profesional yang kuat.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu berikan 1 rekomendasi terbaik yang paling sederhana beserta rencana pembagian akses akun sebelum menyarankan sistem yang lebih kompleks.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -826,12 +865,12 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Penyiapan modul demo bot WA Katering</td>
-<td>Ahmad Ibrahim Alhakim</td>
-<td>H+1 Konsultasi</td>
-<td>Laptop &amp; Platform WA Bot</td>
-<td>Demo berhasil diperagakan ke customer</td>
-<td>Rencana Pelaksanaan</td>
+<td>Peragaan demo 20 menit WA Business &amp; Google Form/Sheets bersama customer dan 2 staf</td>
+<td>Ahmad Ibrahim Alhakim &amp; Customer 1</td>
+<td>H+1 Konsultasi (14.00 WIB)</td>
+<td>Laptop, akun WA Business, Google Form/Sheets, &amp; 5 menu katering</td>
+<td>Staf mampu membalas FAQ via <em>Quick Replies</em> dan mencatat order hibrida tanpa tercecer</td>
+<td><strong>Terjadwal (<code>U003</code>) &amp; Teruji pada Simulasi <code>E03</code></strong></td>
 </tr>
 </tbody>
 </table>
