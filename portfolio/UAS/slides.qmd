@@ -11,11 +11,12 @@ format:
     scrollable: true
 ---
 
-## Target: Siapa yang Membutuhkan `K-R01`?
+## Target: Sasaran & Indikator Keberhasilan `K-R01`
 
-- **Mahasiswa Sarjana (S1)** yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan AI.
-- **Dosen & Asisten Mata Kuliah** yang membutuhkan bahan ajar praktis mengenai pembacaan kritis jurnal empiris.
-- **Peran dalam Kurikulum:** Modul fondasi (`02.01.01`) sebelum keterampilan `S-R01`, *prompt* `P-R01`, dan studi kasus `C-R01`.
+- **Mahasiswa Sarjana (S1)** yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan ringkasan AI.
+- **Dosen & Asisten Mata Kuliah** yang membutuhkan instrumen ajar praktis untuk melatih pembacaan kritis jurnal empiris.
+- **Posisi dalam Kurikulum:** Modul fondasi (`02.01.01`) sebelum pencarian `S-R01`, rekayasa *prompt* `P-R01`, dan studi kasus `C-R01`.
+- **Indikator Sasaran Operasional:** Minimal **85% pembaca** mampu mengaudit 4 komponen paper empiris dalam waktu **$\le 10$ menit** dengan ketepatan **100%** pada deteksi klaim kausal vs. korelasional.
 
 ---
 
@@ -51,20 +52,21 @@ Mahasiswa sering mengutip **Judul**, **Abstrak**, atau **ringkasan AI** tanpa me
 
 ---
 
-## Desire: Bukti Validasi & Hasil Uji Pengguna
+## Desire: Validasi & Batasan Metode `K-R01`
 
 - **Lolos Skrip Repositori:** `python scripts/check_artifacts.py` berstatus **PASS** pada [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40).
 - ***Peer Review* Lintas Tim (Grasella, Tim 05):**
   - Memperjelas sampel gabungan ($N = 1.047 + 512 = 1.559$) pada soal latihan.
   - Mengaktifkan seluruh tautan DOI dan menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43).
-- **Uji 2 Pengguna Eksternal (di luar Tim 03):**
-  - Waktu baca **±7 menit** dengan ketepatan 100% pada 2 soal studi kasus.
-  - Menghasilkan penambahan glosarium statistik/EEG bagi pembaca pemula.
+- **Uji 2 Pengguna Eksternal (di luar Tim 03):** Waktu baca **±7 menit** (ketepatan 100% pada 2 soal kasus) serta menghasilkan glosarium statistik/EEG.
+- **Batasan Metode (*Scope & Limitations*):** Dirancang untuk audit struktur dan klaim tingkat pemula–menengah; **tidak mencakup** pengujian ulang data mentah (*statistical re-analysis*), meta-analisis sistematis, maupun penarikan klaim dari artikel *paywalled* di luar metadata publik.
 
 ---
 
-## Action: Gunakan `K-R01` Sebelum Mengutip Paper
+## Action: Pemicu Waktu & Jalur Respons Sebelum Sitasi
 
-1. **Akses Artefak:** Buka `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` di [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)).
-2. **Audit PDF Asli:** Terapkan *Three-Pass Approach* dan 4 *Red Flags* setiap kali memakai ringkasan AI untuk tinjauan pustaka.
-3. **Lanjutkan Alur Tim 03:** Gunakan `K-R01` bersama `S-R01`, `P-R01`, dan `C-R01` untuk menyusun sintesis literatur yang akurat.
+1. **Pemicu Waktu (*Time Trigger*):** Jalankan audit `K-R01` (**5–10 menit/paper**) **sebelum** memindahkan ringkasan AI ke draf tinjauan pustaka atau setiap kali menemukan klaim kausal pada judul paper.
+2. **Jalur Respons (*Response Pathway*) Hasil Audit:**
+   - **Jika muncul $\ge 1$ *Red Flag*** (mis. desain *cross-sectional* diklaim kausal atau hasil primer $p > 0,05$): **turunkan redaksi sitasi** menjadi asosiatif/eksploratori atau ganti rujukan.
+   - **Jika PDF terkunci (*paywalled*):** **batasi sitasi** pada metadata terverifikasi tanpa mengutip angka statistik sekunder, lalu cari padanan *open-access* melalui `S-R01`.
+3. **Lanjutkan Alur Ekosistem Tim 03:** Akses `02-01-01-k-r01.qmd` ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)) dan lanjutkan ke `S-R01`, `P-R01`, serta `C-R01`.

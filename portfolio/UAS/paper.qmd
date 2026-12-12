@@ -13,7 +13,13 @@ Pemanfaatan kecerdasan buatan (AI) untuk meringkas literatur ilmiah mempercepat 
 ---
 
 ## 1. Target (*Target*)
-Artefak `K-R01` ditujukan kepada **mahasiswa sarjana (S1)** dari berbagai disiplin ilmu yang sedang menyusun tinjauan pustaka, makalah kuliah, maupun proposal tugas akhir dengan bantuan AI, serta dosen atau asisten mata kuliah yang membutuhkan bahan ajar terstruktur untuk melatih ketelitian membaca artikel riset empiris.
+Artefak `K-R01` (`02.01.01`) ditujukan kepada **mahasiswa sarjana (S1)** dari berbagai disiplin ilmu yang sedang menyusun tinjauan pustaka, makalah kuliah, maupun proposal tugas akhir dengan bantuan ringkasan AI, serta **dosen atau asisten mata kuliah** yang membutuhkan instrumen ajar terstruktur untuk melatih ketelitian membaca artikel riset empiris.
+
+Untuk memastikan efektivitas penerapan di lapangan, sasaran penggunaan `K-R01` ditetapkan melalui tiga **indikator sasaran operasional**:
+
+1. **Efisiensi Waktu Pemindaian:** Minimal **85% pembaca** mampu mengidentifikasi empat komponen bukti utama (*Desain Studi, Karakteristik Sampel $N$, Instrumen Ukur, dan Signifikansi Hasil*) dalam waktu **$\le 10$ menit** per artikel.
+2. **Ketepatan Audit Klaim:** Tingkat ketepatan **100%** dalam membedakan klaim kausal versus korelasional serta memisahkan skor persepsi (*self-report*) dari pengukuran objektif pada studi kasus latihan.
+3. **Kepatuhan Transparansi Sumber:** **0% kutipan angka statistik sekunder** yang diambil dari naskah berbayar (*paywalled*) tanpa verifikasi langsung pada dokumen PDF primer.
 
 ## 2. Perhatian (*Attention* — Problem Akademik yang Terjadi)
 Dalam praktik penulisan akademik mahasiswa, terdapat kesenjangan antara kecepatan memperoleh ringkasan literatur berbantuan AI dan ketepatan memahami bukti ilmiah yang sebenarnya. Ketika mahasiswa hanya mengandalkan **Judul**, **Abstrak**, atau **ringkasan AI**, muncul tiga kesalahan sitasi yang berulang:
@@ -43,11 +49,14 @@ Kelayakan dan efektivitas `K-R01` didukung oleh empat bukti verifikasi berlapis:
 3. ***Peer Review* Lintas Tim:** Reviewer dari Tim 05 (Grasella — Tema 03 *Academic Writing*) memeriksa kelengkapan modul pada [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100). Masukan reviewer ditindaklanjuti dengan memperjelas bahwa angka $1.559$ responden pada soal latihan merupakan gabungan dua survei terpisah (Xie et al., 2023 dengan $N = 1.047$ dan Wang et al., 2026 dengan $N = 512$), memformat seluruh URL DOI agar aktif diklik, serta menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43).
 4. **Uji Pengguna Eksternal:** Dua mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2) membaca modul dan mengerjakan 2 soal latihan secara mandiri tanpa kunci jawaban. Keduanya menyelesaikan bacaan dalam **±7 menit** dan menjawab seluruh soal studi kasus secara tepat. Umpan balik penguji mengenai istilah statistik dan neurofisiologi juga telah ditindaklanjuti dengan menambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel**.
 
-**Batasan Artefak:** Modul ini difokuskan pada artikel riset empiris kuantitatif dan belum mencakup rubrik evaluasi khusus untuk tinjauan sistematis (*systematic review*) maupun penelitian kualitatif murni.
+**Batasan Artefak:** Modul ini difokuskan pada artikel riset empiris kuantitatif tingkat pemula hingga menengah; modul ini belum mencakup rubrik evaluasi khusus untuk tinjauan sistematis (*systematic review*), penelitian kualitatif murni, pengujian ulang data mentah (*statistical re-analysis*), maupun penarikan klaim dari artikel *paywalled* di luar metadata publik.
 
-## 5. Tindakan (*Action* — Ajakan Penggunaan Artefak)
-Mahasiswa, peneliti pemula, maupun tim pengembang lain dapat langsung menerapkan `K-R01` dalam alur kerja akademik melalui tiga langkah berikut:
+## 5. Tindakan (*Action* — Pemicu Waktu dan Jalur Respons Penggunaan Artefak)
+Mahasiswa, peneliti pemula, maupun tim pengembang lain dapat mengoperasionalkan `K-R01` dalam alur kerja penulisan akademik melalui empat langkah berbasis pemicu waktu (*time triggers*) dan jalur respons (*response pathways*) berikut:
 
-1. **Akses dan Pelajari Modul:** Buka `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` pada repositori [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)) dan kerjakan dua soal latihan di bagian akhir untuk menguji ketelitian bacaan Anda.
-2. **Jadikan Daftar Periksa Sebelum Sitasi:** Terapkan alur *Three-Pass Approach* dan empat *Red Flags* setiap kali memeriksa ringkasan jurnal dari AI sebelum menyalinnya ke dalam tugas kuliah.
-3. **Lanjutkan ke Rangkaian Artefak Tim 03:** Setelah menguasai fondasi konseptual di `K-R01`, lanjutkan ke keterampilan pembacaan berbantuan AI pada **`S-R01`** (`02.02.01`), templat *prompt* **`P-R01`** (`02.03.01`), dan studi kasus sintesis lima paper **`C-R01`** (`02.04.01`).
+1. **Aktivasi & Kalibrasi Awal (Sebelum Menyusun Tinjauan Pustaka):** Buka berkas `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` pada repositori [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)), lalu selesaikan dua soal studi kasus di bagian akhir dalam batas waktu **$\le 10$ menit** sebagai kalibrasi sebelum mulai mengumpulkan referensi.
+2. **Pemicu Waktu Audit (*Time Trigger* Saat Menggunakan Ringkasan AI):** Jalankan protokol *Three-Pass Approach* dan daftar periksa empat *Red Flags* (**5–10 menit per paper**) **tepat sebelum** memindahkan ringkasan atau sitasi dari AI ke draf naskah, serta setiap kali menemukan kata kerja kausal (*"memengaruhi"*, *"menyebabkan"*, *"menurunkan"*) pada judul artikel.
+3. **Jalur Respons Berbasis Hasil Audit (*Response Pathway*):**
+   - **Jika ditemukan $\ge 1$ *Red Flag*** (misalnya studi *cross-sectional* diklaim kausal atau indikator perilaku utama bernilai $p > 0,05$): **turunkan redaksi sitasi** menjadi hubungan asosiatif/eksploratori yang spesifik terhadap instrumen pengukurannya, atau ganti rujukan dengan studi eksperimental yang lebih kuat.
+   - **Jika dokumen PDF penuh terkunci (*paywalled*):** **hentikan ekstraksi angka statistik** dari ringkasan AI, batasi sitasi hanya pada informasi metadata publik yang terverifikasi, lalu gunakan keterampilan pencarian pada modul **`S-R01`** untuk mencari alternatif literatur *open-access*.
+4. **Lanjutkan ke Rangkaian Artefak Tim 03:** Setelah rujukan lolos audit fondasi di `K-R01`, lanjutkan alur kerja secara berurutan ke keterampilan pembacaan berbantuan AI pada **`S-R01`** (`02.02.01`), templat *prompt* terstruktur pada **`P-R01`** (`02.03.01`), dan studi kasus sintesis lima paper pada **`C-R01`** (`02.04.01`).

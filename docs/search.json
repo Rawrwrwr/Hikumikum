@@ -1142,33 +1142,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence-wajib",
-    "href": "portfolio/week-14.html#evidence-wajib",
+    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Persons, characters, objective, dan state",
+    "text": "Persons, characters, objective, dan state\n\nKonteks komunikasi bermediasi AI (AI-Mediated Communication)\nDalam menyusun dan mengomunikasikan rangkaian portofolio mata kuliah KIPP (Minggu 06 hingga Minggu 14) kepada dosen penilai serta menata ulang refleksi komunikasi nyata di berbagai konteks (kepanitiaan DINAMIKA 2026, UKM KPA-ITB, kerja kelompok UAS KIPP, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (Large Language Model / LLM) sebagai mitra perancangan struktur dan refleksi analitis.\nTantangan utamanya adalah memanfaatkan AI untuk mempercepat pemetaan kerangka TAIDA dan penyusunan dokumen Quarto tanpa membiarkan AI mengambil alih suara autentik saya, memalsukan bukti lapangan, atau membocorkan privasi pihak lain yang terlibat dalam percakapan nyata.\n\n\nPemetaan persons, characters, objective, dan state\n\n\n\n\n\n\n\n\n\nAktor / Entitas\nPeran & karakter\nObjective (tujuan)\nState saat interaksi\n\n\n\n\nAhmad Ibrahim Alhakim (Penulis & Pengambil Keputusan)\nMahasiswa Sistem Informasi (NIM 18225013) yang memiliki pengalaman lapangan nyata (negosiasi media Tribun Jabar, revisi SOP DINAMIKA 2026, koordinasi repo Kelompok 3 UAS KIPP, bentrok praktikum Basis Data vs KPA-ITB) tetapi membutuhkan struktur penulisan reflektif yang rapi dan konsisten dengan rubrik Quarto.\nMenghasilkan portofolio komunikasi yang akurat, jujur, terstruktur rapi, dan mencerminkan pengalaman pribadi secara autentik tanpa plagiarisme maupun fabrikasi bukti.\nAction-oriented dengan kontrol ketat: Aktif memasok konteks kejadian nyata dan tangkapan layar asli, lalu meninjau setiap keluaran AI sebelum dipublikasikan.\n\n\nAsisten LLM (AI Collaborator)\nSistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA, sintaksis Markdown/Quarto, dan pemetaan konsep komunikasi, namun tidak memiliki akses langsung terhadap fakta lapangan maupun konteks emosional hubungan antarmanusia.\nMembantu menstrukturkan narasi pengalaman pengguna ke dalam format portofolio akademik dan mengidentifikasi celah analisis berdasarkan rubrik.\nStateless & memerlukan batasan (guardrail): Cenderung mengisi kekosongan detail dengan asumsi atau simulasi apabila tidak dibatasi secara eksplisit oleh pengguna.\n\n\nDosen Penilai / Asesor KIPP\nPenilai akademik yang mengevaluasi kedalaman analisis komunikasi, keaslian bukti (empirical evidence), transparansi penggunaan AI, serta kepatuhan terhadap etika privasi.\nMemastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan mampu menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir.\nEvaluatif & kritis: Memeriksa kesesuaian antara klaim analisis, artefak visual, dan deklarasi penggunaan AI pada tiap minggu.\n\n\nPihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia, Kating UKM)\nPihak-pihak nyata yang muncul dalam tangkapan layar koordinasi (seperti anggota Kelompok 3 UAS KIPP, panitia DINAMIKA 2026, dan Music Director KPA-ITB).\nMenjalankan koordinasi tugas/kegiatan sehari-hari secara wajar tanpa informasi pribadi mereka (seperti nomor telepon) terekspos di repositori publik.\nTidak terlibat langsung dalam proses prompting: Hak privasi dan representasi mereka wajib dilindungi oleh penulis manusia.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#ai-role-promptoutput-serta-human-revision",
+    "href": "portfolio/week-14.html#ai-role-promptoutput-serta-human-revision",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "AI role, prompt/output, serta human revision",
+    "text": "AI role, prompt/output, serta human revision\n\nPeran yang dipilih untuk AI dan evolusi prompting\nSaya menetapkan peran AI secara spesifik sebagai mitra wawancara reflektif dan penata struktur Quarto (structural editor), bukan sebagai penulis otonom maupun pembuat bukti.\n\n\n\n\n\n\n\n\n\nTahap interaksi\nRingkasan prompt / instruksi\nKeluaran (output) AI\nRevisi & intervensi manusia (human revision)\n\n\n\n\n1. Pemetaan kronologi lapangan ke kerangka rubrik\nMemberikan konteks kejadian nyata (misalnya negosiasi harga media Tribun Jabar Rp4 juta vs pagu Rp2 juta, revisi denda maksimal Rp10.000 pada SOP DINAMIKA 2026, dan bentrok jadwal praktikum Basis Data vs penampilan angklung KPA-ITB 27 November) beserta tangkapan layar asli.\nDraf tabel pemetaan stakeholder, barrier–authority, options–trade-off, serta sintaksis penyematan gambar Quarto (#fig-evidence).\nKoreksi fakta & detail lokal: Memperbaiki detail yang luput dari pembacaan awal AI, seperti mengonfirmasi bahwa undangan contributor GitHub dari ketua kelompok masih tertunda karena ia masih berada di luar rumah tanpa laptop (Minggu 10) serta memastikan nama anggota dan tanggal kejadian sesuai fakta asli.\n\n\n2. Penanganan minggu tanpa arsip percakapan nyata\nMenyampaikan secara jujur bahwa pada Minggu 09 dan Minggu 11 tidak tersedia arsip percakapan multi-pihak yang terdokumentasi rapi, lalu meminta opsi penyelesaian yang tetap memenuhi rubrik tanpa berbohong.\nAI menawarkan dua pilihan: membuat interaksi nyata baru hari itu atau menyusun studi kasus simulasi terstruktur dengan label transparansi eksplisit.\nKeputusan etis manusia: Memilih jalur simulasi terstruktur untuk Minggu 09 dan Minggu 11 dengan mencantumkan catatan transparansi eksplisit di awal bagian analisis dan menetapkan skor self-assessment lebih rendah (16/20) dibanding minggu dengan bukti nyata (18–19/20).\n\n\n3. Audit kualitas & peninjauan portofolio\nMeminta AI mengevaluasi celah peningkatan nilai di seluruh portofolio sebelum pengumpulan akhir.\nAI menyarankan pendalaman bukti tertulis (melampirkan rate card dan pasal SOP), mengganti simulasi dengan bukti nyata bila memungkinkan, serta menjaga kebersihan privasi tangkapan layar.\nEksekusi teknis & kurasi mandiri: Mengelola langsung penamaan file gambar di folder portfolio/images/, memeriksa hasil render Quarto di lokal, dan melakukan commit/push ke cabang main repositori GitHub secara mandiri.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI",
+    "text": "Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI\n\nTinjauan privacy, authority, dan risk\n\n\n\n\n\n\n\n\nDimensi risiko\nPotensi risiko jika AI digunakan tanpa batas\nLangkah mitigasi dan kontrol manusia yang diterapkan\n\n\n\n\nPrivacy (privasi data pihak ketiga)\nMengunggah tangkapan layar percakapan mentah atau membiarkan AI menyalin metadata sensitif (seperti nomor telepon anggota grup WhatsApp pada bukti Minggu 10 atau detail kontrak internal) ke repositori GitHub publik.\nMelakukan peninjauan visual terhadap seluruh file bukti sebelum diunggah, menyensor/mem-blur informasi nomor telepon pribadi, dan hanya mencantumkan nama panggilan atau username publik yang relevan dengan konteks kolaborasi.\n\n\nAuthority (wewenang & kepemilikan keputusan)\nAI dapat menyarankan gaya bahasa yang terlalu formal/kaku (corporate tone) atau mengambil keputusan negosiasi atas nama penulis, sehingga merusak keaslian komunikasi interpersonal dengan teman sebaya atau kakak tingkat.\nSeluruh komunikasi nyata di WhatsApp, rapat panitia, dan laboratorium dilakukan 100% secara langsung oleh saya tanpa teks buatan AI. AI hanya dilibatkan setelah kejadian berlangsung untuk membantu refleksi pasca-tindakan (post-action reflection).\n\n\nRisk of hallucination & academic integrity\nJika diminta menulis laporan tanpa pasokan fakta, AI berisiko mengarang skenario fiktif yang seolah-olah nyata (fabrication), yang melanggar integritas akademik.\nMenerapkan aturan ketat bahwa AI dilarang mengarang bukti empiris; setiap klaim kejadian nyata wajib ditautkan dengan artefak visual asli (evidenceweek06 hingga evweek13-4), sedangkan skenario latihan wajib diberi label simulasi secara terbuka.\n\n\n\n\n\nAlasan sengaja tidak menggunakan lebih banyak AI (boundary setting)\nSaya secara sadar menetapkan batas berhenti (stopping boundary) dalam penggunaan AI pada tiga titik krusial berikut:\n\nTidak menggunakan AI untuk menulis atau membalas pesan interpersonal secara real-time: Dalam percakapan dengan teman kelompok (Kelompok 3 UAS KIPP), kakak tingkat (Music Director KPA-ITB), maupun sesama panitia DINAMIKA 2026, penggunaan pesan yang disusun AI akan terasa kaku, tidak wajar, dan mengikis kepercayaan (trust) yang bertumpu pada keakraban mahasiswa.\nTidak menyerahkan penilaian akhir (self-assessment) sepenuhnya kepada AI: Meskipun AI dapat membantu memetakan indikator rubrik, penetapan skor akhir setiap minggu (membedakan 16/20 untuk studi kasus simulasi vs 18–19/20 untuk bukti lapangan terverifikasi) tetap saya putuskan sendiri sebagai bentuk akuntabilitas refleksi diri.\nTidak menggunakan AI untuk menghasilkan gambar bukti sintetis: Seluruh artefak visual dalam portofolio ini berasal dari dokumentasi asli (tangkapan layar percakapan WhatsApp, dokumen SOP, dan unggahan Instagram pribadi) guna menjaga kejujuran bukti (evidence integrity).",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1191,17 +1191,6 @@
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) sebagai mitra perancangan struktur Quarto, pembedah kerangka analisis AI-Mediated Communication Design, dan penyunting kejelasan bahasa.\nPrompt atau instruksi penting: Menginstruksikan AI memetakan pengalaman nyata saya dalam membatasi peran AI sepanjang penyusunan portofolio KIPP Minggu 06–13 ke dalam struktur wajib Minggu 14 (persons/characters, AI role & human revision, privacy/authority/risk review, serta stopping boundary).\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan struktur tabel pemetaan aktor, matriks evolusi prompt–revision, dan tinjauan risiko etika yang disusun AI; menyesuaikan seluruh contoh kejadian nyata agar merujuk secara akurat pada riwayat pengerjaan portofolio saya sendiri.\nPemeriksaan accuracy, privacy, dan authority: Memastikan seluruh klaim penggunaan AI konsisten dengan deklarasi pada Minggu 06 hingga Minggu 13 serta menegaskan bahwa tidak ada pesan interpersonal nyata yang didelegasikan kepada AI.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa nilai utama penggunaan AI dalam komunikasi bukan pada seberapa banyak teks yang bisa dihasilkan secara otomatis, melainkan pada kedisiplinan manusia dalam menetapkan batas (boundary), melindungi privasi orang lain, dan menjaga keaslian relasi antarmanusia.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1241,33 +1230,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence-wajib",
-    "href": "portfolio/week-12.html#evidence-wajib",
+    "objectID": "portfolio/week-12.html#community-person-map-dan-factstoryvalueposition",
+    "href": "portfolio/week-12.html#community-person-map-dan-factstoryvalueposition",
     "title": "Community Communication Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Community person map dan fact/story/value/position",
+    "text": "Community person map dan fact/story/value/position\n\nKonteks lintas komunitas dan dinamika power\nSebulan sebelum tanggal 27 November, saya menerima tawaran untuk tampil memainkan angklung bersama unit kegiatan mahasiswa Keluarga Paduan Angklung ITB (KPA-ITB) dalam acara KKN di area kampus. Sebelum menyanggupi, saya sudah memverifikasi jadwal kepada para kakak tingkat bahwa pada tanggal 27 November seluruh kegiatan praktikum akademik seharusnya sudah selesai 1–2 minggu sebelumnya.\nNamun, pada H-2/H-3 menjelang penampilan, muncul pengumuman mendadak bahwa mata kuliah Basis Data mengadakan praktikum pengganti tepat pada tanggal 27 November di jam yang berbenturan langsung dengan jadwal tampil KPA-ITB (dengan karakteristik praktikum yang kerap overtime hingga satu jam). Di saat yang sama, kakak tingkat saya yang juga menjabat sebagai Music Director penampilan tersebut (Teh Alya) mengalami pemajuan jadwal praktikum ke hari yang sama pada pukul 15.00 WIB. Situasi ini menuntut komunikasi lintas dua ekosistem komunitas dengan struktur wewenang (power) yang berbeda: otoritas akademik (Asisten Laboratorium Basis Data) dan komunitas penampilan seni (tim KPA-ITB).\n\n\nPemetaan community person dan fact / story / value / position\n\n\n\n\n\n\n\n\n\n\nAktor / Sub-komunitas\nFact (fakta objektif)\nStory (narasi / sudut pandang)\nValue (nilai yang dijaga)\nPosition (sikap awal)\n\n\n\n\nAsisten Laboratorium (Aslab) Basis Data\nJadwal praktikum pengganti ditetapkan tanggal 27 November; setelah sesi kelas saya selesai, aslab langsung mengawas sesi praktikum kakak tingkat pukul 15.00 WIB dan penuh jadwal di hari lain.\nPraktikum pengganti merupakan kewajiban akademik resmi dengan keterbatasan slot pengawas dan ruangan laboratorium.\nKepatuhan prosedur akademik, keadilan penilaian, dan efisiensi jadwal pengawasan aslab.\nMenolak permohonan praktikum susulan karena tidak ada slot waktu lain yang tersedia.\n\n\nTeh Alya (Music Director & Kating KPA-ITB)\nBertanggung jawab mengatur susunan pemain, kelengkapan nada angklung, dan kesiapan panggung KPA-ITB untuk acara KKN pada 27 November.\nJadwal tampil sudah disiapkan jauh hari; kekosongan satu pemegang nada angklung akan merusak harmoni lagu jika tidak segera diantisipasi.\nKualitas musikal penampilan kolektif, solidaritas anggota UKM, serta empati terhadap kewajiban akademik anggota.\nMembuka ruang deliberasi tim penampilan agar harmoni musik tetap terjaga tanpa mengorbankan kewajiban praktikum anggota.\n\n\nRafta & Anggota Tim Penampilan KPA-ITB\nSeluruh anggota tim telah berlatih dengan pembagian nomor angklung masing-masing; setiap nada saling bergantung dalam permainan angklung.\nJika satu pemain absen mendadak di hari-H tanpa pengganti, alur melodi atau akor akan bolong di tengah penampilan.\nKeandalan tim (team reliability) dan kelancaran acara KKN.\nBersedia menopang kekosongan nada (Rafta siap mengambil alih bagian nada angklung saya) demi kelancaran bersama.\n\n\nAhmad Ibrahim Alhakim (Praktikan & Pemain Angklung)\nTerikat dua kewajiban bersamaan di lokasi berbeda dalam satu kampus pada 27 November dengan risiko praktikum overtime 1 jam.\nSudah memverifikasi jadwal sejak sebulan sebelumnya, sehingga bentrok H-2 berada di luar kendali pribadi, namun tetap ingin bertanggung jawab pada kedua komitmen.\nIntegritas akademik sekaligus loyalitas kontribusi terhadap tim penampilan KPA-ITB.\nMengupayakan negosiasi susulan ke aslab terlebih dahulu, lalu mencari skema transisi teraman bersama tim KPA-ITB.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#konteks-performance",
-    "href": "portfolio/week-12.html#konteks-performance",
+    "objectID": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "href": "portfolio/week-12.html#tiga-frames-dan-lima-options",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Tiga frames dan lima options",
+    "text": "Tiga frames dan lima options\n\nTiga frames pemaknaan situasi\n\nFrame 1 — Zero-Sum Schedule Conflict (Bentrok Jadwal Kaku):\nMemandang situasi sebagai pilihan biner antara meninggalkan praktikum wajib atau menggagalkan bagian musik tim KPA-ITB. Frame ini memicu kepanikan dan rasa bersalah tinggi karena kedua pihak dianggap tidak bisa dikompromikan.\nFrame 2 — Hierarchical Power Compliance (Kepatuhan Hierarki Akademik):\nMemandang bahwa otoritas akademik (Aslab Basis Data) bersifat mutlak dan tidak dapat dinegosiasikan, sehingga komunitas UKM harus sepenuhnya menyesuaikan struktur internalnya terhadap kendala akademik mahasiswa.\nFrame 3 — Resilient Modularity & Graceful Fallback (Framing Terpilih):\nMemandang tim penampilan KPA-ITB sebagai sistem kolaboratif yang tangguh: tanggung jawab pemenuhan nada dikunci terlebih dahulu oleh pemain cadangan (safeguard), sementara kehadiran fisik saya diposisikan sebagai opsi bonus yang fleksibel apabila praktikum selesai tepat waktu.\n\n\n\nLima options yang dievaluasi lintas pihak\n\n\n\n\n\n\n\n\nOpsi\nDeskripsi langkah\nKelayakan & evaluasi\n\n\n\n\nOpsi 1: Mengajukan praktikum susulan ke Aslab Basis Data\nMeminta izin kepada aslab untuk mengikuti praktikum Basis Data di hari atau sesi berbeda agar dapat tampil penuh bersama KPA-ITB.\nDiuji pertama, ditolak: Aslab tidak memiliki slot lain karena langsung mengawas sesi berikutnya pukul 15.00 WIB dan memiliki jadwal penuh di hari lain.\n\n\nOpsi 2: Mengundurkan diri total dari penampilan KPA-ITB\nMelepas seluruh keterlibatan pada tanggal 27 November tanpa rencana menyusul ke lokasi panggung.\nAman bagi praktikum, tetapi menghilangkan peluang kontribusi jika ternyata praktikum selesai lebih cepat dari perkiraan overtime.\n\n\nOpsi 3: Memaksakan hadir tampil dan mengorbankan praktikum\nTetap datang ke panggung KPA-ITB dan melewatkan praktikum pengganti Basis Data.\nTidak layak: Berisiko langsung menggugurkan komponen nilai praktikum akademik yang tidak memiliki jadwal susulan.\n\n\nOpsi 4: Pengalihan penuh nada kepada pemain cadangan (full handoff)\nTim penampilan menunjuk Rafta untuk menggantikan penuh bagian angklung saya selama acara berlangsung.\nMenjamin keamanan musikal penampilan KPA-ITB, namun belum mengakomodasi keinginan saya untuk tetap bergabung jika selesai lebih awal.\n\n\nOpsi 5: Safeguard pemain pengganti + standby menyusul ke lokasi kampus (Dipilih)\nBagian angklung saya diamankan sepenuhnya oleh Rafta sejak awal acara sehingga saya bisa mengikuti praktikum dengan tenang; namun jika praktikum selesai tepat waktu, saya langsung berlari dari gedung praktikum ke lokasi tampil di dalam kampus untuk bergabung.\nSufficient agreement terbaik: Melindungi kepentingan akademik, menjamin keamanan harmoni tim KPA-ITB, sekaligus mempertahankan ruang kontribusi fleksibel tanpa membebani tim.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#deliberation-evidence-safeguard-action-dan-review-plan",
+    "href": "portfolio/week-12.html#deliberation-evidence-safeguard-action-dan-review-plan",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Deliberation evidence, safeguard, action, dan review plan",
+    "text": "Deliberation evidence, safeguard, action, dan review plan\n\nBukti deliberasi dan kesepakatan kolektif (sufficient agreement)\nSetelah negosiasi ke pihak Aslab Basis Data menemui batas wewenang (tidak bisa susulan), saya segera mengomunikasikan kondisi tersebut kepada Teh Alya selaku Music Director penampilan KPA-ITB. Hasil musyawarah internal tim penampilan menyepakati Opsi 5 sebagai jalan tengah bersama.\n\n\n\n\n\n\nGambar 1: Tangkapan layar koordinasi dengan Teh Alya (Music Director KPA-ITB) mengenai pengamanan slot nada angklung oleh Rafta dan opsi menyusul setelah praktikum selesai.\n\n\n\nRincian kesepakatan (sufficient agreement) dalam Gambar 1: - Pengamanan slot penampilan: Teh Alya mengonfirmasi bahwa tim penampilan telah membicarakan kondisi ini dan bagian angklung saya aman dimainkan oleh Rafta (“angklung kamu buat PPPP aman sih dimaininkang Rafta”). - Penurunan beban psikologis anggota: Tim memberikan kelonggaran penuh agar saya fokus menyelesaikan praktikum tanpa rasa bersalah apabila waktu praktikum benar-benar overtime (“Selamat praktikum dengan tenang gak ada beban”). - Komitmen tindak lanjut fleksibel: Saya menyatakan komitmen untuk tetap mengusahakan menyusul langsung dari gedung praktikum ke titik penampilan di dalam kampus begitu praktikum selesai (“bakal maksa nyusul sih”), dengan pemahaman bahwa koordinasi pemegang angklung saat saya tiba akan disesuaikan langsung di lapangan oleh tim.\n\n\nSafeguard, collective action, dan review plan\n\n\n\n\n\n\n\nKomponen\nRincian implementasi\n\n\n\n\nSafeguard (mekanisme pengaman)\n1. Redundansi peran musikal: Rafta ditetapkan sebagai pemegang utama bagian angklung saya sejak awal penampilan sehingga panggung tetap utuh meskipun praktikum mengalami overtime 1 jam.2. Zero-penalty exit: Tidak ada sanksi atau tekanan sosial jika saya terlambat atau berhalangan hadir karena kewajiban akademik mendadak.\n\n\nCollective action (tindakan kolektif)\n1. Saya: Menghadiri praktikum pengganti Basis Data pada 27 November dan bersiap menuju lokasi panggung di dalam kampus segera setelah praktikum selesai.2. Teh Alya & Tim KPA-ITB: Menyesuaikan formasi nada dengan memasukkan Rafta ke slot angklung saya serta menyiapkan transisi serah terima instrumen secara luwes apabila saya berhasil menyusul.\n\n\nReview plan (rencana evaluasi)\n1. Evaluasi real-time hari-H (27 November): Mengirim kabar status selesai praktikum melalui WhatsApp kepada Teh Alya sebelum berlari menuju lokasi tampil agar tim siap melakukan transisi.2. Evaluasi pasca-acara UKM: Menambahkan protokol konfirmasi ulang jadwal anggota H-7 dan penetapan pemain cadangan (understudy) sejak awal latihan pada kepanitiaan penampilan KPA-ITB berikutnya.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1290,17 +1279,6 @@
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan pengalaman bentrok jadwal praktikum Basis Data dan penampilan angklung KPA-ITB ke dalam kerangka Community Communication Challenge.\nPrompt atau instruksi penting: Menginstruksikan AI menyusun analisis community person map (fact/story/value/position), tiga frames, lima options, serta safeguard dan review plan berdasarkan kronologi kejadian nyata tanggal 27 November dan tangkapan layar percakapan dengan Teh Alya (evidenceweek12.jpg).\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan struktur tabel pemetaan komunitas, perumusan tiga frames, dan matriks safeguard–action–review yang dihasilkan AI; menyesuaikan seluruh detail fakta lapangan sesuai kronologi asli (acara KKN di kampus, praktikum pengganti Basis Data yang kerap overtime, penolakan susulan oleh aslab karena jadwal sesi pukul 15.00 WIB, serta pengamanan nada angklung oleh Rafta).\nPemeriksaan accuracy, privacy, dan authority: Memastikan seluruh fakta konsisten dengan bukti percakapan pada Gambar 1 dan tidak menyertakan informasi sensitif atau nomor kontak pribadi pihak lain di dalam teks laporan.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa ketika berhadapan dengan otoritas yang memiliki batasan struktural kaku (seperti jadwal praktikum kampus), penyelesaian terbaik dalam komunitas bukan memaksakan kehendak satu arah, melainkan merancang sistem cadangan (safeguard) yang melindungi kepentingan bersama sekaligus tetap membuka ruang kontribusi fleksibel.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1340,33 +1318,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#evidence-wajib",
-    "href": "portfolio/week-10.html#evidence-wajib",
+    "objectID": "portfolio/week-10.html#barrier-dan-authority-map",
+    "href": "portfolio/week-10.html#barrier-dan-authority-map",
     "title": "Action & Agreement Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 10 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Barrier dan authority map",
+    "text": "Barrier dan authority map\n\nKonteks tugas dan desire–action gap\nDalam pengerjaan proyek UAS mata kuliah KIPP untuk membangun platform pembelajaran (web/app), dosen membagi kelas ke dalam beberapa kelompok sesuai topik masing-masing. Kelompok 3 mendapatkan pembagian subtopik terkait analisis kesulitan mahasiswa dalam membaca paper untuk tugas perkuliahan, di mana saya bertugas meriset dan menyusun bagian eksplorasi masalah tersebut.\nMeskipun seluruh anggota kelompok sudah memiliki keinginan yang sama untuk menyelesaikan bagian masing-masing tepat waktu (desire), muncul desire–action gap dalam koordinasi teknis akibat panduan README pada repositori utama dosen yang mewajibkan alur pengerjaan individual (clone repo dosen → buat branch → pull request langsung ke repo dosen). Akibatnya, progres antaranggota tercecer di halaman Pull Request (PR) dosen dan menyulitkan tim untuk saling memeriksa hasil kerja secara langsung.\n\n\nPemetaan barrier dan authority\n\n\n\n\n\n\n\n\n\nAktor / Pihak\nPeran dalam kelompok\nAuthority (kewenangan)\nBarrier yang dihadapi\n\n\n\n\nKekez (Pemilik fork repo kelompok)\nPemegang repositori hasil fork dari repositori utama dosen yang dijadikan pusat koordinasi Kelompok 3.\nPemegang kendali penuh (repository admin) untuk mengundang anggota lain menjadi contributor di repositori fork miliknya.\nHambatan fisik/akses perangkat: Saat diskusi berlangsung pukul 11.50 WIB, Kekez sedang berada di luar rumah dan belum memegang laptop untuk mengakses pengaturan GitHub.\n\n\nErin (Rekan anggota Kelompok 3)\nPengusul alur kerja terpusat di repositori milik Kekez agar pemantauan progres kelompok lebih efisien.\nDapat mengusulkan kesepakatan alur kerja kelompok, namun tidak memiliki akses admin untuk menambahkan contributor di repo Kekez.\nKesulitan memantau progres rekan lain karena harus bolak-balik mengganti tab peramban pada daftar PR dosen dan menyalin kode manual ke VS Code.\n\n\nAhmad Ibrahim Alhakim (Rawrwrwr) & Anggota Lain (SilinderPejal, Archilune)\nPengembang bagian/topik masing-masing di dalam Kelompok 3 (bagian saya: riset kesulitan mahasiswa membaca paper).\nBerwenang menyusun konten/kode di branch masing-masing serta mengirimkan Pull Request akhir secara individual ke repo dosen.\nTidak dapat melakukan push langsung ke repositori fork bersama sebelum mendapatkan undangan contributor dari Kekez.\n\n\nDosen Pengampu\nPenentu spesifikasi tugas dan pengelola repositori utama kelas.\nPemegang kewenangan mutlak atas penggabungan (merge) PR akhir dari masing-masing mahasiswa ke repositori utama.\nAturan pengumpulan akhir tetap mewajibkan PR individual, sehingga alur internal kelompok tidak boleh melanggar ketentuan pengumpulan dosen.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#konteks-performance",
-    "href": "portfolio/week-10.html#konteks-performance",
+    "objectID": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
+    "href": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
     "title": "Action & Agreement Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Options dan trade-off yang dibahas",
+    "text": "Options dan trade-off yang dibahas\nUntuk menjembatani kebutuhan koordinasi kelompok tanpa melanggar aturan README repositori dosen, tim membahas dua opsi alur kerja beserta konsekuensinya (trade-off):\n\n\n\n\n\n\n\n\n\nOpsi alur kerja\nMekanisme teknis\nKeuntungan (benefit)\nKekurangan / trade-off\n\n\n\n\nOpsi A: Alur murni individual langsung ke repo dosen\nSetiap anggota langsung melakukan clone dan membuka PR terpisah di repositori utama dosen sejak awal.\nMematuhi instruksi README dosen secara langsung tanpa langkah perantara.\nAnggota sulit melihat progres rekan satu kelompok; harus bolak-balik membuka tab PR di peramban dan menyalin kode manual ke VS Code.\n\n\nOpsi B: Kolaborasi terpusat di fork repo ketua + PR akhir individual (Dipilih)\nKekez melakukan fork dari repo dosen dan mengundang seluruh anggota sebagai contributor untuk berkolaborasi di satu repo bersama, lalu masing-masing tetap mengajukan PR individual ke repo dosen saat finalisasi.\nSeluruh anggota dapat memantau pekerjaan satu sama lain dalam satu repositori secara langsung tanpa buka-tutup banyak tab PR.\nMembutuhkan langkah awal pengumpulan username GitHub dan persetujuan invite contributor dari pemilik fork repo (Kekez) sebelum anggota bisa melakukan push bersama.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#evidence",
-    "href": "portfolio/week-10.html#evidence",
+    "objectID": "portfolio/week-10.html#agreement-dan-action-evidence",
+    "href": "portfolio/week-10.html#agreement-dan-action-evidence",
     "title": "Action & Agreement Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Agreement dan action evidence",
+    "text": "Agreement dan action evidence\n\nKesepakatan eksplisit (agreement)\nMelalui diskusi di grup WhatsApp “kelompok 3 uas kipp”, tim menyepakati penerapan Opsi B dengan pembagian peran dan langkah tindak lanjut sebagai berikut:\n\nOwner koordinasi repo bersama: Kekez bertugas mengirimkan undangan contributor pada repositori fork miliknya segera setelah memegang laptop (karena saat diskusi pukul 11.50 WIB masih berada di luar).\nOwner penyetoran identitas akun & pengerjaan modul: Seluruh anggota (Erin / SilinderPejal, Fariz / Archilune, dan Ahmad / Rawrwrwr) langsung menyetorkan username GitHub masing-masing di grup sebagai syarat aktivasi akses, lalu mengerjakan topik bagian masing-masing di repo tersebut sebelum melakukan PR individual ke repo dosen.\nStatus eksekusi saat dokumentasi: Tahap pengumpulan username GitHub telah tuntas dilakukan seluruh anggota (termasuk akun saya Rawrwrwr pada pukul 12.05 WIB), sementara proses invite contributor oleh Kekez sedang menunggu ketersediaan akses laptop setelah kembali dari luar.\n\n\n\nArtefak evidence\n\n\n\n\n\n\nGambar 1: Tangkapan layar diskusi grup WhatsApp Kelompok 3 UAS KIPP terkait kesepakatan kolaborasi di repositori fork, pengumpulan username GitHub anggota, serta identifikasi hambatan perangkat admin repo.\n\n\n\nKeterangan artefak dan kontribusi individual: - Kontribusi individual saya (Gambar 1): Menyepakati alur kerja terpusat untuk memudahkan integrasi topik riset kesulitan mahasiswa membaca paper, serta langsung menindaklanjuti kesepakatan dengan mengirimkan username GitHub pribadi (Rawrwrwr) pada pukul 12.05 WIB agar siap menerima undangan contributor begitu admin repo mengakses laptop. - Kontribusi rekan tim: Erin menginisiasi usulan kolaborasi di repo fork untuk menghilangkan hambatan pindah-pindah tab PR dosen; Fariz dan Erin menyetorkan username GitHub lebih awal; Kekez mengonfirmasi kendala posisi di luar rumah sehingga timeline eksekusi undangan tetap transparan bagi seluruh anggota.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1389,17 +1367,6 @@
     "title": "Action & Agreement Challenge",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan pengalaman koordinasi tugas kelompok ke dalam kerangka analisis barrier–authority, options–trade-off, dan agreement Quarto.\nPrompt atau instruksi penting: Menginstruksikan AI membedah kasus nyata koordinasi repositori GitHub Kelompok 3 UAS KIPP beserta bukti tangkapan layar grup WhatsApp (evidenceweek10.jpg) ke dalam struktur portofolio Minggu 10.\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan kerangka tabel pemetaan barrier–authority, perbandingan opsi trade-off, dan struktur analisis komunikasi yang disusun AI; menyesuaikan seluruh detail fakta lapangan (topik riset kesulitan membaca paper, aturan PR individual di README dosen, daftar username GitHub anggota, serta status Kekez yang masih di luar rumah sehingga belum mengirimkan invite).\nPemeriksaan accuracy, privacy, dan authority: Memastikan seluruh informasi akurat sesuai tangkapan layar percakapan grup Kelompok 3 UAS KIPP dan meninjau ulang pertimbangan privasi informasi kontak pada gambar sebelum publikasi repositori.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa menjembatani desire–action gap dalam tim teknis membutuhkan pemetaan kewenangan (authority) yang jelas sejak awal serta penentuan trade-off alur kerja yang mematuhi aturan eksternal (dosen) tanpa mengorbankan efisiensi internal tim.",
-    "crumbs": [
-      "Beranda",
-      "Action & Agreement Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
-    "title": "Action & Agreement Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -2146,6 +2113,55 @@
     "title": "Laporan UTS KIPP - Sesi 1",
     "section": "Tindak lanjut dan batas bukti",
     "text": "Tindak lanjut dan batas bukti\n\n\n\n\n\n\n\n\n\n\n\nLangkah\nPenanggung jawab\nWaktu\nDukungan\nIndikator/cara evaluasi\nStatus rencana/pelaksanaan\n\n\n\n\nPenerapan CTE pada tugas database\nAhmad Ibrahim Alhakim\nPengerjaan Tugas\nMySQL/MariaDB Docs\nQuery berhasil di-execute per modul\nRencana Pelaksanaan\n\n\n\nKonfirmasi akhir: Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "",
+    "text": "Kembali ke Indeks UAS · Buka Versi Slide Deck"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#abstrak",
+    "href": "portfolio/UAS/paper.html#abstrak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "Abstrak",
+    "text": "Abstrak\nPemanfaatan kecerdasan buatan (AI) untuk meringkas literatur ilmiah mempercepat proses studi pustaka mahasiswa, tetapi sering memicu problem akademik serius: mengutip klaim kausal atau menyamaratakan temuan hanya dari judul dan abstrak tanpa memeriksa bagian Methods dan Results pada paper asli. Laporan ini memaparkan perancangan dan validasi artefak pengetahuan K-R01 (Struktur paper dan pembacaan kritis, kode indeks 02.01.01) pada repositori KIPP Triune Academic Commons. Menggunakan kerangka komunikasi TAIDA (Target, Attention, Interest, Desire, Action), laporan ini menjelaskan bagaimana K-R01 membekali mahasiswa dengan strategi pembacaan tiga tahap (Three-Pass Approach) dan daftar periksa empat tanda bahaya (Critical Reading Red Flags). Hasil peer review lintas tim dan uji coba terhadap dua pengguna eksternal menunjukkan modul ini dapat dipelajari dalam waktu ±7 menit dan efektif melatih pembaca mengaudit klaim ilmiah secara kritis sebelum mengutipnya."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#target-target",
+    "href": "portfolio/UAS/paper.html#target-target",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "1. Target (Target)",
+    "text": "1. Target (Target)\nArtefak K-R01 ditujukan kepada mahasiswa sarjana (S1) dari berbagai disiplin ilmu yang sedang menyusun tinjauan pustaka, makalah kuliah, maupun proposal tugas akhir dengan bantuan AI, serta dosen atau asisten mata kuliah yang membutuhkan bahan ajar terstruktur untuk melatih ketelitian membaca artikel riset empiris."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#perhatian-attention-problem-akademik-yang-terjadi",
+    "href": "portfolio/UAS/paper.html#perhatian-attention-problem-akademik-yang-terjadi",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "2. Perhatian (Attention — Problem Akademik yang Terjadi)",
+    "text": "2. Perhatian (Attention — Problem Akademik yang Terjadi)\nDalam praktik penulisan akademik mahasiswa, terdapat kesenjangan antara kecepatan memperoleh ringkasan literatur berbantuan AI dan ketepatan memahami bukti ilmiah yang sebenarnya. Ketika mahasiswa hanya mengandalkan Judul, Abstrak, atau ringkasan AI, muncul tiga kesalahan sitasi yang berulang:\n\nMenganggap korelasi statistik sebagai hubungan sebab-akibat: Mahasiswa kerap menulis kalimat “penelitian membuktikan X merusak Y” dari studi survei satu waktu (cross-sectional) yang sebenarnya hanya mengukur korelasi.\nMenyamakan persepsi diri (self-report) dengan kapasitas kognitif aktual: Skor kuesioner mengenai seberapa fokus seseorang merasa dirinya bekerja dikutip seolah-olah merupakan hasil pengujian performa otak di laboratorium.\nMelewatkan indikator perilaku yang tidak signifikan: Sebagai bukti konkret yang diaudit dalam modul ini, studi EEG oleh Yan et al. (2024) berjudul “Mobile phone short video use negatively impacts attention functions: an EEG study” memberi kesan bahwa penggunaan video pendek langsung menurunkan performa perhatian. Namun, pemeriksaan pada subbab Results (3.2.2) membuktikan bahwa skor kecepatan reaksi perilaku pada Attention Network Test (ANT) tidak berkorelasi signifikan (\\(p &gt; 0,05\\)); korelasi negatif hanya muncul pada daya gelombang theta frontal saat konflik kognitif (\\(r = -0,395, p = 0,007\\)). Demikian pula, survei cross-sectional oleh Xie et al. (2023, \\(N = 1.047\\)) dan Wang et al. (2026, \\(N = 512\\)) menggunakan kuesioner self-report yang mengukur persepsi kontrol atensi, bukan kapasitas objektif.\n\nJika ringkasan AI diterima tanpa audit manusia, nuansa metodologis seperti ini hilang dan menghasilkan argumen akademik yang keliru."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#minat-interest-solusi-yang-dibangun-dalam-artefak-k-r01",
+    "href": "portfolio/UAS/paper.html#minat-interest-solusi-yang-dibangun-dalam-artefak-k-r01",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "3. Minat (Interest — Solusi yang Dibangun dalam Artefak K-R01)",
+    "text": "3. Minat (Interest — Solusi yang Dibangun dalam Artefak K-R01)\nUntuk memutus kebiasaan pembacaan dangkal tersebut, disusun modul pengetahuan K-R01 (Struktur paper dan pembacaan kritis) pada jalur pembelajaran AI for Literature Research (topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd) dengan empat komponen utama:\n\nAnatomi Empat Bagian Inti Paper Empiris: Tabel referensi praktis yang memetakan fungsi serta titik pemeriksaan wajib pada bagian Abstrak, Metode, Hasil, dan Diskusi.\nStrategi Pembacaan Tiga Tahap (Three-Pass Approach):\n\nPass 1 — Pemindaian Struktur (5–10 menit): Membaca Judul, Abstrak, seluruh subjudul, dan penutup Diskusi untuk menangkap klaim utama dan jenis desain penelitian.\nPass 2 — Pemeriksaan Bukti (Methods & Results): Memeriksa ukuran dan karakteristik sampel (\\(N\\)), jenis instrumen (tes objektif/EEG vs. kuesioner self-report), serta membedakan hasil yang signifikan (\\(p &lt; 0,05\\)) dari yang non-signifikan.\nPass 3 — Audit Kritis (Discussion & Limitations): Mencocokkan interpretasi penulis dengan tabel data hasil serta membaca paragraf keterbatasan (Limitations).\n\nDaftar Periksa Empat Tanda Bahaya (Critical Reading Red Flags): Panduan mendeteksi judul kausal pada studi potong lintang, bias penyamaan self-report dengan fungsi biologis, pengabaian temuan non-signifikan, serta generalisasi sampel terbatas ke seluruh populasi dunia.\nMatriks Komparatif 5 Paper & Panduan Statistik Ringkas: Penerapan langsung pada lima rujukan bertema video pendek dan atensi (Xie et al., 2023; Yan et al., 2024; Zhai et al., 2025; Wang et al., 2026; Reshma et al., 2026) yang memisahkan secara ketat 3 PDF open-access terverifikasi dari 2 artikel berbayar (paywalled), dilengkapi kotak panduan membaca koefisien \\(r\\), 95% CI, serial mediation, dan gelombang theta frontal, serta contoh koreksi Weak Claim menjadi Strong Claim."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#keinginan-desire-bukti-validasi-dan-batasan-artefak",
+    "href": "portfolio/UAS/paper.html#keinginan-desire-bukti-validasi-dan-batasan-artefak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "4. Keinginan (Desire — Bukti Validasi dan Batasan Artefak)",
+    "text": "4. Keinginan (Desire — Bukti Validasi dan Batasan Artefak)\nKelayakan dan efektivitas K-R01 didukung oleh empat bukti verifikasi berlapis:\n\nPemetaan Kebutuhan (Discovery): Wawancara anonim terhadap 3 mahasiswa S1 di luar Tim 03 mengonfirmasi bahwa hambatan terbesar mahasiswa adalah menavigasi istilah teknis di bagian Methods/Discussion serta membutuhkan contoh konkret mengaudit klaim AI.\nValidasi Struktur Repositori: Berkas 02-01-01-k-r01.qmd lolos pemeriksaan otomatis melalui python scripts/check_artifacts.py (PASS: 42 artifacts, 6 learning paths).\nPeer Review Lintas Tim: Reviewer dari Tim 05 (Grasella — Tema 03 Academic Writing) memeriksa kelengkapan modul pada PR #40. Masukan reviewer ditindaklanjuti dengan memperjelas bahwa angka \\(1.559\\) responden pada soal latihan merupakan gabungan dua survei terpisah (Xie et al., 2023 dengan \\(N = 1.047\\) dan Wang et al., 2026 dengan \\(N = 512\\)), memformat seluruh URL DOI agar aktif diklik, serta menautkan Issue #43.\nUji Pengguna Eksternal: Dua mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2) membaca modul dan mengerjakan 2 soal latihan secara mandiri tanpa kunci jawaban. Keduanya menyelesaikan bacaan dalam ±7 menit dan menjawab seluruh soal studi kasus secara tepat. Umpan balik penguji mengenai istilah statistik dan neurofisiologi juga telah ditindaklanjuti dengan menambahkan kotak Panduan Singkat Membaca Istilah & Statistik Tabel.\n\nBatasan Artefak: Modul ini difokuskan pada artikel riset empiris kuantitatif dan belum mencakup rubrik evaluasi khusus untuk tinjauan sistematis (systematic review) maupun penelitian kualitatif murni."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#tindakan-action-ajakan-penggunaan-artefak",
+    "href": "portfolio/UAS/paper.html#tindakan-action-ajakan-penggunaan-artefak",
+    "title": "Mengatasi Bias Sitasi dan Ketergantungan Ringkasan AI dalam Pembacaan Paper Akademik melalui Modul K-R01",
+    "section": "5. Tindakan (Action — Ajakan Penggunaan Artefak)",
+    "text": "5. Tindakan (Action — Ajakan Penggunaan Artefak)\nMahasiswa, peneliti pemula, maupun tim pengembang lain dapat langsung menerapkan K-R01 dalam alur kerja akademik melalui tiga langkah berikut:\n\nAkses dan Pelajari Modul: Buka topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd pada repositori KIPP Triune Academic Commons (PR #40) dan kerjakan dua soal latihan di bagian akhir untuk menguji ketelitian bacaan Anda.\nJadikan Daftar Periksa Sebelum Sitasi: Terapkan alur Three-Pass Approach dan empat Red Flags setiap kali memeriksa ringkasan jurnal dari AI sebelum menyalinnya ke dalam tugas kuliah.\nLanjutkan ke Rangkaian Artefak Tim 03: Setelah menguasai fondasi konseptual di K-R01, lanjutkan ke keterampilan pembacaan berbantuan AI pada S-R01 (02.02.01), templat prompt P-R01 (02.03.01), dan studi kasus sintesis lima paper C-R01 (02.04.01)."
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
@@ -6169,7 +6185,7 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: Tim 03 (Hikumikum) — Ahmad Ibrahim Alhakim (18225013) | Tema 02: AI for Literature Research (02-literature-research) | Artefak Triune: K-R01 (Issue #43 · PR #40) | Repo resmi: https://github.com/azral1962/kipp-triune-academic-commons | Periode: Desember 2026 | Status: Siap dinilai.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -6180,11 +6196,53 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi anggota dapat ditelusuri (K-R01 — Issue #43 & PR #40).\nReview tim lain (Tim 05), uji 2 pengguna, perubahan dan validasi tercatat.\nLaporan paper.qmd dan presentasi slides.qmd berbasis TAIDA tertaut pada indeks.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nMetadata status diubah menjadi Siap dinilai.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#target-siapa-yang-membutuhkan-k-r01",
+    "href": "portfolio/UAS/slides.html#target-siapa-yang-membutuhkan-k-r01",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Target: Siapa yang Membutuhkan K-R01?",
+    "text": "Target: Siapa yang Membutuhkan K-R01?\n\nMahasiswa Sarjana (S1) yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan AI.\nDosen & Asisten Mata Kuliah yang membutuhkan bahan ajar praktis mengenai pembacaan kritis jurnal empiris.\nPeran dalam Kurikulum: Modul fondasi (02.01.01) sebelum keterampilan S-R01, prompt P-R01, dan studi kasus C-R01."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#attention-problem-akademik-saat-mengutip-paper",
+    "href": "portfolio/UAS/slides.html#attention-problem-akademik-saat-mengutip-paper",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Attention: Problem Akademik Saat Mengutip Paper",
+    "text": "Attention: Problem Akademik Saat Mengutip Paper\nMahasiswa sering mengutip Judul, Abstrak, atau ringkasan AI tanpa memeriksa bagian Methods dan Results:\n\nKorelasi Dianggap Kausalitas: Menyimpulkan “X merusak Y” dari survei satu waktu (cross-sectional).\nPersepsi Dianggap Kapasitas Aktual: Menyamakan skor kuesioner self-report dengan tes kognitif objektif.\nBukti Nyata (Yan et al., 2024):\n\nJudul menyebut: “Mobile phone short video use negatively impacts attention functions”.\nData di subbab Results: Kecepatan reaksi perilaku (ANT) tidak signifikan (\\(p &gt; 0,05\\)); korelasi hanya muncul pada gelombang otak theta frontal (\\(r = -0,395\\))."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#interest-solusi-dalam-modul-k-r01",
+    "href": "portfolio/UAS/slides.html#interest-solusi-dalam-modul-k-r01",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Interest: Solusi dalam Modul K-R01",
+    "text": "Interest: Solusi dalam Modul K-R01\n\nAnatomi 4 Bagian Paper Empiris: Matriks fokus audit pada Abstrak, Metode, Hasil, dan Diskusi.\nStrategi Three-Pass Approach:\n\nPass 1 (5–10 mnt): Pindai struktur, jenis desain studi, dan klaim utama.\nPass 2 (Methods & Results): Audit sampel (\\(N\\)), instrumen (tes/EEG vs. self-report), dan signifikansi (\\(p\\), \\(r\\), 95% CI).\nPass 3 (Discussion & Limitations): Cocokkan klaim dengan data serta cek keterbatasan studi.\n\n4 Critical Reading Red Flags: Daftar periksa cepat untuk mendeteksi klaim berlebihan sebelum sitasi."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#penerapan-nyata-transparansi-sumber",
+    "href": "portfolio/UAS/slides.html#penerapan-nyata-transparansi-sumber",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Penerapan Nyata & Transparansi Sumber",
+    "text": "Penerapan Nyata & Transparansi Sumber\n\nAudit 5 Rujukan (Video Pendek & Atensi):\n\n3 PDF Open-Access Terverifikasi: Xie et al. (2023, \\(N=1.047\\)), Yan et al. (2024, \\(N=45\\)), dan Wang et al. (2026, \\(N=512\\)).\n2 Sumber Berbayar (Paywalled): Zhai et al. (2025) & Reshma et al. (2026) dibatasi ketat pada metadata publik tanpa menebak angka statistik.\n\nFitur Ramah Pembaca: Kotak panduan membaca istilah statistik/EEG (\\(r\\), 95% CI, serial mediation, gelombang theta) serta kontras Weak Claim vs. Strong Claim."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#desire-bukti-validasi-hasil-uji-pengguna",
+    "href": "portfolio/UAS/slides.html#desire-bukti-validasi-hasil-uji-pengguna",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Desire: Bukti Validasi & Hasil Uji Pengguna",
+    "text": "Desire: Bukti Validasi & Hasil Uji Pengguna\n\nLolos Skrip Repositori: python scripts/check_artifacts.py berstatus PASS pada PR #40.\nPeer Review Lintas Tim (Grasella, Tim 05):\n\nMemperjelas sampel gabungan (\\(N = 1.047 + 512 = 1.559\\)) pada soal latihan.\nMengaktifkan seluruh tautan DOI dan menautkan Issue #43.\n\nUji 2 Pengguna Eksternal (di luar Tim 03):\n\nWaktu baca ±7 menit dengan ketepatan 100% pada 2 soal studi kasus.\nMenghasilkan penambahan glosarium statistik/EEG bagi pembaca pemula."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#action-gunakan-k-r01-sebelum-mengutip-paper",
+    "href": "portfolio/UAS/slides.html#action-gunakan-k-r01-sebelum-mengutip-paper",
+    "title": "Mengatasi Bias Sitasi di Era Ringkasan AI (K-R01)",
+    "section": "Action: Gunakan K-R01 Sebelum Mengutip Paper",
+    "text": "Action: Gunakan K-R01 Sebelum Mengutip Paper\n\nAkses Artefak: Buka topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd di KIPP Triune Academic Commons (PR #40).\nAudit PDF Asli: Terapkan Three-Pass Approach dan 4 Red Flags setiap kali memakai ringkasan AI untuk tinjauan pustaka.\nLanjutkan Alur Tim 03: Gunakan K-R01 bersama S-R01, P-R01, dan C-R01 untuk menyusun sintesis literatur yang akurat."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225013.html",
@@ -6894,33 +6952,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#evidence-wajib",
-    "href": "portfolio/week-07.html#evidence-wajib",
+    "objectID": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
+    "href": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nAttention evidence dan problem–solution link.\nInterest pitch dengan evidence atau demonstration.\nResponse, state assessment, hidden concern, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 7 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Attention evidence dan problem–solution link",
+    "text": "Attention evidence dan problem–solution link\n\nKonteks masalah (problem) dan attention evidence\nDalam penyusunan aturan kerja divisi MSDM/MSDAT untuk kepanitiaan DINAMIKA 2026, tim menghadapi kebingungan dalam merumuskan bentuk sanksi (punishment) bagi panitia yang melanggar Standar Operasional Prosedur (SOP) hari-H (day). Tim menginginkan sanksi yang cukup tegas untuk menjaga kedisiplinan, namun tetap manusiawi dan realistis bagi kondisi keuangan mahasiswa.\nPerhatian awal tim (attention evidence) terlihat saat pembahasan draf dokumen SOP DAY PANITIA DINAMIKA 2026.pdf di grup koordinasi internal divisi (MSDAT Santuy Club, beranggotakan 4 orang), di mana seluruh anggota aktif meninjau pasal per pasal terkait mekanisme perizinan dan sanksi pelanggaran.\n\n\nHubungan masalah dengan mekanisme solusi (problem–solution link)\nUntuk menjembatani dilema antara ketegasan aturan dan sisi kemanusiaan, saya mengajukan mekanisme denda progresif bertahap (graduated fine mechanism):\n\n\n\n\n\n\n\n\nKomponen\nRincian mekanisme\nKeterkaitan dengan masalah & value\n\n\n\n\nPelanggaran pertama\nDenda awal sebesar Rp5.000\nMemberikan ruang toleransi (grace margin) bagi panitia yang melakukan kekhilafan pertama kali agar sanksi terasa ringan dan tidak menghakimi.\n\n\nPelanggaran berulang\nPenambahan nominal sebesar Rp2.000 – Rp5.000 setiap kali pelanggaran diulangi pada hari berikutnya\nMenciptakan efek jera (deterrent effect) yang terukur sehingga panitia terdorong memperbaiki kedisiplinan setelah peringatan pertama.\n\n\nBatas atas (cap)\nMaksimal Rp10.000 (hasil penyesuaian bersama rekan tim, Afifah)\nMenjaga agar sanksi tetap terjangkau bagi mahasiswa, jelas batas akhirnya secara tertulis di SOP, dan dananya dapat dialokasikan kembali untuk kebutuhan bersama (kas/konsumsi ringan tim).",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#konteks-performance",
-    "href": "portfolio/week-07.html#konteks-performance",
+    "objectID": "portfolio/week-07.html#interest-pitch-dan-evidence",
+    "href": "portfolio/week-07.html#interest-pitch-dan-evidence",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Interest pitch dan evidence",
+    "text": "Interest pitch dan evidence\n\nPenyampaian interest pitch dan sinyal ketertarikan\nDalam diskusi penyusunan SOP bersama rekan-rekan divisi MSDM/MSDAT, saya memaparkan logika interest pitch bahwa sanksi denda tetap (flat fine) yang terlalu besar sejak awal akan memicu resistensi panitia, sedangkan teguran lisan saja kurang efektif mencegah pelanggaran berulang. Dengan skema progresif mulai dari Rp5.000 yang bertambah Rp2.000–Rp5.000 jika diulangi, panitia tetap diberi toleransi manusiawi di awal, namun memiliki insentif kuat untuk tidak mengulangi kesalahan.\nSinyal ketertarikan (Interest) dan persetujuan tim terlihat dari diadopsinya mekanisme denda bertahap tersebut ke dalam draf SOP DAY PANITIA DINAMIKA 2026.pdf, serta diskusi lanjutan untuk menyempurnakan batas maksimal nominalnya sebelum SOP disahkan.\n\n\nArtefak evidence\n\n\n\n\n\n\nGambar 1: Tangkapan layar diskusi grup koordinasi MSDAT Santuy Club saat meninjau draf SOP DAY PANITIA DINAMIKA 2026.pdf dan mengunci klausul batas maksimal denda Rp10.000.\n\n\n\nKeterangan artefak dan kontribusi individual: - Kontribusi individual saya: Menginisiasi konsep mekanisme denda progresif bertahap (Rp5.000 untuk pelanggaran awal dengan kenaikan Rp2.000–Rp5.000 pada pengulangan) serta melakukan pengecekan ulang pada draf SOP DAY PANITIA DINAMIKA 2026.pdf pukul 20.27 WIB (Gambar 1) untuk memastikan klausul tambahan \"(maksimal 10 rb)\" tertulis eksplisit di akhir kalimat aturan denda agar tidak menimbulkan ambiguitas saat pelaksanaan hari-H. - Kontribusi rekan tim: Rekan satu divisi (Afifah) memberikan masukan penyempurnaan berupa pembatasan pagu maksimal denda sebesar Rp10.000, sementara anggota tim lainnya (Gibeee) membagikan file draf SOP untuk ditinjau bersama.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#evidence",
-    "href": "portfolio/week-07.html#evidence",
+    "objectID": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
+    "href": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Response, state assessment, hidden concern, dan adaptation",
+    "text": "Response, state assessment, hidden concern, dan adaptation\n\nResponse dan hidden concern\n\nRespons awal tim: Rekan-rekan MSDM/MSDAT menyambut positif konsep denda bertahap karena dinilai lebih adil dibandingkan denda langsung besar, namun sempat muncul diskusi lanjutan mengenai batas akumulasi denda.\nKekhawatiran tersembunyi (hidden concern): Tanpa batas atas (ceiling), denda yang terus bertambah setiap kali panitia melakukan kesalahan dikhawatirkan dapat menumpuk terlalu besar dan memberatkan panitia secara finansial, sehingga berpotensi menimbulkan penolakan atau perdebatan saat penagihan di lapangan.\nAdaptation: Menyikapi kekhawatiran tersebut, ketika rekan saya (Afifah) mengusulkan pembatasan total denda maksimal sebesar Rp10.000, saya langsung menyetujui dan mengintegrasikannya ke dalam mekanisme solusi. Selanjutnya, saat peninjauan draf SOP DAY PANITIA DINAMIKA 2026.pdf di grup WhatsApp, saya secara spesifik mengingatkan tim untuk menuliskan keterangan \"(maksimal 10 rb)\" di akhir kalimat aturan denda agar kesepakatan adaptif tersebut terkunci secara tertulis.\n\n\n\nState assessment\n\n\n\n\n\n\n\n\nTahap interaksi\nState target (tim MSDM/MSDAT)\nEvidence / indikator yang diamati\n\n\n\n\nSebelum pitch\nProblem Aware (kebingungan)\nTim menyadari perlunya sanksi pelanggaran SOP DINAMIKA 2026, tetapi belum menemukan format hukuman yang tegas sekaligus manusiawi.\n\n\nSesudah interest pitch\nInterest\nTim menerima logika denda progresif bertahap (awal Rp5.000, naik Rp2.000–Rp5.000) dan mulai membahas parameter pelaksanaannya.\n\n\nSaat muncul hidden concern\nEvaluation / Refinement\nMuncul kebutuhan membatasi akumulasi denda agar tidak memberatkan mahasiswa; tim menyepakati usulan batas atas Rp10.000 dari Afifah.\n\n\nSesudah peninjauan draf SOP\nAgreement / Action\nKlausul batas maksimal Rp10.000 dipastikan tertulis eksplisit di akhir kalimat aturan denda dalam file SOP DAY PANITIA DINAMIKA 2026.pdf (Gambar 1).",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6993,33 +7051,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#evidence-wajib",
-    "href": "portfolio/week-09.html#evidence-wajib",
+    "objectID": "portfolio/week-09.html#current-dan-desired-state-milik-person",
+    "href": "portfolio/week-09.html#current-dan-desired-state-milik-person",
     "title": "Desire-State Communication",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCurrent dan desired state milik person.\nFeature–benefit–value–outcome chain.\nRisk, evidence threshold, response, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 9 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Current dan desired state milik person",
+    "text": "Current dan desired state milik person\n\nKonteks simulasi kasus (non-kepanitiaan)\nDalam pengerjaan Tugas Besar (Tubes) Rekayasa Sistem Informasi, kelompok beranggotakan empat mahasiswa menghadapi hambatan koordinasi integrasi kode menjelang pekan pengumpulan (deadline H-5). Target utama komunikasi adalah Raka (Ketua Kelompok sekaligus pengelola alur integrasi akhir) yang cenderung memusatkan penggabungan file kode secara manual melalui pengiriman arsip .zip di grup WhatsApp karena khawatir penggunaan alur kolaborasi berbasis branching Git akan memakan waktu belajar baru bagi anggota lain.\n(Catatan transparansi: Artefak interaksi pada Minggu 9 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih perancangan komunikasi Desire-State di luar konteks kepanitiaan).\n\n\n\n\n\n\n\n\nDimensi\nKondisi target (Raka — Ketua Kelompok)\nIndikator / konteks\n\n\n\n\nCurrent state\nMenggabungkan seluruh perubahan kode anggota secara manual via file .zip di WhatsApp; mulai kewalahan menghadapi konflik kode (code overwrite) dan begadang setiap kali ada revisi kecil.\nPenggabungan satu modul membutuhkan waktu 1,5–2 jam pengecekan manual dan berisiko tinggi menimpa fitur anggota lain yang sudah berjalan.\n\n\nDesired state\nProses integrasi kode berjalan otomatis dan terpisah per fitur tanpa saling menimpa, sehingga H-1 pengumpulan difokuskan sepenuhnya untuk pengujian aplikasi dan penyusunan laporan, bukan memperbaiki error penggabungan file.\nSeluruh anggota mengunggah kode ke branch masing-masing, konflik terdeteksi otomatis sebelum digabung ke main, dan ketua kelompok cukup meninjau (review) perubahan ringkas.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#konteks-performance",
-    "href": "portfolio/week-09.html#konteks-performance",
+    "objectID": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
+    "href": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
     "title": "Desire-State Communication",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Feature–benefit–value–outcome chain",
+    "text": "Feature–benefit–value–outcome chain\nUntuk membuat Desired State tersebut terasa nyata dan masuk akal bagi Raka, solusi yang diajukan disusun dalam rantai nilai berikut:\n\n\n\n\n\n\n\n\nTahap rantai\nRincian konkret\nKeterkaitan dengan target\n\n\n\n\nFeature\nPembagian 1 branch Git terpisah untuk setiap modul anggota (fitur-auth, fitur-dashboard, fitur-laporan) disertai template aturan Pull Request sederhana dan simulasi merge 10 menit.\nMenggantikan pengiriman arsip .zip berulang di grup chat dengan struktur kerja terisolasi.\n\n\nBenefit\nMenghilangkan proses copy-paste file manual dan mencegah kode yang sudah stabil tertimpa perubahan anggota lain.\nMenghemat waktu integrasi ketua kelompok hingga ~70% setiap kali ada pembaruan modul.\n\n\nValue\nRasa aman dan kendali penuh terhadap stabilitas aplikasi menjelang tenggat waktu pengumpulan tugas besar.\nMenurunkan beban stres ketua kelompok dan meningkatkan kepercayaan diri tim menghadapi demo penilaian.\n\n\nOutcome\nAplikasi terintegrasi bersih pada H-2, memberi ruang waktu penuh pada H-1 untuk uji coba skenario (testing) dan finalisasi dokumentasi tanpa begadang darurat.\nTarget nilai maksimal komponen implementasi teknis tercapai dengan beban kerja yang terdistribusi adil.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
     ]
   },
   {
-    "objectID": "portfolio/week-09.html#evidence",
-    "href": "portfolio/week-09.html#evidence",
+    "objectID": "portfolio/week-09.html#risk-evidence-threshold-response-dan-adaptation",
+    "href": "portfolio/week-09.html#risk-evidence-threshold-response-dan-adaptation",
     "title": "Desire-State Communication",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Risk, evidence threshold, response, dan adaptation",
+    "text": "Risk, evidence threshold, response, dan adaptation\n\nPemetaan risiko (risk) dan ambang bukti (evidence threshold)\n\nRisiko yang dirasakan target (perceived risk):\n\nRisiko kurva belajar (learning curve): Kekhawatiran bahwa salah satu anggota akan salah menjalankan perintah Git (force push atau salah branch) dan justru merusak repositori utama.\nRisiko keterlambatan jadwal: Takut waktu terbuang untuk mengajari teknis Git di tengah tenggat waktu yang sudah dekat.\n\nAmbang bukti (evidence threshold) yang dibutuhkan target:\n\nRaka baru bersedia beralih dari metode .zip jika melihat bukti nyata bahwa branch main tetap terlindungi dan anggota lain bisa melakukan unggah kode dalam waktu kurang dari 5 menit tanpa merusak kode yang sudah ada.\n\n\n\n\nSimulasi desire-state pitch, respons, dan adaptasi\nTranskrip simulasi pitch (Ahmad → Raka): &gt; “Rak, gue lihat semalam lu sampai jam 2 pagi cuma buat nyatuin file .zip dari anak-anak karena ada beberapa fungsi yang ketimpa. Kebayang nggak kalau H-2 nanti kita udah nggak perlu bongkar-pasang file manual lagi, jadi H-1 lu tinggal santai ngecek demo dan laporan? Gue udah siapin 3 branch terpisah di repo kita plus proteksi di branch main, jadi anak-anak nggak mungkin bisa ngerusak kode utama lu. Gue juga bikin contekan 4 baris perintah Git yang tinggal di-copy-paste; kalau dalam 10 menit dicoba bareng ternyata ribet, kita balik lagi ke cara lama. Gimana kalau kita tes dulu di satu fitur kecil sore ini?”\nResponse dan state assessment: - Respons awal target: Raka mengakui kelelahan akibat penggabungan manual semalam (emotional alignment), namun masih menanyakan kemungkinan kesalahan teknis dari anggota yang belum terbiasa menggunakan branch. - State assessment: Target bergeser dari skeptical/reluctant menjadi conditional desire (tertarik mencapai kondisi kerja yang lebih ringan, asalkan ada jaminan keamanan pada kode utama). - Adaptation: Saya menambahkan mekanisme uji coba berisiko nol (low-risk trial) pada satu fitur non-kritis terlebih dahulu serta mengaktifkan aturan branch protection sehingga kode di main hanya bisa berubah setelah disetujui oleh Raka. Dengan mitigasi risiko tersebut, Raka menyetujui penerapan sistem branch untuk sisa pengerjaan tugas besar.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -7042,17 +7100,6 @@
     "title": "Desire-State Communication",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) untuk merancang skenario studi kasus simulasi non-kepanitiaan yang relevan dengan konteks perkuliahan serta memetakan kerangka feature–benefit–value–outcome dan risk–evidence threshold.\nPrompt atau instruksi penting: Meminta AI menyusun studi kasus simulasi terstruktur bertema koordinasi tugas besar perkuliahan untuk memenuhi kompetensi Desire-State Communication Minggu 9 karena portofolio minggu-minggu sebelumnya telah berfokus pada konteks kepanitiaan.\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan struktur tabel current/desired state, rantai feature–benefit–value–outcome, dan dialog simulasi yang dihasilkan AI; meninjau ulang kesesuaian teknis alur Git dan memastikan status simulasi dicantumkan secara eksplisit pada bagian bukti.\nPemeriksaan accuracy, privacy, dan authority: Memastikan tidak ada klaim bukti lapangan palsu (status simulasi dinyatakan terbuka) dan tidak mencantumkan nama asli mahasiswa lain tanpa izin.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa membangun desired state menuntut empati terhadap beban emosional target serta penyediaan batas aman (low-risk trial) untuk menurunkan ambang keraguan sebelum target bersedia berubah.",
-    "crumbs": [
-      "Beranda",
-      "Desire-State Communication"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
-    "title": "Desire-State Communication",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -7092,33 +7139,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence-wajib",
-    "href": "portfolio/week-11.html#evidence-wajib",
+    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 11 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Stakeholder person map dan multi-state TAIDA",
+    "text": "Stakeholder person map dan multi-state TAIDA\n\nKonteks simulasi kasus\nDalam pengembangan purwarupa aplikasi Manajemen Bacaan Akademik pada pekan menjelang demo day, tim kecil yang terdiri dari tiga peran berbeda mengalami kebuntuan (deadlock) terkait waktu penguncian fitur (feature freeze) dan perubahan struktur data API. Saya berperan sebagai fasilitator negosiasi sekaligus penghubung integrasi untuk menyelaraskan kebutuhan ketiga pihak sebelum tenggat pengumpulan.\n(Catatan transparansi: Artefak interaksi pada Minggu 11 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih pemetaan stakeholder dan negosiasi multi-pihak).\n\n\nPemetaan stakeholder dan posisi TAIDA\n\n\n\n\n\n\n\n\n\n\nStakeholder\nObjective (tujuan utama)\nConstraint (batasan)\nAuthority (kewenangan)\nState TAIDA saat ini\n\n\n\n\nDina (Lead Frontend / UI)\nMemastikan antarmuka visual (dashboard & komponen highlight PDF) tampil mulus tanpa error tampilan saat demo.\nMembutuhkan struktur JSON yang stabil minimal H-3; perubahan skema mendadak merusak komponen tampilan.\nMengontrol repositori frontend dan alur demonstrasi antarmuka pengguna.\nDesire → Action tertahan: Ingin segera menyambungkan UI ke data asli, tetapi menahan eksekusi karena struktur API masih berubah-ubah.\n\n\nBima (Lead Backend / Database)\nMenyempurnakan logika ekstraksi kata kunci otomatis dan optimasi query basis data agar fitur terlihat cerdas.\nWaktu pengembangan terbatas oleh beban praktikum lain; sulit mengunci skema lebih awal jika algoritma masih disempurnakan.\nMemegang akses penuh terhadap endpoint API, skema basis data, dan logika pemrosesan server.\nInterest (eksplorasi): Masih fokus menambah peningkatan teknis di sisi backend tanpa menyadari dampaknya terhadap jadwal integrasi frontend.\n\n\nSari (Product & QA Reviewer)\nMemastikan seluruh skenario wajib rubrik penilaian berjalan end-to-end dan laporan evaluasi pengguna selesai tepat waktu.\nTidak bisa menyusun tangkapan layar laporan akhir dan skenario pengujian sebelum alur utama aplikasi berjalan utuh.\nBerwenang menyetujui kelayakan rilis akhir (release sign-off) dan merangkum dokumentasi pengumpulan.\nAttention → Problem Aware: Menyadari risiko keterlambatan pengujian end-to-end jika kedua sisi teknis terus berjalan tanpa batas waktu bersama.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance",
-    "href": "portfolio/week-11.html#konteks-performance",
+    "objectID": "portfolio/week-11.html#positioninterest-analysis-common-ground-dan-options",
+    "href": "portfolio/week-11.html#positioninterest-analysis-common-ground-dan-options",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Position–interest analysis, common ground, dan options",
+    "text": "Position–interest analysis, common ground, dan options\n\nAnalisis position vs interest\n\n\n\n\n\n\n\n\nStakeholder\nPosition (tuntutan di permukaan)\nUnderlying interest (kepentingan mendasar di baliknya)\n\n\n\n\nDina (Frontend)\n“Skema API harus dikunci total malam ini dan tidak boleh ada perubahan field lagi sampai demo.”\nMenghindari kerja ulang (rework) di menit akhir dan memastikan tidak ada bug visual memalukan saat presentasi.\n\n\nBima (Backend)\n“Saya masih butuh waktu sampai H-1 untuk merapikan endpoint analitik sebelum API dikunci.”\nIngin menampilkan kualitas teknis terbaik di bagiannya dan menghindari tekanan melakukan perbaikan terburu-buru.\n\n\nSari (Product & QA)\n“Aplikasi harus sudah siap dites penuh besok sore supaya laporan sempat dikerjakan.”\nMemastikan seluruh kriteria wajib penilaian terpenuhi tanpa harus begadang menyusun laporan di jam-jam terakhir.\n\n\n\n\n\nCommon ground\nKetiga pihak memiliki kepentingan bersama yang sama: menyelesaikan aplikasi yang stabil dengan seluruh fitur wajib berjalan lancar saat demo day, tanpa kerja ulang mendadak maupun begadang darurat di malam pengumpulan.\n\n\nOpsi solusi dan trade-off\n\n\n\n\n\n\n\n\nOpsi yang dirumuskan\nMekanisme solusi\nTrade-off (konsekuensi bagi tiap pihak)\n\n\n\n\nOpsi 1: Penguncian total malam ini (hard freeze)\nSeluruh pengembangan fitur baru dihentikan malam ini; Bima langsung membekukan API apa adanya.\nDina dan Sari diuntungkan karena cepat masuk tahap pengujian, tetapi Bima kehilangan kesempatan menyelesaikan fitur analitik yang sudah setengah jalan.\n\n\nOpsi 2: Penundaan integrasi hingga H-1\nBima bebas mengubah API hingga H-1, sementara Dina memakai dummy data lokal.\nBima leluasa bereksperimen, tetapi Dina dan Sari menanggung risiko tinggi gagal integrasi dan keterlambatan laporan pada H-1.\n\n\nOpsi 3: Kontrak API bertahap (Two-Tier Freeze) — Dipilih\nMengunci skema API inti (fitur wajib) malam ini pukul 22.00 WIB sebagai Contract v1, sementara fitur analitik tambahan diisolasi pada endpoint terpisah (/api/v2/insights) dengan tenggat maksimal H-2 pukul 18.00 WIB.\nBima tetap dapat menyelesaikan peningkatan analitiknya secara terisolasi tanpa mengubah skema utama; Dina mendapatkan stabilitas langsung untuk integrasi inti; Sari dapat memulai pengujian alur wajib lebih awal.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
+    "objectID": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
+    "href": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Negotiation evidence, agreement/dissent, dan relationship review",
+    "text": "Negotiation evidence, agreement/dissent, dan relationship review\n\nSimulasi transkrip fasilitasi negosiasi\nAhmad (Fasilitator):\n&gt; “Kalau kita tarik benang merahnya, Dina butuh kepastian bentuk JSON biar UI nggak bongkar-pasang, Sari butuh alur utama jalan besok biar QA dan laporan aman, sementara Bima masih butuh ruang buat nyelesein endpoint analitik. Gimana kalau kita pisah jadi dua jalur? Malam ini jam 22.00 kita kunci kontrak JSON khusus untuk 3 fitur wajib aja (Contract v1), jadi Dina bisa langsung sambungin UI besok pagi dan Sari mulai nyicil skenario tes. Untuk fitur analitik Bima, kita taruh di endpoint terpisah (/insights) yang nggak nyentuh skema utama, batas akhirnya lusa jam 18.00. Kalau lewat jam segitu belum siap, demo tetap pakai Contract v1 yang udah stabil. Setuju semua?”\nRespons para pihak: - Dina (Frontend): “Kalau field utama di Contract v1 udah pasti nggak berubah mulai malam ini, gue aman. Besok pagi gue langsung integrasi halaman utama.” - Bima (Backend): “Oke masuk akal, jadi gue nggak ganggu kerjaan Dina tapi masih punya waktu sampai lusa sore buat beresin analitiknya.” - Sari (Product & QA): “Setuju, berarti besok sore gue udah bisa mulai tes alur wajib dan ambil screenshot buat laporan.”\n\n\nAgreement, catatan dissent, dan tindak lanjut\n\nKesepakatan (Agreement): Seluruh pihak menyepakati Opsi 3 (Two-Tier Freeze) dengan rincian:\n\nBima mengunggah dokumentasi skema JSON Contract v1 paling lambat pukul 22.00 WIB hari ini dan menjaga stabilitasnya.\nDina memulai integrasi frontend terhadap Contract v1 keesokan pagi pukul 09.00 WIB.\nSari memulai pengujian end-to-end alur wajib keesokan sore pukul 16.00 WIB.\n\nPengelolaan dissent (keberatan ringan): Bima sempat menyampaikan keberatan kecil mengenai tenggat H-2 pukul 18.00 WIB untuk endpoint analitik tambahan karena khawatir waktu pengujiannya singkat. Keberatan tersebut diakomodasi dengan menetapkan mekanisme fallback tanpa penalti: fitur analitik bersifat nice-to-have, sehingga apabila belum siap pada H-2 pukul 18.00 WIB, aplikasi tetap dinyatakan siap demo menggunakan Contract v1 tanpa memengaruhi kelulusan komponen wajib.\nRelationship review: Pembingkaian ulang masalah dari perdebatan “siapa yang harus mengalah” menjadi “pemisahan jalur agar semua pihak tetap produktif” mencegah gesekan personal dan menjaga rasa saling percaya antaranggota tim.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7141,17 +7188,6 @@
     "title": "Multi-Person Negotiation Challenge",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) untuk merancang skenario studi kasus simulasi negosiasi tiga pihak yang relevan dengan pengembangan aplikasi perkuliahan serta menyusun pemetaan TAIDA multi-aktor.\nPrompt atau instruksi penting: Meminta AI menyusun studi kasus simulasi terstruktur untuk kompetensi Multi-Person Negotiation Challenge Minggu 11 yang mencakup pemetaan stakeholder, analisis position–interest, options & trade-off, serta pengelolaan dissent.\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan kerangka tabel stakeholder map, analisis position–interest, perbandingan opsi, dan simulasi transkrip yang disusun AI; menyesuaikan alur teknis pemisahan kontrak API agar realistis dan memastikan status simulasi dicantumkan secara transparan.\nPemeriksaan accuracy, privacy, dan authority: Memastikan tidak ada klaim bukti lapangan palsu (status studi kasus simulasi dinyatakan eksplisit) dan menggunakan nama peran simulasi generik tanpa mencantumkan data pribadi pihak lain.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa kebuntuan dalam negosiasi multi-pihak umumnya terjadi karena tim memperdebatkan posisi di permukaan; ketika kepentingan di baliknya dipetakan, solusi modular dapat dirancang untuk memenuhi kebutuhan semua pihak tanpa mengorbankan tenggat utama.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7191,33 +7227,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence-wajib",
-    "href": "portfolio/week-13.html#evidence-wajib",
+    "objectID": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
+    "href": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
     "title": "Public Contribution Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Public character, target, objective, dan TAIDA map",
+    "text": "Public character, target, objective, dan TAIDA map\n\nKonteks publikasi dan karakter publik\nArtefak publik pada Minggu 13 adalah rangkaian infografis edukasi sejarah berbentuk carousel Instagram berjudul “Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?” yang dipublikasikan melalui akun @sretstgshs pada 7 Desember 2024 sebagai bagian dari publikasi tugas sejarah ke ruang terbuka. Karena membahas peristiwa sejarah nasional yang sensitif dan memiliki beragam tafsir, komunikasi publik harus dirancang secara ringkas, visual, akurat, serta menggunakan diksi yang hati-hati agar tidak memicu kesalahpahaman maupun bias sepihak.\n\n\nPemetaan public target, objective, dan alur TAIDA\n\n\n\n\n\n\n\nDimensi\nUraian\n\n\n\n\nPublic character & target\nAudiens terbuka pengguna Instagram, meliputi rekan sebaya/teman sekelas yang mengetahui konteks penugasan sejarah maupun pembaca umum di luar lingkaran pertemanan yang menemukan unggahan secara acak.\n\n\nObjective\nMenyampaikan inti pemahaman (core meaning) mengenai pengertian, isi pokok, dan enam faktor utama yang membuat Surat Perintah Sebelas Maret (1966) menjadi kontroversial secara ringkas dan mudah dicerna dalam format visual 5 slide.\n\n\nAttention\nMenggunakan judul pertanyaan langsung yang memicu rasa ingin tahu (“Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?”) dipadukan ilustrasi visual bersih dan warna hangat.\n\n\nInterest\nMenyusun alur informasi secara runtut: mulai dari definisi dasar (11 Maret 1966), isi kewenangan surat pasca-peristiwa 1965, hingga enam poin kontroversi yang dinomori secara sistematis.\n\n\nDesire\nMendorong pembaca menggulir seluruh slide (carousel) untuk memahami alasan mengapa dokumen sejarah tersebut terus diperdebatkan dari sisi arsip, proses penyerahan, hingga implikasi demokrasi.\n\n\nAction\nPublikasi terbuka di feed Instagram (@sretstgshs) disertai interaksi respons pembaca pada kolom suka (likes) dan komentar publik.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#public-artifact-serta-sumber-evidence",
+    "href": "portfolio/week-13.html#public-artifact-serta-sumber-evidence",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Public artifact serta sumber evidence",
+    "text": "Public artifact serta sumber evidence\n\nRincian artefak publik\n\nPlatform & Akun: Instagram (@sretstgshs), unggahan publik tertanggal 7 Desember 2024.\nFormat Artefak: Carousel infografis edukasi 5 slide dengan struktur ringkas per poin:\n\nSlide 1 (eviweek13-1.jpeg): Pengertian dasar Supersemar (Surat Perintah Sebelas Maret, 11 Maret 1966).\nSlide 2 (evweek13-2.jpeg): Isi pokok surat terkait pemberian kewenangan kepada Soeharto untuk menjaga keamanan dan ketertiban negara di tengah situasi politik pasca-G30S/PKI 1965.\nSlide 3 (evweek13-3.jpeg): Empat alasan pertama kontroversi (hilangnya dokumen asli, rumusan isi yang umum, dugaan tekanan/paksaan politik, serta dampak politik drastis pasca-surat).\nSlide 4 (evweek13-4.jpeg): Lanjutan poin kontroversi (misteri perbedaan versi penyerahan surat oleh tokoh militer seperti Basuki Rachmat, M. Jusuf, dan Amir Machmud, serta implikasi terhadap demokrasi).\n\n\n\n\n\n\n\n\n\n\n\n\n\n(a) Slide 1: Judul pertanyaan pemantik dan definisi dasar Supersemar.\n\n\n\n\n\n\n\n\n\n\n\n(b) Slide 2: Ringkasan isi pokok Supersemar dan konteks situasi tahun 1965–1966.\n\n\n\n\n\n\n\n\n\n\n\n\n\n(c) Slide 3: Poin 1–4 alasan mengapa Supersemar menjadi kontroversial dalam sejarah.\n\n\n\n\n\n\n\n\n\n\n\n(d) Slide 4: Poin 5–6 mengenai misteri versi penyerahan surat dan implikasi demokrasi.\n\n\n\n\n\n\n\nGambar 1: Artefak publik infografis edukasi Supersemar pada akun Instagram @sretstgshs (7 Desember 2024).",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#context-collapsereputation-check-response-dan-correction-bila-diperlukan",
+    "href": "portfolio/week-13.html#context-collapsereputation-check-response-dan-correction-bila-diperlukan",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Context-collapse/reputation check, response, dan correction bila diperlukan",
+    "text": "Context-collapse/reputation check, response, dan correction bila diperlukan\n\nEvaluasi context collapse dan reputasi\n\n\n\n\n\n\n\nAspek evaluasi\nTemuan dan langkah mitigasi\n\n\n\n\nRisiko context collapse\nPada kolom takarir (caption), tertulis “Ceritanya tugas sejarah…” yang ditujukan bagi rekan sebaya yang memahami konteks akademik di balik unggahan tersebut. Namun, karena unggahan bersifat publik dan memuat topik politik-sejarah sensitif (transisi Orde Lama ke Orde Baru), pembaca di luar lingkaran pertemanan dapat membacanya sebagai opini politik pribadi tanpa konteks tugas sekolah.\n\n\nPenjagaan akurasi & reputasi\nUntuk menjaga kredibilitas dan reputasi di ruang publik, materi infografis tidak memaksakan satu kesimpulan tunggal pada bagian yang masih diperdebatkan sejarawan. Diksi epistemik yang hati-hati digunakan secara konsisten, seperti “hingga kini belum ditemukan”, “Ada spekulasi…”, dan “Versi sejarah yang beredar… berbeda-beda”, sehingga membedakan secara jelas antara fakta kronologis dan diskursus historis.\n\n\nRespons audiens\nUnggahan memperoleh respons positif dari audiens terdekat (9 likes dan komentar dari @zippiela: “WKWKWKWKWK DI POST”), yang menunjukkan keterlibatan rekan sebaya sekaligus mengonfirmasi bahwa audiens internal mengenali konteks penugasan tersebut.\n\n\nRencana koreksi (correction plan)\nApabila di kemudian hari muncul koreksi akademis atau pertanyaan publik terkait rujukan historiografi pada kolom komentar, perbaikan dapat dilakukan melalui penambahan catatan rujukan buku sejarah Indonesia di takarir (caption) atau penyematan komentar klarifikasi (pinned comment) tanpa menghapus jejak diskusi.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7240,17 +7276,6 @@
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan artefak unggahan infografis Instagram ke dalam kerangka analisis Public Contribution Challenge (TAIDA publik, context collapse, dan reputation check).\nPrompt atau instruksi penting: Menginstruksikan AI menganalisis empat tangkapan layar unggahan infografis Supersemar (eviweek13-1.jpeg hingga evweek13-4.jpeg) ke dalam struktur portofolio Minggu 13 Quarto.\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan kerangka tabel pemetaan TAIDA publik, matriks context-collapse/reputation check, dan tata letak galeri gambar Quarto dari AI; memverifikasi seluruh kutipan teks pada slide, nama akun (@sretstgshs), tanggal publikasi (7 Desember 2024), serta komentar pembaca agar sesuai persis dengan bukti gambar.\nPemeriksaan accuracy, privacy, dan authority: Memastikan seluruh kutipan teks pada slide infografis akurat sesuai sumber unggahan asli dan menggunakan artefak milik pribadi.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa ketika mengunggah materi edukasi atau tugas kuliah ke ruang publik terbuka, penulis harus memperhitungkan fenomena context collapse—yakni memastikan isi konten tetap akurat, berimbang, dan dapat dipertanggungjawabkan bahkan ketika dibaca oleh audiens yang tidak mengetahui konteks penugasan awalnya.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7290,33 +7315,33 @@
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence-wajib",
-    "href": "portfolio/week-15.html#evidence-wajib",
+    "objectID": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
+    "href": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Person/character/state map dan performance plan",
+    "text": "Person/character/state map dan performance plan\n\nKonteks latihan capstone dan keterkaitan dengan paket UAS\nHalaman ini mendokumentasikan performa integratif Minggu 15 beserta tindak lanjut pengembangan modul bahan ajar pada paket resmi UAS. Artefak nyata yang dikembangkan adalah modul K-R01 (Struktur paper dan pembacaan kritis, indeks 02.01.01, tema research) pada repositori azral1962/kipp-triune-academic-commons untuk Tim 03, yang memandu mahasiswa sarjana membedah anatomi paper riset empiris (Abstract, Methods, Results, Discussion), menerapkan strategi Three-Pass Approach, serta mengaudit tanda bahaya klaim ilmiah (red flags korelasi vs. kausalitas dan self-report vs. indikator objektif).\n\n\nPemetaan person, character, dan state\n\n\n\n\n\n\n\n\n\nAktor / Pihak\nKarakter & orientasi komunikasi\nObjective (tujuan)\nState saat interaksi\n\n\n\n\nAhmad Ibrahim Alhakim (Rawrwrwr — Penulis Modul K-R01, Tim 03)\nAnalitis, berorientasi pada kejelasan struktur pedagogis, serta ketat menjaga verifikasi data empiris dan batas penggunaan AI.\nMenyusun modul Struktur paper dan pembacaan kritis yang mudah dipahami mahasiswa sarjana, lolos tinjauan lintas tim, dan siap digabungkan ke repositori kelas melalui Pull Request individual.\nAction & Revision Ready: Modul telah melalui peninjauan lintas tim, uji pengguna, serta revisi konten dan siap diperiksa koordinator untuk merge.\n\n\nGrasella (Reviewer Lintas Tim — Tim 05, Tema 03 Academic Writing)\nKritis, teliti terhadap kejelasan redaksi soal, validitas tautan rujukan, dan kebersihan metadata Pull Request.\nMemastikan modul K-R01 memenuhi standar kelengkapan bukti peer review, tidak mengandung ambiguitas angka sampel, dan bersih dari placeholder.\nEvaluative & Constructive: Memberikan empat catatan perbaikan substantif pada proses peninjauan lintas tim.\n\n\n3 Responden Awal & 2 Penguji Mandiri (Mahasiswa Sarjana di Luar Tim 03, Anonim)\nPembaca sasaran dengan latar belakang non-pakar metode kuantitatif yang membutuhkan penjelasan istilah statistik dan contoh klaim konkret.\nMemahami perbedaan klaim judul vs. bukti tabel Results tanpa terhambat jargon statistik maupun format laporan internal.\nTesting & Feedback: Menguji keterbacaan modul selama sekitar 7 menit tanpa kunci jawaban dan memberikan umpan balik langsung.\n\n\nKoordinator & Dosen Pengampu (azral1962/kipp-triune-academic-commons)\nPenjaga standar kualitas repositori terbuka kelas dan integritas akademik penggunaan AI.\nMemverifikasi kelayakan penggabungan PR #40 (terkait Issue #43) serta memastikan kepatuhan pada etika hak cipta dan privasi data.\nReviewing: Meninjau draf final sebelum penggabungan (merge).\n\n\n\n\n\nPerformance plan terintegrasi\n\nPemetaan kebutuhan berbasis bukti (discovery): Mengidentifikasi tiga hambatan utama pembaca dari wawancara anonim 3 mahasiswa sarjana di luar Tim 03 (navigasi Methods/Discussion, risiko ringkasan AI tanpa cek PDF asli, dan kebutuhan contoh strong vs. weak claims).\nPenyusunan modul & verifikasi multi-sumber: Menyusun materi berbasis perbandingan 5 rujukan pada topik konsumsi video pendek dan atensi, dengan memisahkan secara tegas 3 studi PDF open-access terverifikasi (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dari 2 artikel berbayar/paywalled (Zhai et al., 2025; Reshma et al., 2026) tanpa mengekstrapolasi angka yang tidak terbuka.\nSiklus peer review, uji pengguna, dan revisi PR: Membuka modul untuk ditinjau rekan lintas tim dan diuji oleh 2 mahasiswa sasaran, lalu mengeksekusi seluruh revisi pada PR #40.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#konteks-performance",
-    "href": "portfolio/week-15.html#konteks-performance",
+    "objectID": "portfolio/week-15.html#rekamantranscript-observer-feedback-serta-decisive-adaptation",
+    "href": "portfolio/week-15.html#rekamantranscript-observer-feedback-serta-decisive-adaptation",
     "title": "Capstone Performance Portfolio",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Rekaman/transcript, observer feedback, serta decisive adaptation",
+    "text": "Rekaman/transcript, observer feedback, serta decisive adaptation\n\nRekaman bukti review dan uji pengguna (observer feedback)\nSebagai bukti pengembangan menuju paket UAS, modul K-R01 memperoleh umpan balik dari dua sumber evaluasi nyata:\n\nUmpan balik peer reviewer lintas tim (Grasella — Tim 05):\n\nMelengkapi bagian peer review dan uji pengguna secara eksplisit.\nMemperjelas redaksi Pertanyaan 2 agar angka gabungan 1.559 responden terbaca jelas berasal dari dua survei terpisah (\\(N = 1.047 + 512\\)).\nMemastikan tautan DOI artikel berbayar dapat diakses secara aktif.\nMenghapus placeholder Closes #XX pada deskripsi Pull Request.\n\nUmpan balik uji pengguna mandiri (Penguji 1 dan Penguji 2 di luar Tim 03):\n\nKedua penguji menyelesaikan pembacaan dalam waktu sekitar 7 menit dan berhasil menjawab Pertanyaan 1 (identifikasi temuan non-signifikan pada tes perilaku ANT di studi EEG Yan et al., 2024) serta Pertanyaan 2 (identifikasi 3 red flags: klaim kausal dari desain cross-sectional, kesalahan instrumen self-report, dan generalisasi sampel Tiongkok) tanpa kunci jawaban.\nKeduanya menilai tabel perbandingan dan contoh Strong Claim vs. Weak Claim paling membantu, tetapi mencatat bahwa istilah neurofisiologi dan statistik (resting-state EEG, gelombang theta frontal, serial mediation, nilai \\(r\\), dan 95% CI) perlu glosarium singkat, serta Penguji 2 menyarankan agar bagian Masalah dan relevansi ditulis mengalir murni sebagai bahan ajar tanpa istilah laporan internal.\n\n\n\n\nDecisive adaptation yang dieksekusi\n\n\n\n\n\n\n\nMasukan pengamat & penguji\nTindakan adaptasi langsung (decisive adaptation)\n\n\n\n\nIstilah statistik dan neurofisiologi (theta frontal, serial mediation, \\(r\\), 95% CI) memperlambat pemahaman pembaca awam.\nMenambahkan blok Panduan Singkat Membaca Istilah & Statistik Tabel tepat di bawah matriks perbandingan 5 rujukan.\n\n\nBagian Masalah dan relevansi masih terasa seperti laporan internal tim.\nMenyunting ulang seluruh paragraf pembuka agar mengalir alami sebagai bahan ajar langsung bagi pembaca.\n\n\nPotensi salah tafsir angka 1.559 responden gabungan dan tautan DOI yang belum terformat klik.\nMemperjelas penjumlahan sampel dua studi (\\(N = 1.047 + 512 = 1.559\\)) pada soal latihan dan membungkus seluruh URL DOI dengan &lt;...&gt; agar aktif diklik.\n\n\nKebersihan dokumentasi pengumpulan pada repositori kelas.\nMenghapus placeholder Closes #XX dan menautkan kontribusi secara eksplisit pada Issue #43 serta Pull Request #40 (azral1962/kipp-triune-academic-commons).",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence",
-    "href": "portfolio/week-15.html#evidence",
+    "objectID": "portfolio/week-15.html#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection",
+    "text": "Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection\n\nKesepakatan tindakan (agreement & action) dan bukti repositori\n\nTindakan yang telah dieksekusi (Action): Seluruh revisi hasil tinjauan Grasella dan uji dua pengguna telah diterapkan pada berkas modul K-R01 dan diajukan melalui:\n\nIssue: https://github.com/azral1962/kipp-triune-academic-commons/issues/43\nPull Request: https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780\n\nPengelolaan specific disagreement / batasan sumber: Alih-alih memaksakan ringkasan isi dari dua artikel yang terkunci paywall (Zhai et al., 2025 dan Reshma et al., 2026) demi kelengkapan tabel, saya mengambil sikap tegas untuk hanya mencantumkan metadata terverifikasi dari halaman jurnal resmi dan menuliskan secara eksplisit bahwa detail statistik tidak diekstrapolasi karena PDF tidak terbuka.\nRelationship outcome: Kolaborasi lintas tim dengan reviewer Tim 05 (Grasella) serta keterlibatan 5 partisipan luar tim (3 responden wawancara + 2 penguji mandiri) berjalan saling mendukung dan menghasilkan bahan ajar yang lebih empatik terhadap kebutuhan pembaca pemula.\nAI critique (evaluasi kritis penggunaan AI): AI membantu menyusun kerangka awal Three-Pass Approach, struktur tabel, glosarium statistik, dan draf soal latihan. Namun, AI tidak dapat dipercaya untuk memverifikasi angka statistik mentah, membedakan artikel open-access vs. paywalled, maupun menguji keterbacaan nyata bagi mahasiswa; seluruh validasi angka, DOI, penghapusan placeholder PR, dan uji pengguna dilakukan langsung oleh manusia.\nRefleksi menyeluruh (Minggu 06–15): Rangkaian pembelajaran dari negosiasi anggaran media (Week 06), penegakan aturan berbasis empati (Week 07), koordinasi teknis tim dan lintaskomunitas (Week 09–12), publikasi edukasi bertanggung jawab (Week 13), hingga perancangan batas penggunaan AI dan pengembangan modul K-R01 (Week 14–15) membuktikan bahwa komunikasi yang efektif selalu mengutamakan pemahaman terhadap kebutuhan audiens (person), kejujuran atas batas bukti, dan kesediaan merevisi karya berdasarkan umpan balik nyata.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7339,17 +7364,6 @@
     "title": "Capstone Performance Portfolio",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\n\nAlat dan peran AI: Menggunakan model bahasa besar (LLM) untuk membantu menyusun kerangka penjelasan Three-Pass Approach, matriks perbandingan metode, glosarium statistik ringkas, draf soal latihan modul K-R01, serta struktur halaman Capstone Performance Portfolio Minggu 15.\nPrompt atau instruksi penting: Menginstruksikan AI menyusun kerangka pedagogis bahan ajar pembacaan kritis paper serta merangkum proses peer review, uji pengguna, dan revisi PR #40 ke dalam struktur Minggu 15 Quarto.\nBagian output yang digunakan, diubah, atau ditolak: Menggunakan struktur tabel pemetaan aktor, matriks adaptasi revisi, dan kerangka refleksi; menolak ekstrapolasi isi dua paper berbayar (paywalled) serta memverifikasi manual seluruh angka sampel (\\(N\\)), nilai statistik (\\(r\\), \\(p\\), 95% CI), DOI, dan tautan GitHub.\nPemeriksaan accuracy, privacy, dan authority: Memastikan seluruh angka dan kutipan sesuai dengan PDF terbuka dan metadata jurnal resmi, menjaga anonimitas 3 responden awal serta 2 penguji mandiri, dan tidak mengunggah salinan PDF berhak cipta ke repositori publik.\nApa yang tetap dipelajari sebagai manusia: Memahami bahwa kualitas sebuah artefak komunikasi edukatif tidak ditentukan oleh seberapa cepat draf pertama selesai, melainkan oleh ketelitian memverifikasi bukti primer dan keterbukaan merevisi karya setelah diuji langsung oleh pembaca sasaran.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "title": "Capstone Performance Portfolio",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -8303,269 +8317,5 @@
     "title": "Minggu 14 — AI-Mediated Communication",
     "section": "Pegangan satu menit",
     "text": "Pegangan satu menit\n\nUse AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned."
-  },
-  {
-    "objectID": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
-    "href": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Attention evidence dan problem–solution link",
-    "text": "Attention evidence dan problem–solution link\n\nKonteks masalah (problem) dan attention evidence\nDalam penyusunan aturan kerja divisi MSDM/MSDAT untuk kepanitiaan DINAMIKA 2026, tim menghadapi kebingungan dalam merumuskan bentuk sanksi (punishment) bagi panitia yang melanggar Standar Operasional Prosedur (SOP) hari-H (day). Tim menginginkan sanksi yang cukup tegas untuk menjaga kedisiplinan, namun tetap manusiawi dan realistis bagi kondisi keuangan mahasiswa.\nPerhatian awal tim (attention evidence) terlihat saat pembahasan draf dokumen SOP DAY PANITIA DINAMIKA 2026.pdf di grup koordinasi internal divisi (MSDAT Santuy Club, beranggotakan 4 orang), di mana seluruh anggota aktif meninjau pasal per pasal terkait mekanisme perizinan dan sanksi pelanggaran.\n\n\nHubungan masalah dengan mekanisme solusi (problem–solution link)\nUntuk menjembatani dilema antara ketegasan aturan dan sisi kemanusiaan, saya mengajukan mekanisme denda progresif bertahap (graduated fine mechanism):\n\n\n\n\n\n\n\n\nKomponen\nRincian mekanisme\nKeterkaitan dengan masalah & value\n\n\n\n\nPelanggaran pertama\nDenda awal sebesar Rp5.000\nMemberikan ruang toleransi (grace margin) bagi panitia yang melakukan kekhilafan pertama kali agar sanksi terasa ringan dan tidak menghakimi.\n\n\nPelanggaran berulang\nPenambahan nominal sebesar Rp2.000 – Rp5.000 setiap kali pelanggaran diulangi pada hari berikutnya\nMenciptakan efek jera (deterrent effect) yang terukur sehingga panitia terdorong memperbaiki kedisiplinan setelah peringatan pertama.\n\n\nBatas atas (cap)\nMaksimal Rp10.000 (hasil penyesuaian bersama rekan tim, Afifah)\nMenjaga agar sanksi tetap terjangkau bagi mahasiswa, jelas batas akhirnya secara tertulis di SOP, dan dananya dapat dialokasikan kembali untuk kebutuhan bersama (kas/konsumsi ringan tim).",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-07.html#interest-pitch-dan-evidence",
-    "href": "portfolio/week-07.html#interest-pitch-dan-evidence",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Interest pitch dan evidence",
-    "text": "Interest pitch dan evidence\n\nPenyampaian interest pitch dan sinyal ketertarikan\nDalam diskusi penyusunan SOP bersama rekan-rekan divisi MSDM/MSDAT, saya memaparkan logika interest pitch bahwa sanksi denda tetap (flat fine) yang terlalu besar sejak awal akan memicu resistensi panitia, sedangkan teguran lisan saja kurang efektif mencegah pelanggaran berulang. Dengan skema progresif mulai dari Rp5.000 yang bertambah Rp2.000–Rp5.000 jika diulangi, panitia tetap diberi toleransi manusiawi di awal, namun memiliki insentif kuat untuk tidak mengulangi kesalahan.\nSinyal ketertarikan (Interest) dan persetujuan tim terlihat dari diadopsinya mekanisme denda bertahap tersebut ke dalam draf SOP DAY PANITIA DINAMIKA 2026.pdf, serta diskusi lanjutan untuk menyempurnakan batas maksimal nominalnya sebelum SOP disahkan.\n\n\nArtefak evidence\n\n\n\n\n\n\nGambar 1: Tangkapan layar diskusi grup koordinasi MSDAT Santuy Club saat meninjau draf SOP DAY PANITIA DINAMIKA 2026.pdf dan mengunci klausul batas maksimal denda Rp10.000.\n\n\n\nKeterangan artefak dan kontribusi individual: - Kontribusi individual saya: Menginisiasi konsep mekanisme denda progresif bertahap (Rp5.000 untuk pelanggaran awal dengan kenaikan Rp2.000–Rp5.000 pada pengulangan) serta melakukan pengecekan ulang pada draf SOP DAY PANITIA DINAMIKA 2026.pdf pukul 20.27 WIB (Gambar 1) untuk memastikan klausul tambahan \"(maksimal 10 rb)\" tertulis eksplisit di akhir kalimat aturan denda agar tidak menimbulkan ambiguitas saat pelaksanaan hari-H. - Kontribusi rekan tim: Rekan satu divisi (Afifah) memberikan masukan penyempurnaan berupa pembatasan pagu maksimal denda sebesar Rp10.000, sementara anggota tim lainnya (Gibeee) membagikan file draf SOP untuk ditinjau bersama.",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
-    "href": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Response, state assessment, hidden concern, dan adaptation",
-    "text": "Response, state assessment, hidden concern, dan adaptation\n\nResponse dan hidden concern\n\nRespons awal tim: Rekan-rekan MSDM/MSDAT menyambut positif konsep denda bertahap karena dinilai lebih adil dibandingkan denda langsung besar, namun sempat muncul diskusi lanjutan mengenai batas akumulasi denda.\nKekhawatiran tersembunyi (hidden concern): Tanpa batas atas (ceiling), denda yang terus bertambah setiap kali panitia melakukan kesalahan dikhawatirkan dapat menumpuk terlalu besar dan memberatkan panitia secara finansial, sehingga berpotensi menimbulkan penolakan atau perdebatan saat penagihan di lapangan.\nAdaptation: Menyikapi kekhawatiran tersebut, ketika rekan saya (Afifah) mengusulkan pembatasan total denda maksimal sebesar Rp10.000, saya langsung menyetujui dan mengintegrasikannya ke dalam mekanisme solusi. Selanjutnya, saat peninjauan draf SOP DAY PANITIA DINAMIKA 2026.pdf di grup WhatsApp, saya secara spesifik mengingatkan tim untuk menuliskan keterangan \"(maksimal 10 rb)\" di akhir kalimat aturan denda agar kesepakatan adaptif tersebut terkunci secara tertulis.\n\n\n\nState assessment\n\n\n\n\n\n\n\n\nTahap interaksi\nState target (tim MSDM/MSDAT)\nEvidence / indikator yang diamati\n\n\n\n\nSebelum pitch\nProblem Aware (kebingungan)\nTim menyadari perlunya sanksi pelanggaran SOP DINAMIKA 2026, tetapi belum menemukan format hukuman yang tegas sekaligus manusiawi.\n\n\nSesudah interest pitch\nInterest\nTim menerima logika denda progresif bertahap (awal Rp5.000, naik Rp2.000–Rp5.000) dan mulai membahas parameter pelaksanaannya.\n\n\nSaat muncul hidden concern\nEvaluation / Refinement\nMuncul kebutuhan membatasi akumulasi denda agar tidak memberatkan mahasiswa; tim menyepakati usulan batas atas Rp10.000 dari Afifah.\n\n\nSesudah peninjauan draf SOP\nAgreement / Action\nKlausul batas maksimal Rp10.000 dipastikan tertulis eksplisit di akhir kalimat aturan denda dalam file SOP DAY PANITIA DINAMIKA 2026.pdf (Gambar 1).",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-09.html#current-dan-desired-state-milik-person",
-    "href": "portfolio/week-09.html#current-dan-desired-state-milik-person",
-    "title": "Desire-State Communication",
-    "section": "Current dan desired state milik person",
-    "text": "Current dan desired state milik person\n\nKonteks simulasi kasus (non-kepanitiaan)\nDalam pengerjaan Tugas Besar (Tubes) Rekayasa Sistem Informasi, kelompok beranggotakan empat mahasiswa menghadapi hambatan koordinasi integrasi kode menjelang pekan pengumpulan (deadline H-5). Target utama komunikasi adalah Raka (Ketua Kelompok sekaligus pengelola alur integrasi akhir) yang cenderung memusatkan penggabungan file kode secara manual melalui pengiriman arsip .zip di grup WhatsApp karena khawatir penggunaan alur kolaborasi berbasis branching Git akan memakan waktu belajar baru bagi anggota lain.\n(Catatan transparansi: Artefak interaksi pada Minggu 9 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih perancangan komunikasi Desire-State di luar konteks kepanitiaan).\n\n\n\n\n\n\n\n\nDimensi\nKondisi target (Raka — Ketua Kelompok)\nIndikator / konteks\n\n\n\n\nCurrent state\nMenggabungkan seluruh perubahan kode anggota secara manual via file .zip di WhatsApp; mulai kewalahan menghadapi konflik kode (code overwrite) dan begadang setiap kali ada revisi kecil.\nPenggabungan satu modul membutuhkan waktu 1,5–2 jam pengecekan manual dan berisiko tinggi menimpa fitur anggota lain yang sudah berjalan.\n\n\nDesired state\nProses integrasi kode berjalan otomatis dan terpisah per fitur tanpa saling menimpa, sehingga H-1 pengumpulan difokuskan sepenuhnya untuk pengujian aplikasi dan penyusunan laporan, bukan memperbaiki error penggabungan file.\nSeluruh anggota mengunggah kode ke branch masing-masing, konflik terdeteksi otomatis sebelum digabung ke main, dan ketua kelompok cukup meninjau (review) perubahan ringkas.",
-    "crumbs": [
-      "Beranda",
-      "Desire-State Communication"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
-    "href": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
-    "title": "Desire-State Communication",
-    "section": "Feature–benefit–value–outcome chain",
-    "text": "Feature–benefit–value–outcome chain\nUntuk membuat Desired State tersebut terasa nyata dan masuk akal bagi Raka, solusi yang diajukan disusun dalam rantai nilai berikut:\n\n\n\n\n\n\n\n\nTahap rantai\nRincian konkret\nKeterkaitan dengan target\n\n\n\n\nFeature\nPembagian 1 branch Git terpisah untuk setiap modul anggota (fitur-auth, fitur-dashboard, fitur-laporan) disertai template aturan Pull Request sederhana dan simulasi merge 10 menit.\nMenggantikan pengiriman arsip .zip berulang di grup chat dengan struktur kerja terisolasi.\n\n\nBenefit\nMenghilangkan proses copy-paste file manual dan mencegah kode yang sudah stabil tertimpa perubahan anggota lain.\nMenghemat waktu integrasi ketua kelompok hingga ~70% setiap kali ada pembaruan modul.\n\n\nValue\nRasa aman dan kendali penuh terhadap stabilitas aplikasi menjelang tenggat waktu pengumpulan tugas besar.\nMenurunkan beban stres ketua kelompok dan meningkatkan kepercayaan diri tim menghadapi demo penilaian.\n\n\nOutcome\nAplikasi terintegrasi bersih pada H-2, memberi ruang waktu penuh pada H-1 untuk uji coba skenario (testing) dan finalisasi dokumentasi tanpa begadang darurat.\nTarget nilai maksimal komponen implementasi teknis tercapai dengan beban kerja yang terdistribusi adil.",
-    "crumbs": [
-      "Beranda",
-      "Desire-State Communication"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-09.html#risk-evidence-threshold-response-dan-adaptation",
-    "href": "portfolio/week-09.html#risk-evidence-threshold-response-dan-adaptation",
-    "title": "Desire-State Communication",
-    "section": "Risk, evidence threshold, response, dan adaptation",
-    "text": "Risk, evidence threshold, response, dan adaptation\n\nPemetaan risiko (risk) dan ambang bukti (evidence threshold)\n\nRisiko yang dirasakan target (perceived risk):\n\nRisiko kurva belajar (learning curve): Kekhawatiran bahwa salah satu anggota akan salah menjalankan perintah Git (force push atau salah branch) dan justru merusak repositori utama.\nRisiko keterlambatan jadwal: Takut waktu terbuang untuk mengajari teknis Git di tengah tenggat waktu yang sudah dekat.\n\nAmbang bukti (evidence threshold) yang dibutuhkan target:\n\nRaka baru bersedia beralih dari metode .zip jika melihat bukti nyata bahwa branch main tetap terlindungi dan anggota lain bisa melakukan unggah kode dalam waktu kurang dari 5 menit tanpa merusak kode yang sudah ada.\n\n\n\n\nSimulasi desire-state pitch, respons, dan adaptasi\nTranskrip simulasi pitch (Ahmad → Raka): &gt; “Rak, gue lihat semalam lu sampai jam 2 pagi cuma buat nyatuin file .zip dari anak-anak karena ada beberapa fungsi yang ketimpa. Kebayang nggak kalau H-2 nanti kita udah nggak perlu bongkar-pasang file manual lagi, jadi H-1 lu tinggal santai ngecek demo dan laporan? Gue udah siapin 3 branch terpisah di repo kita plus proteksi di branch main, jadi anak-anak nggak mungkin bisa ngerusak kode utama lu. Gue juga bikin contekan 4 baris perintah Git yang tinggal di-copy-paste; kalau dalam 10 menit dicoba bareng ternyata ribet, kita balik lagi ke cara lama. Gimana kalau kita tes dulu di satu fitur kecil sore ini?”\nResponse dan state assessment: - Respons awal target: Raka mengakui kelelahan akibat penggabungan manual semalam (emotional alignment), namun masih menanyakan kemungkinan kesalahan teknis dari anggota yang belum terbiasa menggunakan branch. - State assessment: Target bergeser dari skeptical/reluctant menjadi conditional desire (tertarik mencapai kondisi kerja yang lebih ringan, asalkan ada jaminan keamanan pada kode utama). - Adaptation: Saya menambahkan mekanisme uji coba berisiko nol (low-risk trial) pada satu fitur non-kritis terlebih dahulu serta mengaktifkan aturan branch protection sehingga kode di main hanya bisa berubah setelah disetujui oleh Raka. Dengan mitigasi risiko tersebut, Raka menyetujui penerapan sistem branch untuk sisa pengerjaan tugas besar.",
-    "crumbs": [
-      "Beranda",
-      "Desire-State Communication"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-10.html#barrier-dan-authority-map",
-    "href": "portfolio/week-10.html#barrier-dan-authority-map",
-    "title": "Action & Agreement Challenge",
-    "section": "Barrier dan authority map",
-    "text": "Barrier dan authority map\n\nKonteks tugas dan desire–action gap\nDalam pengerjaan proyek UAS mata kuliah KIPP untuk membangun platform pembelajaran (web/app), dosen membagi kelas ke dalam beberapa kelompok sesuai topik masing-masing. Kelompok 3 mendapatkan pembagian subtopik terkait analisis kesulitan mahasiswa dalam membaca paper untuk tugas perkuliahan, di mana saya bertugas meriset dan menyusun bagian eksplorasi masalah tersebut.\nMeskipun seluruh anggota kelompok sudah memiliki keinginan yang sama untuk menyelesaikan bagian masing-masing tepat waktu (desire), muncul desire–action gap dalam koordinasi teknis akibat panduan README pada repositori utama dosen yang mewajibkan alur pengerjaan individual (clone repo dosen → buat branch → pull request langsung ke repo dosen). Akibatnya, progres antaranggota tercecer di halaman Pull Request (PR) dosen dan menyulitkan tim untuk saling memeriksa hasil kerja secara langsung.\n\n\nPemetaan barrier dan authority\n\n\n\n\n\n\n\n\n\nAktor / Pihak\nPeran dalam kelompok\nAuthority (kewenangan)\nBarrier yang dihadapi\n\n\n\n\nKekez (Pemilik fork repo kelompok)\nPemegang repositori hasil fork dari repositori utama dosen yang dijadikan pusat koordinasi Kelompok 3.\nPemegang kendali penuh (repository admin) untuk mengundang anggota lain menjadi contributor di repositori fork miliknya.\nHambatan fisik/akses perangkat: Saat diskusi berlangsung pukul 11.50 WIB, Kekez sedang berada di luar rumah dan belum memegang laptop untuk mengakses pengaturan GitHub.\n\n\nErin (Rekan anggota Kelompok 3)\nPengusul alur kerja terpusat di repositori milik Kekez agar pemantauan progres kelompok lebih efisien.\nDapat mengusulkan kesepakatan alur kerja kelompok, namun tidak memiliki akses admin untuk menambahkan contributor di repo Kekez.\nKesulitan memantau progres rekan lain karena harus bolak-balik mengganti tab peramban pada daftar PR dosen dan menyalin kode manual ke VS Code.\n\n\nAhmad Ibrahim Alhakim (Rawrwrwr) & Anggota Lain (SilinderPejal, Archilune)\nPengembang bagian/topik masing-masing di dalam Kelompok 3 (bagian saya: riset kesulitan mahasiswa membaca paper).\nBerwenang menyusun konten/kode di branch masing-masing serta mengirimkan Pull Request akhir secara individual ke repo dosen.\nTidak dapat melakukan push langsung ke repositori fork bersama sebelum mendapatkan undangan contributor dari Kekez.\n\n\nDosen Pengampu\nPenentu spesifikasi tugas dan pengelola repositori utama kelas.\nPemegang kewenangan mutlak atas penggabungan (merge) PR akhir dari masing-masing mahasiswa ke repositori utama.\nAturan pengumpulan akhir tetap mewajibkan PR individual, sehingga alur internal kelompok tidak boleh melanggar ketentuan pengumpulan dosen.",
-    "crumbs": [
-      "Beranda",
-      "Action & Agreement Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
-    "href": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
-    "title": "Action & Agreement Challenge",
-    "section": "Options dan trade-off yang dibahas",
-    "text": "Options dan trade-off yang dibahas\nUntuk menjembatani kebutuhan koordinasi kelompok tanpa melanggar aturan README repositori dosen, tim membahas dua opsi alur kerja beserta konsekuensinya (trade-off):\n\n\n\n\n\n\n\n\n\nOpsi alur kerja\nMekanisme teknis\nKeuntungan (benefit)\nKekurangan / trade-off\n\n\n\n\nOpsi A: Alur murni individual langsung ke repo dosen\nSetiap anggota langsung melakukan clone dan membuka PR terpisah di repositori utama dosen sejak awal.\nMematuhi instruksi README dosen secara langsung tanpa langkah perantara.\nAnggota sulit melihat progres rekan satu kelompok; harus bolak-balik membuka tab PR di peramban dan menyalin kode manual ke VS Code.\n\n\nOpsi B: Kolaborasi terpusat di fork repo ketua + PR akhir individual (Dipilih)\nKekez melakukan fork dari repo dosen dan mengundang seluruh anggota sebagai contributor untuk berkolaborasi di satu repo bersama, lalu masing-masing tetap mengajukan PR individual ke repo dosen saat finalisasi.\nSeluruh anggota dapat memantau pekerjaan satu sama lain dalam satu repositori secara langsung tanpa buka-tutup banyak tab PR.\nMembutuhkan langkah awal pengumpulan username GitHub dan persetujuan invite contributor dari pemilik fork repo (Kekez) sebelum anggota bisa melakukan push bersama.",
-    "crumbs": [
-      "Beranda",
-      "Action & Agreement Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-10.html#agreement-dan-action-evidence",
-    "href": "portfolio/week-10.html#agreement-dan-action-evidence",
-    "title": "Action & Agreement Challenge",
-    "section": "Agreement dan action evidence",
-    "text": "Agreement dan action evidence\n\nKesepakatan eksplisit (agreement)\nMelalui diskusi di grup WhatsApp “kelompok 3 uas kipp”, tim menyepakati penerapan Opsi B dengan pembagian peran dan langkah tindak lanjut sebagai berikut:\n\nOwner koordinasi repo bersama: Kekez bertugas mengirimkan undangan contributor pada repositori fork miliknya segera setelah memegang laptop (karena saat diskusi pukul 11.50 WIB masih berada di luar).\nOwner penyetoran identitas akun & pengerjaan modul: Seluruh anggota (Erin / SilinderPejal, Fariz / Archilune, dan Ahmad / Rawrwrwr) langsung menyetorkan username GitHub masing-masing di grup sebagai syarat aktivasi akses, lalu mengerjakan topik bagian masing-masing di repo tersebut sebelum melakukan PR individual ke repo dosen.\nStatus eksekusi saat dokumentasi: Tahap pengumpulan username GitHub telah tuntas dilakukan seluruh anggota (termasuk akun saya Rawrwrwr pada pukul 12.05 WIB), sementara proses invite contributor oleh Kekez sedang menunggu ketersediaan akses laptop setelah kembali dari luar.\n\n\n\nArtefak evidence\n\n\n\n\n\n\nGambar 1: Tangkapan layar diskusi grup WhatsApp Kelompok 3 UAS KIPP terkait kesepakatan kolaborasi di repositori fork, pengumpulan username GitHub anggota, serta identifikasi hambatan perangkat admin repo.\n\n\n\nKeterangan artefak dan kontribusi individual: - Kontribusi individual saya (Gambar 1): Menyepakati alur kerja terpusat untuk memudahkan integrasi topik riset kesulitan mahasiswa membaca paper, serta langsung menindaklanjuti kesepakatan dengan mengirimkan username GitHub pribadi (Rawrwrwr) pada pukul 12.05 WIB agar siap menerima undangan contributor begitu admin repo mengakses laptop. - Kontribusi rekan tim: Erin menginisiasi usulan kolaborasi di repo fork untuk menghilangkan hambatan pindah-pindah tab PR dosen; Fariz dan Erin menyetorkan username GitHub lebih awal; Kekez mengonfirmasi kendala posisi di luar rumah sehingga timeline eksekusi undangan tetap transparan bagi seluruh anggota.",
-    "crumbs": [
-      "Beranda",
-      "Action & Agreement Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
-    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Stakeholder person map dan multi-state TAIDA",
-    "text": "Stakeholder person map dan multi-state TAIDA\n\nKonteks simulasi kasus\nDalam pengembangan purwarupa aplikasi Manajemen Bacaan Akademik pada pekan menjelang demo day, tim kecil yang terdiri dari tiga peran berbeda mengalami kebuntuan (deadlock) terkait waktu penguncian fitur (feature freeze) dan perubahan struktur data API. Saya berperan sebagai fasilitator negosiasi sekaligus penghubung integrasi untuk menyelaraskan kebutuhan ketiga pihak sebelum tenggat pengumpulan.\n(Catatan transparansi: Artefak interaksi pada Minggu 11 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih pemetaan stakeholder dan negosiasi multi-pihak).\n\n\nPemetaan stakeholder dan posisi TAIDA\n\n\n\n\n\n\n\n\n\n\nStakeholder\nObjective (tujuan utama)\nConstraint (batasan)\nAuthority (kewenangan)\nState TAIDA saat ini\n\n\n\n\nDina (Lead Frontend / UI)\nMemastikan antarmuka visual (dashboard & komponen highlight PDF) tampil mulus tanpa error tampilan saat demo.\nMembutuhkan struktur JSON yang stabil minimal H-3; perubahan skema mendadak merusak komponen tampilan.\nMengontrol repositori frontend dan alur demonstrasi antarmuka pengguna.\nDesire → Action tertahan: Ingin segera menyambungkan UI ke data asli, tetapi menahan eksekusi karena struktur API masih berubah-ubah.\n\n\nBima (Lead Backend / Database)\nMenyempurnakan logika ekstraksi kata kunci otomatis dan optimasi query basis data agar fitur terlihat cerdas.\nWaktu pengembangan terbatas oleh beban praktikum lain; sulit mengunci skema lebih awal jika algoritma masih disempurnakan.\nMemegang akses penuh terhadap endpoint API, skema basis data, dan logika pemrosesan server.\nInterest (eksplorasi): Masih fokus menambah peningkatan teknis di sisi backend tanpa menyadari dampaknya terhadap jadwal integrasi frontend.\n\n\nSari (Product & QA Reviewer)\nMemastikan seluruh skenario wajib rubrik penilaian berjalan end-to-end dan laporan evaluasi pengguna selesai tepat waktu.\nTidak bisa menyusun tangkapan layar laporan akhir dan skenario pengujian sebelum alur utama aplikasi berjalan utuh.\nBerwenang menyetujui kelayakan rilis akhir (release sign-off) dan merangkum dokumentasi pengumpulan.\nAttention → Problem Aware: Menyadari risiko keterlambatan pengujian end-to-end jika kedua sisi teknis terus berjalan tanpa batas waktu bersama.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#positioninterest-analysis-common-ground-dan-options",
-    "href": "portfolio/week-11.html#positioninterest-analysis-common-ground-dan-options",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Position–interest analysis, common ground, dan options",
-    "text": "Position–interest analysis, common ground, dan options\n\nAnalisis position vs interest\n\n\n\n\n\n\n\n\nStakeholder\nPosition (tuntutan di permukaan)\nUnderlying interest (kepentingan mendasar di baliknya)\n\n\n\n\nDina (Frontend)\n“Skema API harus dikunci total malam ini dan tidak boleh ada perubahan field lagi sampai demo.”\nMenghindari kerja ulang (rework) di menit akhir dan memastikan tidak ada bug visual memalukan saat presentasi.\n\n\nBima (Backend)\n“Saya masih butuh waktu sampai H-1 untuk merapikan endpoint analitik sebelum API dikunci.”\nIngin menampilkan kualitas teknis terbaik di bagiannya dan menghindari tekanan melakukan perbaikan terburu-buru.\n\n\nSari (Product & QA)\n“Aplikasi harus sudah siap dites penuh besok sore supaya laporan sempat dikerjakan.”\nMemastikan seluruh kriteria wajib penilaian terpenuhi tanpa harus begadang menyusun laporan di jam-jam terakhir.\n\n\n\n\n\nCommon ground\nKetiga pihak memiliki kepentingan bersama yang sama: menyelesaikan aplikasi yang stabil dengan seluruh fitur wajib berjalan lancar saat demo day, tanpa kerja ulang mendadak maupun begadang darurat di malam pengumpulan.\n\n\nOpsi solusi dan trade-off\n\n\n\n\n\n\n\n\nOpsi yang dirumuskan\nMekanisme solusi\nTrade-off (konsekuensi bagi tiap pihak)\n\n\n\n\nOpsi 1: Penguncian total malam ini (hard freeze)\nSeluruh pengembangan fitur baru dihentikan malam ini; Bima langsung membekukan API apa adanya.\nDina dan Sari diuntungkan karena cepat masuk tahap pengujian, tetapi Bima kehilangan kesempatan menyelesaikan fitur analitik yang sudah setengah jalan.\n\n\nOpsi 2: Penundaan integrasi hingga H-1\nBima bebas mengubah API hingga H-1, sementara Dina memakai dummy data lokal.\nBima leluasa bereksperimen, tetapi Dina dan Sari menanggung risiko tinggi gagal integrasi dan keterlambatan laporan pada H-1.\n\n\nOpsi 3: Kontrak API bertahap (Two-Tier Freeze) — Dipilih\nMengunci skema API inti (fitur wajib) malam ini pukul 22.00 WIB sebagai Contract v1, sementara fitur analitik tambahan diisolasi pada endpoint terpisah (/api/v2/insights) dengan tenggat maksimal H-2 pukul 18.00 WIB.\nBima tetap dapat menyelesaikan peningkatan analitiknya secara terisolasi tanpa mengubah skema utama; Dina mendapatkan stabilitas langsung untuk integrasi inti; Sari dapat memulai pengujian alur wajib lebih awal.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
-    "href": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Negotiation evidence, agreement/dissent, dan relationship review",
-    "text": "Negotiation evidence, agreement/dissent, dan relationship review\n\nSimulasi transkrip fasilitasi negosiasi\nAhmad (Fasilitator):\n&gt; “Kalau kita tarik benang merahnya, Dina butuh kepastian bentuk JSON biar UI nggak bongkar-pasang, Sari butuh alur utama jalan besok biar QA dan laporan aman, sementara Bima masih butuh ruang buat nyelesein endpoint analitik. Gimana kalau kita pisah jadi dua jalur? Malam ini jam 22.00 kita kunci kontrak JSON khusus untuk 3 fitur wajib aja (Contract v1), jadi Dina bisa langsung sambungin UI besok pagi dan Sari mulai nyicil skenario tes. Untuk fitur analitik Bima, kita taruh di endpoint terpisah (/insights) yang nggak nyentuh skema utama, batas akhirnya lusa jam 18.00. Kalau lewat jam segitu belum siap, demo tetap pakai Contract v1 yang udah stabil. Setuju semua?”\nRespons para pihak: - Dina (Frontend): “Kalau field utama di Contract v1 udah pasti nggak berubah mulai malam ini, gue aman. Besok pagi gue langsung integrasi halaman utama.” - Bima (Backend): “Oke masuk akal, jadi gue nggak ganggu kerjaan Dina tapi masih punya waktu sampai lusa sore buat beresin analitiknya.” - Sari (Product & QA): “Setuju, berarti besok sore gue udah bisa mulai tes alur wajib dan ambil screenshot buat laporan.”\n\n\nAgreement, catatan dissent, dan tindak lanjut\n\nKesepakatan (Agreement): Seluruh pihak menyepakati Opsi 3 (Two-Tier Freeze) dengan rincian:\n\nBima mengunggah dokumentasi skema JSON Contract v1 paling lambat pukul 22.00 WIB hari ini dan menjaga stabilitasnya.\nDina memulai integrasi frontend terhadap Contract v1 keesokan pagi pukul 09.00 WIB.\nSari memulai pengujian end-to-end alur wajib keesokan sore pukul 16.00 WIB.\n\nPengelolaan dissent (keberatan ringan): Bima sempat menyampaikan keberatan kecil mengenai tenggat H-2 pukul 18.00 WIB untuk endpoint analitik tambahan karena khawatir waktu pengujiannya singkat. Keberatan tersebut diakomodasi dengan menetapkan mekanisme fallback tanpa penalti: fitur analitik bersifat nice-to-have, sehingga apabila belum siap pada H-2 pukul 18.00 WIB, aplikasi tetap dinyatakan siap demo menggunakan Contract v1 tanpa memengaruhi kelulusan komponen wajib.\nRelationship review: Pembingkaian ulang masalah dari perdebatan “siapa yang harus mengalah” menjadi “pemisahan jalur agar semua pihak tetap produktif” mencegah gesekan personal dan menjaga rasa saling percaya antaranggota tim.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#community-person-map-dan-factstoryvalueposition",
-    "href": "portfolio/week-12.html#community-person-map-dan-factstoryvalueposition",
-    "title": "Community Communication Challenge",
-    "section": "Community person map dan fact/story/value/position",
-    "text": "Community person map dan fact/story/value/position\n\nKonteks lintas komunitas dan dinamika power\nSebulan sebelum tanggal 27 November, saya menerima tawaran untuk tampil memainkan angklung bersama unit kegiatan mahasiswa Keluarga Paduan Angklung ITB (KPA-ITB) dalam acara KKN di area kampus. Sebelum menyanggupi, saya sudah memverifikasi jadwal kepada para kakak tingkat bahwa pada tanggal 27 November seluruh kegiatan praktikum akademik seharusnya sudah selesai 1–2 minggu sebelumnya.\nNamun, pada H-2/H-3 menjelang penampilan, muncul pengumuman mendadak bahwa mata kuliah Basis Data mengadakan praktikum pengganti tepat pada tanggal 27 November di jam yang berbenturan langsung dengan jadwal tampil KPA-ITB (dengan karakteristik praktikum yang kerap overtime hingga satu jam). Di saat yang sama, kakak tingkat saya yang juga menjabat sebagai Music Director penampilan tersebut (Teh Alya) mengalami pemajuan jadwal praktikum ke hari yang sama pada pukul 15.00 WIB. Situasi ini menuntut komunikasi lintas dua ekosistem komunitas dengan struktur wewenang (power) yang berbeda: otoritas akademik (Asisten Laboratorium Basis Data) dan komunitas penampilan seni (tim KPA-ITB).\n\n\nPemetaan community person dan fact / story / value / position\n\n\n\n\n\n\n\n\n\n\nAktor / Sub-komunitas\nFact (fakta objektif)\nStory (narasi / sudut pandang)\nValue (nilai yang dijaga)\nPosition (sikap awal)\n\n\n\n\nAsisten Laboratorium (Aslab) Basis Data\nJadwal praktikum pengganti ditetapkan tanggal 27 November; setelah sesi kelas saya selesai, aslab langsung mengawas sesi praktikum kakak tingkat pukul 15.00 WIB dan penuh jadwal di hari lain.\nPraktikum pengganti merupakan kewajiban akademik resmi dengan keterbatasan slot pengawas dan ruangan laboratorium.\nKepatuhan prosedur akademik, keadilan penilaian, dan efisiensi jadwal pengawasan aslab.\nMenolak permohonan praktikum susulan karena tidak ada slot waktu lain yang tersedia.\n\n\nTeh Alya (Music Director & Kating KPA-ITB)\nBertanggung jawab mengatur susunan pemain, kelengkapan nada angklung, dan kesiapan panggung KPA-ITB untuk acara KKN pada 27 November.\nJadwal tampil sudah disiapkan jauh hari; kekosongan satu pemegang nada angklung akan merusak harmoni lagu jika tidak segera diantisipasi.\nKualitas musikal penampilan kolektif, solidaritas anggota UKM, serta empati terhadap kewajiban akademik anggota.\nMembuka ruang deliberasi tim penampilan agar harmoni musik tetap terjaga tanpa mengorbankan kewajiban praktikum anggota.\n\n\nRafta & Anggota Tim Penampilan KPA-ITB\nSeluruh anggota tim telah berlatih dengan pembagian nomor angklung masing-masing; setiap nada saling bergantung dalam permainan angklung.\nJika satu pemain absen mendadak di hari-H tanpa pengganti, alur melodi atau akor akan bolong di tengah penampilan.\nKeandalan tim (team reliability) dan kelancaran acara KKN.\nBersedia menopang kekosongan nada (Rafta siap mengambil alih bagian nada angklung saya) demi kelancaran bersama.\n\n\nAhmad Ibrahim Alhakim (Praktikan & Pemain Angklung)\nTerikat dua kewajiban bersamaan di lokasi berbeda dalam satu kampus pada 27 November dengan risiko praktikum overtime 1 jam.\nSudah memverifikasi jadwal sejak sebulan sebelumnya, sehingga bentrok H-2 berada di luar kendali pribadi, namun tetap ingin bertanggung jawab pada kedua komitmen.\nIntegritas akademik sekaligus loyalitas kontribusi terhadap tim penampilan KPA-ITB.\nMengupayakan negosiasi susulan ke aslab terlebih dahulu, lalu mencari skema transisi teraman bersama tim KPA-ITB.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#tiga-frames-dan-lima-options",
-    "href": "portfolio/week-12.html#tiga-frames-dan-lima-options",
-    "title": "Community Communication Challenge",
-    "section": "Tiga frames dan lima options",
-    "text": "Tiga frames dan lima options\n\nTiga frames pemaknaan situasi\n\nFrame 1 — Zero-Sum Schedule Conflict (Bentrok Jadwal Kaku):\nMemandang situasi sebagai pilihan biner antara meninggalkan praktikum wajib atau menggagalkan bagian musik tim KPA-ITB. Frame ini memicu kepanikan dan rasa bersalah tinggi karena kedua pihak dianggap tidak bisa dikompromikan.\nFrame 2 — Hierarchical Power Compliance (Kepatuhan Hierarki Akademik):\nMemandang bahwa otoritas akademik (Aslab Basis Data) bersifat mutlak dan tidak dapat dinegosiasikan, sehingga komunitas UKM harus sepenuhnya menyesuaikan struktur internalnya terhadap kendala akademik mahasiswa.\nFrame 3 — Resilient Modularity & Graceful Fallback (Framing Terpilih):\nMemandang tim penampilan KPA-ITB sebagai sistem kolaboratif yang tangguh: tanggung jawab pemenuhan nada dikunci terlebih dahulu oleh pemain cadangan (safeguard), sementara kehadiran fisik saya diposisikan sebagai opsi bonus yang fleksibel apabila praktikum selesai tepat waktu.\n\n\n\nLima options yang dievaluasi lintas pihak\n\n\n\n\n\n\n\n\nOpsi\nDeskripsi langkah\nKelayakan & evaluasi\n\n\n\n\nOpsi 1: Mengajukan praktikum susulan ke Aslab Basis Data\nMeminta izin kepada aslab untuk mengikuti praktikum Basis Data di hari atau sesi berbeda agar dapat tampil penuh bersama KPA-ITB.\nDiuji pertama, ditolak: Aslab tidak memiliki slot lain karena langsung mengawas sesi berikutnya pukul 15.00 WIB dan memiliki jadwal penuh di hari lain.\n\n\nOpsi 2: Mengundurkan diri total dari penampilan KPA-ITB\nMelepas seluruh keterlibatan pada tanggal 27 November tanpa rencana menyusul ke lokasi panggung.\nAman bagi praktikum, tetapi menghilangkan peluang kontribusi jika ternyata praktikum selesai lebih cepat dari perkiraan overtime.\n\n\nOpsi 3: Memaksakan hadir tampil dan mengorbankan praktikum\nTetap datang ke panggung KPA-ITB dan melewatkan praktikum pengganti Basis Data.\nTidak layak: Berisiko langsung menggugurkan komponen nilai praktikum akademik yang tidak memiliki jadwal susulan.\n\n\nOpsi 4: Pengalihan penuh nada kepada pemain cadangan (full handoff)\nTim penampilan menunjuk Rafta untuk menggantikan penuh bagian angklung saya selama acara berlangsung.\nMenjamin keamanan musikal penampilan KPA-ITB, namun belum mengakomodasi keinginan saya untuk tetap bergabung jika selesai lebih awal.\n\n\nOpsi 5: Safeguard pemain pengganti + standby menyusul ke lokasi kampus (Dipilih)\nBagian angklung saya diamankan sepenuhnya oleh Rafta sejak awal acara sehingga saya bisa mengikuti praktikum dengan tenang; namun jika praktikum selesai tepat waktu, saya langsung berlari dari gedung praktikum ke lokasi tampil di dalam kampus untuk bergabung.\nSufficient agreement terbaik: Melindungi kepentingan akademik, menjamin keamanan harmoni tim KPA-ITB, sekaligus mempertahankan ruang kontribusi fleksibel tanpa membebani tim.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#deliberation-evidence-safeguard-action-dan-review-plan",
-    "href": "portfolio/week-12.html#deliberation-evidence-safeguard-action-dan-review-plan",
-    "title": "Community Communication Challenge",
-    "section": "Deliberation evidence, safeguard, action, dan review plan",
-    "text": "Deliberation evidence, safeguard, action, dan review plan\n\nBukti deliberasi dan kesepakatan kolektif (sufficient agreement)\nSetelah negosiasi ke pihak Aslab Basis Data menemui batas wewenang (tidak bisa susulan), saya segera mengomunikasikan kondisi tersebut kepada Teh Alya selaku Music Director penampilan KPA-ITB. Hasil musyawarah internal tim penampilan menyepakati Opsi 5 sebagai jalan tengah bersama.\n\n\n\n\n\n\nGambar 1: Tangkapan layar koordinasi dengan Teh Alya (Music Director KPA-ITB) mengenai pengamanan slot nada angklung oleh Rafta dan opsi menyusul setelah praktikum selesai.\n\n\n\nRincian kesepakatan (sufficient agreement) dalam Gambar 1: - Pengamanan slot penampilan: Teh Alya mengonfirmasi bahwa tim penampilan telah membicarakan kondisi ini dan bagian angklung saya aman dimainkan oleh Rafta (“angklung kamu buat PPPP aman sih dimaininkang Rafta”). - Penurunan beban psikologis anggota: Tim memberikan kelonggaran penuh agar saya fokus menyelesaikan praktikum tanpa rasa bersalah apabila waktu praktikum benar-benar overtime (“Selamat praktikum dengan tenang gak ada beban”). - Komitmen tindak lanjut fleksibel: Saya menyatakan komitmen untuk tetap mengusahakan menyusul langsung dari gedung praktikum ke titik penampilan di dalam kampus begitu praktikum selesai (“bakal maksa nyusul sih”), dengan pemahaman bahwa koordinasi pemegang angklung saat saya tiba akan disesuaikan langsung di lapangan oleh tim.\n\n\nSafeguard, collective action, dan review plan\n\n\n\n\n\n\n\nKomponen\nRincian implementasi\n\n\n\n\nSafeguard (mekanisme pengaman)\n1. Redundansi peran musikal: Rafta ditetapkan sebagai pemegang utama bagian angklung saya sejak awal penampilan sehingga panggung tetap utuh meskipun praktikum mengalami overtime 1 jam.2. Zero-penalty exit: Tidak ada sanksi atau tekanan sosial jika saya terlambat atau berhalangan hadir karena kewajiban akademik mendadak.\n\n\nCollective action (tindakan kolektif)\n1. Saya: Menghadiri praktikum pengganti Basis Data pada 27 November dan bersiap menuju lokasi panggung di dalam kampus segera setelah praktikum selesai.2. Teh Alya & Tim KPA-ITB: Menyesuaikan formasi nada dengan memasukkan Rafta ke slot angklung saya serta menyiapkan transisi serah terima instrumen secara luwes apabila saya berhasil menyusul.\n\n\nReview plan (rencana evaluasi)\n1. Evaluasi real-time hari-H (27 November): Mengirim kabar status selesai praktikum melalui WhatsApp kepada Teh Alya sebelum berlari menuju lokasi tampil agar tim siap melakukan transisi.2. Evaluasi pasca-acara UKM: Menambahkan protokol konfirmasi ulang jadwal anggota H-7 dan penetapan pemain cadangan (understudy) sejak awal latihan pada kepanitiaan penampilan KPA-ITB berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
-    "href": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
-    "title": "Public Contribution Challenge",
-    "section": "Public character, target, objective, dan TAIDA map",
-    "text": "Public character, target, objective, dan TAIDA map\n\nKonteks publikasi dan karakter publik\nArtefak publik pada Minggu 13 adalah rangkaian infografis edukasi sejarah berbentuk carousel Instagram berjudul “Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?” yang dipublikasikan melalui akun @sretstgshs pada 7 Desember 2024 sebagai bagian dari publikasi tugas sejarah ke ruang terbuka. Karena membahas peristiwa sejarah nasional yang sensitif dan memiliki beragam tafsir, komunikasi publik harus dirancang secara ringkas, visual, akurat, serta menggunakan diksi yang hati-hati agar tidak memicu kesalahpahaman maupun bias sepihak.\n\n\nPemetaan public target, objective, dan alur TAIDA\n\n\n\n\n\n\n\nDimensi\nUraian\n\n\n\n\nPublic character & target\nAudiens terbuka pengguna Instagram, meliputi rekan sebaya/teman sekelas yang mengetahui konteks penugasan sejarah maupun pembaca umum di luar lingkaran pertemanan yang menemukan unggahan secara acak.\n\n\nObjective\nMenyampaikan inti pemahaman (core meaning) mengenai pengertian, isi pokok, dan enam faktor utama yang membuat Surat Perintah Sebelas Maret (1966) menjadi kontroversial secara ringkas dan mudah dicerna dalam format visual 5 slide.\n\n\nAttention\nMenggunakan judul pertanyaan langsung yang memicu rasa ingin tahu (“Apa itu Supersemar? Mengapa Supersemar menjadi Kontroversial?”) dipadukan ilustrasi visual bersih dan warna hangat.\n\n\nInterest\nMenyusun alur informasi secara runtut: mulai dari definisi dasar (11 Maret 1966), isi kewenangan surat pasca-peristiwa 1965, hingga enam poin kontroversi yang dinomori secara sistematis.\n\n\nDesire\nMendorong pembaca menggulir seluruh slide (carousel) untuk memahami alasan mengapa dokumen sejarah tersebut terus diperdebatkan dari sisi arsip, proses penyerahan, hingga implikasi demokrasi.\n\n\nAction\nPublikasi terbuka di feed Instagram (@sretstgshs) disertai interaksi respons pembaca pada kolom suka (likes) dan komentar publik.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#public-artifact-serta-sumber-evidence",
-    "href": "portfolio/week-13.html#public-artifact-serta-sumber-evidence",
-    "title": "Public Contribution Challenge",
-    "section": "Public artifact serta sumber evidence",
-    "text": "Public artifact serta sumber evidence\n\nRincian artefak publik\n\nPlatform & Akun: Instagram (@sretstgshs), unggahan publik tertanggal 7 Desember 2024.\nFormat Artefak: Carousel infografis edukasi 5 slide dengan struktur ringkas per poin:\n\nSlide 1 (eviweek13-1.jpeg): Pengertian dasar Supersemar (Surat Perintah Sebelas Maret, 11 Maret 1966).\nSlide 2 (evweek13-2.jpeg): Isi pokok surat terkait pemberian kewenangan kepada Soeharto untuk menjaga keamanan dan ketertiban negara di tengah situasi politik pasca-G30S/PKI 1965.\nSlide 3 (evweek13-3.jpeg): Empat alasan pertama kontroversi (hilangnya dokumen asli, rumusan isi yang umum, dugaan tekanan/paksaan politik, serta dampak politik drastis pasca-surat).\nSlide 4 (evweek13-4.jpeg): Lanjutan poin kontroversi (misteri perbedaan versi penyerahan surat oleh tokoh militer seperti Basuki Rachmat, M. Jusuf, dan Amir Machmud, serta implikasi terhadap demokrasi).\n\n\n\n\n\n\n\n\n\n\n\n\n\n(a) Slide 1: Judul pertanyaan pemantik dan definisi dasar Supersemar.\n\n\n\n\n\n\n\n\n\n\n\n(b) Slide 2: Ringkasan isi pokok Supersemar dan konteks situasi tahun 1965–1966.\n\n\n\n\n\n\n\n\n\n\n\n\n\n(c) Slide 3: Poin 1–4 alasan mengapa Supersemar menjadi kontroversial dalam sejarah.\n\n\n\n\n\n\n\n\n\n\n\n(d) Slide 4: Poin 5–6 mengenai misteri versi penyerahan surat dan implikasi demokrasi.\n\n\n\n\n\n\n\nGambar 1: Artefak publik infografis edukasi Supersemar pada akun Instagram @sretstgshs (7 Desember 2024).",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#context-collapsereputation-check-response-dan-correction-bila-diperlukan",
-    "href": "portfolio/week-13.html#context-collapsereputation-check-response-dan-correction-bila-diperlukan",
-    "title": "Public Contribution Challenge",
-    "section": "Context-collapse/reputation check, response, dan correction bila diperlukan",
-    "text": "Context-collapse/reputation check, response, dan correction bila diperlukan\n\nEvaluasi context collapse dan reputasi\n\n\n\n\n\n\n\nAspek evaluasi\nTemuan dan langkah mitigasi\n\n\n\n\nRisiko context collapse\nPada kolom takarir (caption), tertulis “Ceritanya tugas sejarah…” yang ditujukan bagi rekan sebaya yang memahami konteks akademik di balik unggahan tersebut. Namun, karena unggahan bersifat publik dan memuat topik politik-sejarah sensitif (transisi Orde Lama ke Orde Baru), pembaca di luar lingkaran pertemanan dapat membacanya sebagai opini politik pribadi tanpa konteks tugas sekolah.\n\n\nPenjagaan akurasi & reputasi\nUntuk menjaga kredibilitas dan reputasi di ruang publik, materi infografis tidak memaksakan satu kesimpulan tunggal pada bagian yang masih diperdebatkan sejarawan. Diksi epistemik yang hati-hati digunakan secara konsisten, seperti “hingga kini belum ditemukan”, “Ada spekulasi…”, dan “Versi sejarah yang beredar… berbeda-beda”, sehingga membedakan secara jelas antara fakta kronologis dan diskursus historis.\n\n\nRespons audiens\nUnggahan memperoleh respons positif dari audiens terdekat (9 likes dan komentar dari @zippiela: “WKWKWKWKWK DI POST”), yang menunjukkan keterlibatan rekan sebaya sekaligus mengonfirmasi bahwa audiens internal mengenali konteks penugasan tersebut.\n\n\nRencana koreksi (correction plan)\nApabila di kemudian hari muncul koreksi akademis atau pertanyaan publik terkait rujukan historiografi pada kolom komentar, perbaikan dapat dilakukan melalui penambahan catatan rujukan buku sejarah Indonesia di takarir (caption) atau penyematan komentar klarifikasi (pinned comment) tanpa menghapus jejak diskusi.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
-    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
-    "title": "AI-Mediated Communication Design",
-    "section": "Persons, characters, objective, dan state",
-    "text": "Persons, characters, objective, dan state\n\nKonteks komunikasi bermediasi AI (AI-Mediated Communication)\nDalam menyusun dan mengomunikasikan rangkaian portofolio mata kuliah KIPP (Minggu 06 hingga Minggu 14) kepada dosen penilai serta menata ulang refleksi komunikasi nyata di berbagai konteks (kepanitiaan DINAMIKA 2026, UKM KPA-ITB, kerja kelompok UAS KIPP, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (Large Language Model / LLM) sebagai mitra perancangan struktur dan refleksi analitis.\nTantangan utamanya adalah memanfaatkan AI untuk mempercepat pemetaan kerangka TAIDA dan penyusunan dokumen Quarto tanpa membiarkan AI mengambil alih suara autentik saya, memalsukan bukti lapangan, atau membocorkan privasi pihak lain yang terlibat dalam percakapan nyata.\n\n\nPemetaan persons, characters, objective, dan state\n\n\n\n\n\n\n\n\n\nAktor / Entitas\nPeran & karakter\nObjective (tujuan)\nState saat interaksi\n\n\n\n\nAhmad Ibrahim Alhakim (Penulis & Pengambil Keputusan)\nMahasiswa Sistem Informasi (NIM 18225013) yang memiliki pengalaman lapangan nyata (negosiasi media Tribun Jabar, revisi SOP DINAMIKA 2026, koordinasi repo Kelompok 3 UAS KIPP, bentrok praktikum Basis Data vs KPA-ITB) tetapi membutuhkan struktur penulisan reflektif yang rapi dan konsisten dengan rubrik Quarto.\nMenghasilkan portofolio komunikasi yang akurat, jujur, terstruktur rapi, dan mencerminkan pengalaman pribadi secara autentik tanpa plagiarisme maupun fabrikasi bukti.\nAction-oriented dengan kontrol ketat: Aktif memasok konteks kejadian nyata dan tangkapan layar asli, lalu meninjau setiap keluaran AI sebelum dipublikasikan.\n\n\nAsisten LLM (AI Collaborator)\nSistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA, sintaksis Markdown/Quarto, dan pemetaan konsep komunikasi, namun tidak memiliki akses langsung terhadap fakta lapangan maupun konteks emosional hubungan antarmanusia.\nMembantu menstrukturkan narasi pengalaman pengguna ke dalam format portofolio akademik dan mengidentifikasi celah analisis berdasarkan rubrik.\nStateless & memerlukan batasan (guardrail): Cenderung mengisi kekosongan detail dengan asumsi atau simulasi apabila tidak dibatasi secara eksplisit oleh pengguna.\n\n\nDosen Penilai / Asesor KIPP\nPenilai akademik yang mengevaluasi kedalaman analisis komunikasi, keaslian bukti (empirical evidence), transparansi penggunaan AI, serta kepatuhan terhadap etika privasi.\nMemastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan mampu menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir.\nEvaluatif & kritis: Memeriksa kesesuaian antara klaim analisis, artefak visual, dan deklarasi penggunaan AI pada tiap minggu.\n\n\nPihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia, Kating UKM)\nPihak-pihak nyata yang muncul dalam tangkapan layar koordinasi (seperti anggota Kelompok 3 UAS KIPP, panitia DINAMIKA 2026, dan Music Director KPA-ITB).\nMenjalankan koordinasi tugas/kegiatan sehari-hari secara wajar tanpa informasi pribadi mereka (seperti nomor telepon) terekspos di repositori publik.\nTidak terlibat langsung dalam proses prompting: Hak privasi dan representasi mereka wajib dilindungi oleh penulis manusia.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#ai-role-promptoutput-serta-human-revision",
-    "href": "portfolio/week-14.html#ai-role-promptoutput-serta-human-revision",
-    "title": "AI-Mediated Communication Design",
-    "section": "AI role, prompt/output, serta human revision",
-    "text": "AI role, prompt/output, serta human revision\n\nPeran yang dipilih untuk AI dan evolusi prompting\nSaya menetapkan peran AI secara spesifik sebagai mitra wawancara reflektif dan penata struktur Quarto (structural editor), bukan sebagai penulis otonom maupun pembuat bukti.\n\n\n\n\n\n\n\n\n\nTahap interaksi\nRingkasan prompt / instruksi\nKeluaran (output) AI\nRevisi & intervensi manusia (human revision)\n\n\n\n\n1. Pemetaan kronologi lapangan ke kerangka rubrik\nMemberikan konteks kejadian nyata (misalnya negosiasi harga media Tribun Jabar Rp4 juta vs pagu Rp2 juta, revisi denda maksimal Rp10.000 pada SOP DINAMIKA 2026, dan bentrok jadwal praktikum Basis Data vs penampilan angklung KPA-ITB 27 November) beserta tangkapan layar asli.\nDraf tabel pemetaan stakeholder, barrier–authority, options–trade-off, serta sintaksis penyematan gambar Quarto (#fig-evidence).\nKoreksi fakta & detail lokal: Memperbaiki detail yang luput dari pembacaan awal AI, seperti mengonfirmasi bahwa undangan contributor GitHub dari ketua kelompok masih tertunda karena ia masih berada di luar rumah tanpa laptop (Minggu 10) serta memastikan nama anggota dan tanggal kejadian sesuai fakta asli.\n\n\n2. Penanganan minggu tanpa arsip percakapan nyata\nMenyampaikan secara jujur bahwa pada Minggu 09 dan Minggu 11 tidak tersedia arsip percakapan multi-pihak yang terdokumentasi rapi, lalu meminta opsi penyelesaian yang tetap memenuhi rubrik tanpa berbohong.\nAI menawarkan dua pilihan: membuat interaksi nyata baru hari itu atau menyusun studi kasus simulasi terstruktur dengan label transparansi eksplisit.\nKeputusan etis manusia: Memilih jalur simulasi terstruktur untuk Minggu 09 dan Minggu 11 dengan mencantumkan catatan transparansi eksplisit di awal bagian analisis dan menetapkan skor self-assessment lebih rendah (16/20) dibanding minggu dengan bukti nyata (18–19/20).\n\n\n3. Audit kualitas & peninjauan portofolio\nMeminta AI mengevaluasi celah peningkatan nilai di seluruh portofolio sebelum pengumpulan akhir.\nAI menyarankan pendalaman bukti tertulis (melampirkan rate card dan pasal SOP), mengganti simulasi dengan bukti nyata bila memungkinkan, serta menjaga kebersihan privasi tangkapan layar.\nEksekusi teknis & kurasi mandiri: Mengelola langsung penamaan file gambar di folder portfolio/images/, memeriksa hasil render Quarto di lokal, dan melakukan commit/push ke cabang main repositori GitHub secara mandiri.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai",
-    "href": "portfolio/week-14.html#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai",
-    "title": "AI-Mediated Communication Design",
-    "section": "Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI",
-    "text": "Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI\n\nTinjauan privacy, authority, dan risk\n\n\n\n\n\n\n\n\nDimensi risiko\nPotensi risiko jika AI digunakan tanpa batas\nLangkah mitigasi dan kontrol manusia yang diterapkan\n\n\n\n\nPrivacy (privasi data pihak ketiga)\nMengunggah tangkapan layar percakapan mentah atau membiarkan AI menyalin metadata sensitif (seperti nomor telepon anggota grup WhatsApp pada bukti Minggu 10 atau detail kontrak internal) ke repositori GitHub publik.\nMelakukan peninjauan visual terhadap seluruh file bukti sebelum diunggah, menyensor/mem-blur informasi nomor telepon pribadi, dan hanya mencantumkan nama panggilan atau username publik yang relevan dengan konteks kolaborasi.\n\n\nAuthority (wewenang & kepemilikan keputusan)\nAI dapat menyarankan gaya bahasa yang terlalu formal/kaku (corporate tone) atau mengambil keputusan negosiasi atas nama penulis, sehingga merusak keaslian komunikasi interpersonal dengan teman sebaya atau kakak tingkat.\nSeluruh komunikasi nyata di WhatsApp, rapat panitia, dan laboratorium dilakukan 100% secara langsung oleh saya tanpa teks buatan AI. AI hanya dilibatkan setelah kejadian berlangsung untuk membantu refleksi pasca-tindakan (post-action reflection).\n\n\nRisk of hallucination & academic integrity\nJika diminta menulis laporan tanpa pasokan fakta, AI berisiko mengarang skenario fiktif yang seolah-olah nyata (fabrication), yang melanggar integritas akademik.\nMenerapkan aturan ketat bahwa AI dilarang mengarang bukti empiris; setiap klaim kejadian nyata wajib ditautkan dengan artefak visual asli (evidenceweek06 hingga evweek13-4), sedangkan skenario latihan wajib diberi label simulasi secara terbuka.\n\n\n\n\n\nAlasan sengaja tidak menggunakan lebih banyak AI (boundary setting)\nSaya secara sadar menetapkan batas berhenti (stopping boundary) dalam penggunaan AI pada tiga titik krusial berikut:\n\nTidak menggunakan AI untuk menulis atau membalas pesan interpersonal secara real-time: Dalam percakapan dengan teman kelompok (Kelompok 3 UAS KIPP), kakak tingkat (Music Director KPA-ITB), maupun sesama panitia DINAMIKA 2026, penggunaan pesan yang disusun AI akan terasa kaku, tidak wajar, dan mengikis kepercayaan (trust) yang bertumpu pada keakraban mahasiswa.\nTidak menyerahkan penilaian akhir (self-assessment) sepenuhnya kepada AI: Meskipun AI dapat membantu memetakan indikator rubrik, penetapan skor akhir setiap minggu (membedakan 16/20 untuk studi kasus simulasi vs 18–19/20 untuk bukti lapangan terverifikasi) tetap saya putuskan sendiri sebagai bentuk akuntabilitas refleksi diri.\nTidak menggunakan AI untuk menghasilkan gambar bukti sintetis: Seluruh artefak visual dalam portofolio ini berasal dari dokumentasi asli (tangkapan layar percakapan WhatsApp, dokumen SOP, dan unggahan Instagram pribadi) guna menjaga kejujuran bukti (evidence integrity).",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
-    "href": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
-    "title": "Capstone Performance Portfolio",
-    "section": "Person/character/state map dan performance plan",
-    "text": "Person/character/state map dan performance plan\n\nKonteks latihan capstone dan keterkaitan dengan paket UAS\nHalaman ini mendokumentasikan performa integratif Minggu 15 beserta tindak lanjut pengembangan modul bahan ajar pada paket resmi UAS. Artefak nyata yang dikembangkan adalah modul K-R01 (Struktur paper dan pembacaan kritis, indeks 02.01.01, tema research) pada repositori azral1962/kipp-triune-academic-commons untuk Tim 03, yang memandu mahasiswa sarjana membedah anatomi paper riset empiris (Abstract, Methods, Results, Discussion), menerapkan strategi Three-Pass Approach, serta mengaudit tanda bahaya klaim ilmiah (red flags korelasi vs. kausalitas dan self-report vs. indikator objektif).\n\n\nPemetaan person, character, dan state\n\n\n\n\n\n\n\n\n\nAktor / Pihak\nKarakter & orientasi komunikasi\nObjective (tujuan)\nState saat interaksi\n\n\n\n\nAhmad Ibrahim Alhakim (Rawrwrwr — Penulis Modul K-R01, Tim 03)\nAnalitis, berorientasi pada kejelasan struktur pedagogis, serta ketat menjaga verifikasi data empiris dan batas penggunaan AI.\nMenyusun modul Struktur paper dan pembacaan kritis yang mudah dipahami mahasiswa sarjana, lolos tinjauan lintas tim, dan siap digabungkan ke repositori kelas melalui Pull Request individual.\nAction & Revision Ready: Modul telah melalui peninjauan lintas tim, uji pengguna, serta revisi konten dan siap diperiksa koordinator untuk merge.\n\n\nGrasella (Reviewer Lintas Tim — Tim 05, Tema 03 Academic Writing)\nKritis, teliti terhadap kejelasan redaksi soal, validitas tautan rujukan, dan kebersihan metadata Pull Request.\nMemastikan modul K-R01 memenuhi standar kelengkapan bukti peer review, tidak mengandung ambiguitas angka sampel, dan bersih dari placeholder.\nEvaluative & Constructive: Memberikan empat catatan perbaikan substantif pada proses peninjauan lintas tim.\n\n\n3 Responden Awal & 2 Penguji Mandiri (Mahasiswa Sarjana di Luar Tim 03, Anonim)\nPembaca sasaran dengan latar belakang non-pakar metode kuantitatif yang membutuhkan penjelasan istilah statistik dan contoh klaim konkret.\nMemahami perbedaan klaim judul vs. bukti tabel Results tanpa terhambat jargon statistik maupun format laporan internal.\nTesting & Feedback: Menguji keterbacaan modul selama sekitar 7 menit tanpa kunci jawaban dan memberikan umpan balik langsung.\n\n\nKoordinator & Dosen Pengampu (azral1962/kipp-triune-academic-commons)\nPenjaga standar kualitas repositori terbuka kelas dan integritas akademik penggunaan AI.\nMemverifikasi kelayakan penggabungan PR #40 (terkait Issue #43) serta memastikan kepatuhan pada etika hak cipta dan privasi data.\nReviewing: Meninjau draf final sebelum penggabungan (merge).\n\n\n\n\n\nPerformance plan terintegrasi\n\nPemetaan kebutuhan berbasis bukti (discovery): Mengidentifikasi tiga hambatan utama pembaca dari wawancara anonim 3 mahasiswa sarjana di luar Tim 03 (navigasi Methods/Discussion, risiko ringkasan AI tanpa cek PDF asli, dan kebutuhan contoh strong vs. weak claims).\nPenyusunan modul & verifikasi multi-sumber: Menyusun materi berbasis perbandingan 5 rujukan pada topik konsumsi video pendek dan atensi, dengan memisahkan secara tegas 3 studi PDF open-access terverifikasi (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dari 2 artikel berbayar/paywalled (Zhai et al., 2025; Reshma et al., 2026) tanpa mengekstrapolasi angka yang tidak terbuka.\nSiklus peer review, uji pengguna, dan revisi PR: Membuka modul untuk ditinjau rekan lintas tim dan diuji oleh 2 mahasiswa sasaran, lalu mengeksekusi seluruh revisi pada PR #40.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#rekamantranscript-observer-feedback-serta-decisive-adaptation",
-    "href": "portfolio/week-15.html#rekamantranscript-observer-feedback-serta-decisive-adaptation",
-    "title": "Capstone Performance Portfolio",
-    "section": "Rekaman/transcript, observer feedback, serta decisive adaptation",
-    "text": "Rekaman/transcript, observer feedback, serta decisive adaptation\n\nRekaman bukti review dan uji pengguna (observer feedback)\nSebagai bukti pengembangan menuju paket UAS, modul K-R01 memperoleh umpan balik dari dua sumber evaluasi nyata:\n\nUmpan balik peer reviewer lintas tim (Grasella — Tim 05):\n\nMelengkapi bagian peer review dan uji pengguna secara eksplisit.\nMemperjelas redaksi Pertanyaan 2 agar angka gabungan 1.559 responden terbaca jelas berasal dari dua survei terpisah (\\(N = 1.047 + 512\\)).\nMemastikan tautan DOI artikel berbayar dapat diakses secara aktif.\nMenghapus placeholder Closes #XX pada deskripsi Pull Request.\n\nUmpan balik uji pengguna mandiri (Penguji 1 dan Penguji 2 di luar Tim 03):\n\nKedua penguji menyelesaikan pembacaan dalam waktu sekitar 7 menit dan berhasil menjawab Pertanyaan 1 (identifikasi temuan non-signifikan pada tes perilaku ANT di studi EEG Yan et al., 2024) serta Pertanyaan 2 (identifikasi 3 red flags: klaim kausal dari desain cross-sectional, kesalahan instrumen self-report, dan generalisasi sampel Tiongkok) tanpa kunci jawaban.\nKeduanya menilai tabel perbandingan dan contoh Strong Claim vs. Weak Claim paling membantu, tetapi mencatat bahwa istilah neurofisiologi dan statistik (resting-state EEG, gelombang theta frontal, serial mediation, nilai \\(r\\), dan 95% CI) perlu glosarium singkat, serta Penguji 2 menyarankan agar bagian Masalah dan relevansi ditulis mengalir murni sebagai bahan ajar tanpa istilah laporan internal.\n\n\n\n\nDecisive adaptation yang dieksekusi\n\n\n\n\n\n\n\nMasukan pengamat & penguji\nTindakan adaptasi langsung (decisive adaptation)\n\n\n\n\nIstilah statistik dan neurofisiologi (theta frontal, serial mediation, \\(r\\), 95% CI) memperlambat pemahaman pembaca awam.\nMenambahkan blok Panduan Singkat Membaca Istilah & Statistik Tabel tepat di bawah matriks perbandingan 5 rujukan.\n\n\nBagian Masalah dan relevansi masih terasa seperti laporan internal tim.\nMenyunting ulang seluruh paragraf pembuka agar mengalir alami sebagai bahan ajar langsung bagi pembaca.\n\n\nPotensi salah tafsir angka 1.559 responden gabungan dan tautan DOI yang belum terformat klik.\nMemperjelas penjumlahan sampel dua studi (\\(N = 1.047 + 512 = 1.559\\)) pada soal latihan dan membungkus seluruh URL DOI dengan &lt;...&gt; agar aktif diklik.\n\n\nKebersihan dokumentasi pengumpulan pada repositori kelas.\nMenghapus placeholder Closes #XX dan menautkan kontribusi secara eksplisit pada Issue #43 serta Pull Request #40 (azral1962/kipp-triune-academic-commons).",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection",
-    "href": "portfolio/week-15.html#agreementaction-atau-specific-disagreement-relationship-outcome-ai-critique-dan-reflection",
-    "title": "Capstone Performance Portfolio",
-    "section": "Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection",
-    "text": "Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection\n\nKesepakatan tindakan (agreement & action) dan bukti repositori\n\nTindakan yang telah dieksekusi (Action): Seluruh revisi hasil tinjauan Grasella dan uji dua pengguna telah diterapkan pada berkas modul K-R01 dan diajukan melalui:\n\nIssue: https://github.com/azral1962/kipp-triune-academic-commons/issues/43\nPull Request: https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780\n\nPengelolaan specific disagreement / batasan sumber: Alih-alih memaksakan ringkasan isi dari dua artikel yang terkunci paywall (Zhai et al., 2025 dan Reshma et al., 2026) demi kelengkapan tabel, saya mengambil sikap tegas untuk hanya mencantumkan metadata terverifikasi dari halaman jurnal resmi dan menuliskan secara eksplisit bahwa detail statistik tidak diekstrapolasi karena PDF tidak terbuka.\nRelationship outcome: Kolaborasi lintas tim dengan reviewer Tim 05 (Grasella) serta keterlibatan 5 partisipan luar tim (3 responden wawancara + 2 penguji mandiri) berjalan saling mendukung dan menghasilkan bahan ajar yang lebih empatik terhadap kebutuhan pembaca pemula.\nAI critique (evaluasi kritis penggunaan AI): AI membantu menyusun kerangka awal Three-Pass Approach, struktur tabel, glosarium statistik, dan draf soal latihan. Namun, AI tidak dapat dipercaya untuk memverifikasi angka statistik mentah, membedakan artikel open-access vs. paywalled, maupun menguji keterbacaan nyata bagi mahasiswa; seluruh validasi angka, DOI, penghapusan placeholder PR, dan uji pengguna dilakukan langsung oleh manusia.\nRefleksi menyeluruh (Minggu 06–15): Rangkaian pembelajaran dari negosiasi anggaran media (Week 06), penegakan aturan berbasis empati (Week 07), koordinasi teknis tim dan lintaskomunitas (Week 09–12), publikasi edukasi bertanggung jawab (Week 13), hingga perancangan batas penggunaan AI dan pengembangan modul K-R01 (Week 14–15) membuktikan bahwa komunikasi yang efektif selalu mengutamakan pemahaman terhadap kebutuhan audiens (person), kejujuran atas batas bukti, dan kesediaan merevisi karya berdasarkan umpan balik nyata.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
   }
 ]
