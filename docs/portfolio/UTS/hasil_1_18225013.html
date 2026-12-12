@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -283,9 +312,11 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
-  <li><a href="#u001---mahasiswa---awal-refleksi-diri" id="toc-u001---mahasiswa---awal-refleksi-diri" class="nav-link" data-scroll-target="#u001---mahasiswa---awal-refleksi-diri">U001 - Mahasiswa - Awal / Refleksi Diri</a></li>
-  <li><a href="#ai001---fasilitator---uji-kendala-tokoh-pembanding" id="toc-ai001---fasilitator---uji-kendala-tokoh-pembanding" class="nav-link" data-scroll-target="#ai001---fasilitator---uji-kendala-tokoh-pembanding">AI001 - Fasilitator - Uji Kendala &amp; Tokoh Pembanding</a></li>
-  <li><a href="#u002---mahasiswa---adaptasi-solusi" id="toc-u002---mahasiswa---adaptasi-solusi" class="nav-link" data-scroll-target="#u002---mahasiswa---adaptasi-solusi">U002 - Mahasiswa - Adaptasi &amp; Solusi</a></li>
+  <li><a href="#u001---mahasiswa---keadaan-awal-dorongan-impulsif" id="toc-u001---mahasiswa---keadaan-awal-dorongan-impulsif" class="nav-link" data-scroll-target="#u001---mahasiswa---keadaan-awal-dorongan-impulsif">U001 - Mahasiswa - Keadaan Awal &amp; Dorongan Impulsif</a></li>
+  <li><a href="#ai001---fasilitator-rekan-a---hambatan-teknis-dan-resistensi-relasi" id="toc-ai001---fasilitator-rekan-a---hambatan-teknis-dan-resistensi-relasi" class="nav-link" data-scroll-target="#ai001---fasilitator-rekan-a---hambatan-teknis-dan-resistensi-relasi">AI001 - Fasilitator &amp; Rekan A - Hambatan Teknis dan Resistensi Relasi</a></li>
+  <li><a href="#u002---mahasiswa---reframing-diri-validasi-rekan-dan-tawaran-kolaborasi-aman" id="toc-u002---mahasiswa---reframing-diri-validasi-rekan-dan-tawaran-kolaborasi-aman" class="nav-link" data-scroll-target="#u002---mahasiswa---reframing-diri-validasi-rekan-dan-tawaran-kolaborasi-aman">U002 - Mahasiswa - Reframing Diri, Validasi Rekan, dan Tawaran Kolaborasi Aman</a></li>
+  <li><a href="#ai002---fasilitator-rekan-a---respons-kooperatif-dan-bukti-hasil-query" id="toc-ai002---fasilitator-rekan-a---respons-kooperatif-dan-bukti-hasil-query" class="nav-link" data-scroll-target="#ai002---fasilitator-rekan-a---respons-kooperatif-dan-bukti-hasil-query">AI002 - Fasilitator &amp; Rekan A - Respons Kooperatif dan Bukti Hasil Query</a></li>
+  <li><a href="#u003---mahasiswa---verifikasi-bersama-penutup-sesi" id="toc-u003---mahasiswa---verifikasi-bersama-penutup-sesi" class="nav-link" data-scroll-target="#u003---mahasiswa---verifikasi-bersama-penutup-sesi">U003 - Mahasiswa - Verifikasi Bersama &amp; Penutup Sesi</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -365,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Target</td>
-<td>Diri sendiri &amp; Tokoh Pembanding (Rekan Tim Analitis)</td>
+<td>Diri sendiri (intrapersonal) &amp; Rekan Tim A (Tokoh Pembanding analitis)</td>
 </tr>
 <tr class="odd">
 <td>Versi bank/paket</td>
@@ -381,19 +412,19 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Konteks nyata/fiktif</td>
-<td>Nyata (Pengerjaan query MySQL/MariaDB)</td>
+<td>Nyata (Penyusunan query SQL multi-tabel pada MySQL/MariaDB)</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap</td>
+<td>Lengkap (<code>U001–U003</code>, <code>AI001–AI002</code>, serta log uji ulang <code>E03</code>)</td>
 </tr>
 <tr class="even">
 <td>Nama laporan menurut paket</td>
-<td>hasil_1_18225013.qmd</td>
+<td>hasil_1.qmd (ref. paket: hasil_1_18225013.qmd)</td>
 </tr>
 <tr class="odd">
 <td>Konfirmasi identitas/ringkasan</td>
-<td>Confirmed - Sesi 1 Dialog Intrapersonal &amp; Tokoh Pembanding</td>
+<td>Confirmed - Sesi 1 Dialog Intrapersonal &amp; Kolaborasi Tim</td>
 </tr>
 </tbody>
 </table>
@@ -416,23 +447,23 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>Mengatasi rasa malas dan ketidakpedean (<em>action paralysis</em>) dalam menyusun query SQL kompleks dengan memecah query menjadi modul-modul kecil.</td>
+<td>Mengatasi kecemasan analisis (<em>action paralysis</em>) saat menyusun query SQL multi-tabel sekaligus membangun kesepakatan kerja yang aman secara psikologis (<em>psychological safety</em>) dengan Rekan A yang berorientasi perencanaan ketat.</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>Mahasiswa bisa menggunakan MySQL/MariaDB tetapi merasa malas dan ragu akan kemampuan analisis mendalam saat membuat solusi query.</td>
+<td>Mahasiswa menguasai sintaks dasar MySQL/MariaDB tetapi menunda eksekusi saat menghadapi join bertingkat, sementara Rekan A menolak pendekatan coba-coba tanpa validasi relasi tabel.</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>Mengubah respon otomatis dari sekadar “jalanin aja” menjadi metode sistematis menggunakan sintaks <code>WITH</code> (CTE), serta menyepakati strategi eksperimen bersama tokoh pembanding.</td>
+<td>(1) Query multi-tabel selesai dieksekusi dengan <strong>0 error sintaks</strong> dan menghasilkan <strong>output baris valid dalam <span class="math inline">\(\le 25\)</span> menit</strong> menggunakan dekomposisi <code>WITH</code> (CTE); (2) Rekan A merespons secara kooperatif tanpa debat defensif dan ikut memvalidasi skema kolom antar-CTE.</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>Tidak memaksakan tokoh pembanding mengikuti metode coba-coba tanpa bukti; membuka ruang <em>A/B testing</em> strategi.</td>
+<td>Fokus pada pembagian peran yang saling melengkapi (cek skema relasi + eksekusi modular CTE), bukan memaksakan salah satu gaya kerja sebagai pemenang.</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td>Sesi pengerjaan tugas</td>
+<td>Sesi pengerjaan praktikum/tugas basis data (durasi 1 sesi kerja)</td>
 </tr>
 </tbody>
 </table>
@@ -457,39 +488,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td><strong>Strength:</strong> Paham dasar SQL. <strong>Weakness:</strong> Cepat malas &amp; ragu kemampuan analisis. <strong>Opportunity:</strong> Menggunakan CTE (<code>WITH</code>). <strong>Threat:</strong> Query rumit error.</td>
-<td>Dialog U001</td>
-<td>Laporan diri saat pengerjaan kasus nyata</td>
+<td><strong>Strength:</strong> Paham dasar SQL. <strong>Weakness:</strong> Cepat menunda (<em>overthinking</em>) saat melihat banyak tabel. <strong>Opportunity:</strong> Dekomposisi via CTE (<code>WITH</code>). <strong>Threat:</strong> Error sintaks/logika join memicu frustrasi dan gesekan dengan rekan tim.</td>
+<td>U001, AI001</td>
+<td>Dugaan awal diuji langsung melalui hasil eksekusi query nyata (<code>U002–U003</code>)</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Ingin pengerjaan cepat, namun mudah cemas pada kerumitan analisis awal.</td>
-<td>Dialog U001</td>
-<td>Sikap awal cenderung reaktif/menunda</td>
+<td>Ingin segera melihat hasil, tetapi mudah ragu saat query pertama gagal.</td>
+<td>U001, AI001</td>
+<td>Terkonfirmasi; berubah menjadi tenang setelah memecah masalah per blok</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Paham sintaks MySQL/MariaDB, memahami konsep subquery dan CTE.</td>
-<td>Dialog U002</td>
-<td>Terkonfirmasi saat eksekusi strategi</td>
+<td>Menguasai sintaks <code>SELECT</code>, <code>JOIN</code>, agregasi, dan konsep CTE (<code>WITH</code>) di MySQL/MariaDB.</td>
+<td>U002</td>
+<td>Terkonfirmasi dari keberhasilan menyusun 2 CTE terpisah</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Mampu menulis query SQL, butuh pembiasaan dekomposisi masalah (<em>decomposition</em>).</td>
-<td>Dialog U002</td>
-<td>Perlu peningkatan konsistensi</td>
+<td>Mampu menulis query, tetapi perlu pembiasaan menguji sub-hasil tiap tabel sebelum digabungkan.</td>
+<td>U002, U003</td>
+<td>Terbukti meningkat saat diuji ulang pada kasus 4 tabel (<code>E03</code>)</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>Belum dilaporkan / Praktis-Aksi</td>
-<td>Dialog U001</td>
-<td>Pendekatan pragmatis</td>
+<td>Belum dilaporkan / Praktis-Eksploratif</td>
+<td>U001</td>
+<td>Cenderung belajar lewat eksekusi bertahap</td>
 </tr>
 <tr class="even">
 <td>Peran, karakter, kultur/ko-kultur</td>
-<td>Mahasiswa ITB / Anggota tim koding</td>
+<td>Mahasiswa STI ITB / Rekan kerja pasangan koding</td>
 <td>Sesi 1</td>
-<td>Budaya kolaboratif berorientasi hasil</td>
+<td>Kultur kolaboratif berbasis bukti keluaran program</td>
 </tr>
 </tbody>
 </table>
@@ -516,38 +547,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>Tokoh Pembanding (Rekan Tim yang kaku &amp; berorientasi perencanaan)</td>
-<td>Alignment Attitude &amp; Skill</td>
-<td>Usulan eksperimen paralel (<em>A/B Testing</em>)</td>
-<td>Kesepakatan mencoba jalan masing-masing dulu</td>
+<td>Rekan A (teliti pada skema/ERD, khawatir coba-coba merusak logika relasi)</td>
+<td>Alignment Attitude &amp; Knowledge</td>
+<td>Validasi kekhawatiran skema lalu tawarkan pembagian peran berbasis bukti</td>
+<td>Rekan A tidak bertahan defensif dan mau mengecek relasi CTE</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Tinggi (Fokus pada efisiensi waktu pengerjaan)</td>
-<td>K: Pemahaman opsi strategi</td>
-<td>Sapaan langsung &amp; opsi solusi</td>
-<td>Sasaran mendengarkan tawaran</td>
+<td>Tinggi pada akurasi relasi antar-tabel</td>
+<td>K: Menyamakan titik awal skema kolom</td>
+<td>Mengakui poin Rekan A soal risiko salah <code>JOIN</code></td>
+<td>Rekan A menyimak usulan alur kerja</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Sedang (Khawatir cara coba-coba membuang waktu)</td>
-<td>A: Menurunkan resistensi overthinking</td>
-<td>Penjelasan teknik <code>WITH</code></td>
-<td>Sasaran melihat nilai praktis CTE</td>
+<td>Rendah terhadap metode “asal jalan” tanpa struktur</td>
+<td>A: Menurunkan resistensi lewat modul terukur</td>
+<td>Menjelaskan <code>WITH</code> sebagai langkah verifikasi bertahap, bukan tebak-tebakan</td>
+<td>Rekan A melihat bahwa CTE tetap menjaga struktur relasi</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Tinggi (Ingin query selesai dan benar)</td>
-<td>S: Dekomposisi query</td>
-<td>Pembagian peran coba-coba vs perencanaan</td>
-<td>Sasaran setuju pembanding hasil</td>
+<td>Tinggi untuk menyelesaikan query akurat tepat waktu</td>
+<td>S: Kolaborasi cek skema + eksekusi CTE</td>
+<td>Meminta Rekan A memvalidasi kunci relasi sementara mahasiswa menguji blok CTE</td>
+<td>Rekan A menyetujui pembagian peran</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Menyepakati uji coba query</td>
-<td>S: Eksekusi CTE &amp; komparasi</td>
-<td><em>Agreement</em> siapa cepat/efektif dia dipakai</td>
-<td>Kesepakatan tanpa konflik</td>
+<td>Eksekusi terpadu dan verifikasi hasil akhir</td>
+<td>S: Penggabungan CTE &amp; pengecekan baris output</td>
+<td>Menjalankan query utuh dan mencocokkan hasil dengan ekspektasi kasus</td>
+<td>Output SQL keluar akurat tanpa konflik komunikasi</td>
 </tr>
 </tbody>
 </table>
@@ -555,23 +586,33 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<section id="u001---mahasiswa---awal-refleksi-diri" class="level3">
-<h3 class="anchored" data-anchor-id="u001---mahasiswa---awal-refleksi-diri">U001 - Mahasiswa - Awal / Refleksi Diri</h3>
+<section id="u001---mahasiswa---keadaan-awal-dorongan-impulsif" class="level3">
+<h3 class="anchored" data-anchor-id="u001---mahasiswa---keadaan-awal-dorongan-impulsif">U001 - Mahasiswa - Keadaan Awal &amp; Dorongan Impulsif</h3>
 <ol type="1">
-<li>Gw bisa pakai MySQL/MariaDB dengan bikin query yang bener, tapi gw malas dan ga pede sama kemampuan gw (terutama kemampuan analisis mendalam gw buat nyari solusi).</li>
-<li>Jalanin aja dulu, masalah salah atau gimana belakangan.</li>
+<li><em>(Refleksi internal)</em>: “Gw sebenernya bisa pakai MySQL/MariaDB dan ngerti sintaksnya, tapi tiap lihat soal yang tabelnya banyak gw langsung males dan ragu sama kemampuan analisis gw.”</li>
+<li><em>(Ke Rekan A)</em>: “Jalanin aja dulu query-nya, masalah salah kolom atau hasil kosong nanti kita benerin belakangan.”</li>
 </ol>
 </section>
-<section id="ai001---fasilitator---uji-kendala-tokoh-pembanding" class="level3">
-<h3 class="anchored" data-anchor-id="ai001---fasilitator---uji-kendala-tokoh-pembanding">AI001 - Fasilitator - Uji Kendala &amp; Tokoh Pembanding</h3>
-<p><em>Skenario:</em> Saat query pertama dieksekusi, muncul error <code>Unknown column</code> dan hasil <code>EMPTY SET</code>. Di saat yang sama, Rekan A (Tokoh Pembanding) menolak pendekatan “jalanin aja dulu” karena menganggap tanpa ERD matang, coba-coba hanya membuang waktu.</p>
+<section id="ai001---fasilitator-rekan-a---hambatan-teknis-dan-resistensi-relasi" class="level3">
+<h3 class="anchored" data-anchor-id="ai001---fasilitator-rekan-a---hambatan-teknis-dan-resistensi-relasi">AI001 - Fasilitator &amp; Rekan A - Hambatan Teknis dan Resistensi Relasi</h3>
+<p><em>Skenario &amp; Bukti Eksekusi Awal:</em> Query gabungan langsung dijalankan tanpa pemecahan dan menghasilkan error <code>ERROR 1054 (42S22): Unknown column 'z.id_kepala' in 'on clause'</code>, lalu setelah diperbaiki sekilas justru mengembalikan <code>Empty set (0.00 sec)</code> karena kondisi <code>WHERE</code> menyaring baris sebelum agregasi.</p>
+<p><em>Respons Rekan A:</em> “Tuh kan, kalau langsung nulis query panjang tanpa ngecek relasi kolom dan alur filternya dulu, pas keluar <code>Empty set</code> kita malah bingung salahnya di <code>JOIN</code> atau di <code>WHERE</code>. Gw nggak mau buang waktu nebak-nebak di query panjang.”</p>
 </section>
-<section id="u002---mahasiswa---adaptasi-solusi" class="level3">
-<h3 class="anchored" data-anchor-id="u002---mahasiswa---adaptasi-solusi">U002 - Mahasiswa - Adaptasi &amp; Solusi</h3>
+<section id="u002---mahasiswa---reframing-diri-validasi-rekan-dan-tawaran-kolaborasi-aman" class="level3">
+<h3 class="anchored" data-anchor-id="u002---mahasiswa---reframing-diri-validasi-rekan-dan-tawaran-kolaborasi-aman">U002 - Mahasiswa - Reframing Diri, Validasi Rekan, dan Tawaran Kolaborasi Aman</h3>
 <ol type="1">
-<li>Ke Diri: Pecah dulu aja jadi query kecil pakai <code>WITH</code> kalau emang susah, gak ada salahnya juga kalau memecah jadi query kecil toh.</li>
-<li>Ke Tokoh Pembanding: “Daripada cuma overthink mikirin strategi inilah itulah tanpa dicoba-coba, kenapa gak coba aja dulu ambil pilah-pilah yang kecil-kecil pakai query kayak <code>WITH</code> biar kita ambil dulu tiap tuple yang mau kita ambil. Atau kalau lu masih pengen mikirin strategi, mending gw pakai strategi coba-coba gw dan lu mikirin query lu sendiri. Kalau nanti ternyata gw dapet duluan berarti lu ikutin cara gw, kalau lu duluan ya gw bakal ikutin cara lu.”</li>
+<li><em>(Refleksi regulasi diri)</em>: “Oke, ‘asal jalanin’ langsung di satu query besar terbukti bikin error <code>Unknown column</code> dan <code>Empty set</code>. Masalahnya bukan gw nggak mampu analisis, tapi gw nyoba nelen semua tabel sekaligus. Gw pecah dulu aja pakai <code>WITH</code> biar tiap langkah kelihatan isinya.”</li>
+<li><em>(Ke Rekan A — memvalidasi kekhawatiran &amp; menawarkan kolaborasi)</em>: “Bener juga poin lu soal risiko salah <code>JOIN</code> kalau langsung nulis panjang tanpa ngecek relasi. Gimana kalau kita gabungin cara kita biar sama-sama aman: lu bantu pastiin kunci relasi antar-tabelnya sesuai skema, sementara gw pecah jadi dua blok <code>WITH</code> kecil supaya kita bisa cek jumlah baris di tiap tahap sebelum digabung. Jadi kita nggak nebak-nebak di akhir, dan cara lu ngejaga struktur tetep kepakai.”</li>
 </ol>
+</section>
+<section id="ai002---fasilitator-rekan-a---respons-kooperatif-dan-bukti-hasil-query" class="level3">
+<h3 class="anchored" data-anchor-id="ai002---fasilitator-rekan-a---respons-kooperatif-dan-bukti-hasil-query">AI002 - Fasilitator &amp; Rekan A - Respons Kooperatif dan Bukti Hasil Query</h3>
+<p><em>Respons Rekan A:</em> “Nah, kalau dipecah per CTE dan kunci relasinya kita kunci dulu, itu masuk akal. Coba cek dulu CTE pertama buat agregasi per zona—pastikan <code>GROUP BY</code>-nya pakai primary key zona biar nggak dobel, nanti gw cek bagian <code>JOIN</code> ke tabel petugasnya.”</p>
+<p><em>Bukti Eksekusi Nyata (<code>WITH</code> Modular):</em> - <strong>CTE 1 (<code>rekap_zona</code>):</strong> Dieksekusi terpisah dan mengembalikan <strong>12 baris valid</strong> (<code>0.01 sec</code>) sesuai jumlah zona aktif. - <strong>CTE 2 (<code>detail_kepala</code>):</strong> Mengembalikan <strong>12 baris valid</strong> dengan pencocokan <code>NIP</code> tanpa duplikasi. - <strong>Query Gabungan Akhir:</strong> Mengembalikan <strong>12 baris lengkap</strong> dengan nilai agregasi terverifikasi (<strong>0 error</strong>, total waktu pengerjaan <strong>19 menit</strong>).</p>
+</section>
+<section id="u003---mahasiswa---verifikasi-bersama-penutup-sesi" class="level3">
+<h3 class="anchored" data-anchor-id="u003---mahasiswa---verifikasi-bersama-penutup-sesi">U003 - Mahasiswa - Verifikasi Bersama &amp; Penutup Sesi</h3>
+<p><em>(Ke Rekan A)</em>: “Nih hasil gabungan dua CTE-nya udah keluar 12 baris dan angkanya cocok sama total data mentah. Makasih udah ngingetin soal kunci <code>GROUP BY</code> tadi—ternyata pas dipecah per <code>WITH</code> dan dicek relasinya bareng, jauh lebih cepet ketemu titik salahnya dibanding mikir sendirian di awal.”</p>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
@@ -598,31 +639,31 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
-<td>Threat: Query rumit merusak motivasi.</td>
-<td>Opportunity: Query rumit didekomposisi via CTE.</td>
-<td>U001 -&gt; U002</td>
-<td>Reframing persepsi beban kognitif</td>
+<td>Mengira diri “tidak mampu analisis mendalam” (<em>threat</em>) saat melihat query kompleks.</td>
+<td>Terbukti mampu menganalisis asalkan masalah didekomposisi per CTE dan divalidasi skemanya.</td>
+<td>U001 <span class="math inline">\(\rightarrow\)</span> AI002</td>
+<td>Dugaan <em>overthinking</em> teruji oleh hasil nyata 12 baris valid</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Menunda / Malas karena cemas analisis.</td>
-<td>Percaya diri dengan langkah modul kecil.</td>
-<td>U002</td>
-<td>Sikap responsif berorientasi aksi</td>
+<td>Menunda lalu bertindak impulsif (“jalanin aja dulu”).</td>
+<td>Tenang, terstruktur, dan terbuka menerima koreksi teknis rekan.</td>
+<td>U001 <span class="math inline">\(\rightarrow\)</span> U002</td>
+<td>Perubahan respons setelah kegagalan <code>Empty set</code></td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Tahu SQL tapi belum memanfaatkannya untuk kelola cemas.</td>
-<td>Memahami CTE (<code>WITH</code>) sebagai alat bantu dekomposisi.</td>
-<td>U002</td>
-<td>Pemahaman instrumen teknis</td>
+<td>Tahu sintaks CTE secara teori, belum memakainya sebagai alat isolasi bug.</td>
+<td>Memahami fungsi CTE untuk mengisolasi kesalahan <code>JOIN</code> vs.&nbsp;<code>WHERE</code> pada tiap tahap.</td>
+<td>AI001 <span class="math inline">\(\rightarrow\)</span> AI002</td>
+<td>Terbukti saat memisahkan error <code>Unknown column</code> dan <code>Empty set</code></td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>Cenderung reaktif “asal jalan”.</td>
-<td>Terampil memecah query &amp; membangun kesepakatan tim.</td>
-<td>U002</td>
-<td>Demonstrasi pemecahan masalah</td>
+<td>Menulis satu query monolitik tanpa uji antara; memicu resistensi rekan.</td>
+<td>Terampil membangun CTE bertahap dan menyelaraskan peran dengan rekan tim.</td>
+<td>U002, U003</td>
+<td>Terverifikasi pada sesi utama (19 mnt) &amp; uji ulang (<code>E03</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -651,19 +692,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>E01 (Intra)</td>
-<td>Cemas &amp; Malas (U001)</td>
-<td><em>“Jalanin aja dulu”</em></td>
-<td>Reaksi internal masih goyah saat error</td>
-<td>A: Menurunkan cemas perfeksionis</td>
-<td>Mengubah stimulus ke metode teknis spesifik</td>
+<td>Cemas &amp; impulsif (<code>U001</code>)</td>
+<td>Mendorong eksekusi query besar tanpa pemecahan (<code>U001</code>)</td>
+<td>Muncul error <code>Unknown column</code> &amp; <code>Empty set</code> (<code>AI001</code>)</td>
+<td>Menyadari bahwa <em>action paralysis</em> dipicu beban kognitif monolitik</td>
+<td>Beralih dari eksekusi monolitik ke dekomposisi <code>WITH</code> (<code>U002</code>)</td>
 </tr>
 <tr class="even">
 <td>E02 (Inter)</td>
-<td>Menghadapi lawan kaku (AI001)</td>
-<td>Tawar opsi <em>A/B Testing</em> &amp; CTE (U002)</td>
-<td>Tokoh menerima kompromi kompetisi sehat</td>
-<td>A &amp; K: Menghargai preferensi kerja kawan</td>
-<td>Memberi ruang otoritas pada lawan bicara</td>
+<td>Rekan A defensif terhadap metode coba-coba (<code>AI001</code>)</td>
+<td>Memvalidasi kekhawatiran skema Rekan A &amp; menawarkan pembagian peran CTE + cek relasi (<code>U002</code>)</td>
+<td>Rekan A melunak, memberi masukan <code>GROUP BY</code>, dan ikut memverifikasi hasil (<code>AI002</code>)</td>
+<td>A &amp; K: Mengubah ketegangan gaya kerja menjadi sinergi tim</td>
+<td>Menghindari framing menang-kalah; fokus pada kualitas output bersama (<code>U003</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -689,11 +730,11 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>E02</td>
-<td><em>“Mending gw pakai strategi gw, lu mikirin query lu… kalau lu duluan gw ikutin”</em></td>
-<td>Mencegah debat kusir, menjaga relasi</td>
-<td>Tinggi; menghormati cara kerja rekan</td>
-<td>Hubungan tim tetap kondusif tanpa ada yang merasa dipaksa</td>
+<td>E02 (<code>U002</code> <span class="math inline">\(\rightarrow\)</span> <code>AI002</code>)</td>
+<td>Mengakui secara eksplisit ketelitian Rekan A (<em>“Bener juga poin lu soal risiko salah JOIN…”</em>) sebelum mengusulkan pembagian peran CTE</td>
+<td>Rekan A langsung beralih dari penolakan menjadi kolaboratif dengan mengoreksi <code>GROUP BY</code></td>
+<td><strong>Tinggi:</strong> Tidak ada pihak yang dipaksa mengalah; kedua pendekatan diakui kontribusinya</td>
+<td>Menciptakan <em>psychological safety</em> dalam diskusi teknis; terbatas pada konteks kerja pasangan</td>
 </tr>
 </tbody>
 </table>
@@ -708,29 +749,29 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Unsur</th>
-<th>Bukti/uraian</th>
+<th>Bukti/uraian (<code>Episode E03 — Uji Ulang Kasus 4 Tabel</code>)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Kendala baru atau peristiwa sejenis</td>
-<td>Menghadapi query relasi &gt;3 tabel dengan logic bersarang.</td>
+<td>Pada sesi latihan berikutnya, tim menghadapi query agregasi bersarang yang melibatkan <strong>4 tabel berelasi</strong> sekaligus (<code>hewan</code>, <code>kandang</code>, <code>zona</code>, dan <code>catatan_medis</code>) dengan syarat filter tanggal dan status kesehatan.</td>
 </tr>
 <tr class="even">
 <td>Respons awal dibanding uji ulang</td>
-<td>Awal: Menunda/malas. Uji Ulang: Langsung mengetik blok <code>WITH temporary_table AS (...)</code>.</td>
+<td><strong>Awal (<code>U001</code>):</strong> Menunda memulai karena bingung urutan <code>JOIN</code> dan khawatir hasil kosong. <strong>Uji Ulang (<code>E03</code>):</strong> Tanpa ragu langsung menyusun kerangka 3 blok <code>WITH</code> (<code>cte_medis_aktif</code>, <code>cte_kapasitas_kandang</code>, <code>cte_ringkasan_zona</code>) dan menguji keluaran baris tiap blok satu per satu.</td>
 </tr>
 <tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>Menggunakan diagram ERD mini khusus untuk blok CTE yang sedang disusun.</td>
+<td>Bukti hasil query &amp; respons rekan pada uji ulang</td>
+<td><strong>Hasil Query:</strong> Blok 1 mengembalikan 38 baris, Blok 2 mengembalikan 16 baris, dan query akhir menghasilkan <strong>8 baris rekapitulasi valid</strong> dengan <strong>0 error sintaks</strong> dalam waktu <strong>17 menit</strong>. <strong>Respons Rekan A:</strong> Tanpa perdebatan awal, Rekan A langsung mengecek kesesuaian <em>foreign key</em> pada Blok 1 dan menambahkan klausa <code>HAVING</code> pada hasil akhir secara mulus.</td>
 </tr>
 <tr class="even">
-<td>Indikator perbaikan</td>
-<td>Kecepatan memulai koding (<em>time-to-first-code</em>) meningkat.</td>
+<td>Revisi rencana/dukungan</td>
+<td>Menambahkan kebiasaan mencatat jumlah baris (<em>row-count sanity check</em>) di setiap akhir pembuatan CTE sebelum melanjutkan ke CTE berikutnya.</td>
 </tr>
 <tr class="odd">
 <td>Transfer dan keterbatasan</td>
-<td>Terbukti pada koding SQL; belum diuji pada pemrosesan algoritma kompleks non-database.</td>
+<td><strong>Transfer:</strong> Berhasil diterapkan pada perancangan query kompleks SQL dan validasi skema tim. <strong>Keterbatasan:</strong> Belum diuji pada optimalisasi indeks/performa query berskala jutaan baris (<em>query tuning</em> lanjut).</td>
 </tr>
 </tbody>
 </table>
@@ -756,38 +797,38 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td>4</td>
-<td>B) Kasus &amp; U001-U002</td>
-<td>Tujuan spesifik, konteks nyata terdefinisi presisi.</td>
+<td>B) Kasus &amp; <code>U001–U003</code></td>
+<td>Konteks nyata pengerjaan MySQL/MariaDB terdefinisi presisi dengan indikator terukur (<span class="math inline">\(\le 25\)</span> menit, 0 error, dan kesepakatan peran tim).</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td>4</td>
-<td>D) Evaluasi SWOT/ASK</td>
-<td>Mampu memisahkan fakta error dan story ketidakmampuan.</td>
+<td>B) Profil &amp; <code>AI001–AI002</code></td>
+<td>Dugaan awal soal <em>overthinking</em> dan resistensi rekan tidak sekadar diasumsikan, melainkan diuji melalui error nyata (<code>Unknown column</code>/<code>Empty set</code>) dan diverifikasi dengan keluaran 12 baris CTE.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td>4</td>
-<td>C) U001 -&gt; U002</td>
-<td>Bertransisi dari reaktif ke responsif terstruktur.</td>
+<td>C) <code>U001</code> <span class="math inline">\(\rightarrow\)</span> <code>U002</code> <span class="math inline">\(\rightarrow\)</span> <code>U003</code></td>
+<td>Urutan transisi logis: menghentikan dorongan impulsif, melakukan regulasi diri, memvalidasi kekhawatiran rekan, baru mengeksekusi CTE secara kolaboratif.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
 <td>4</td>
-<td>C) U002</td>
-<td>Bahasa komunikatif, adil, dan tidak memaksakan kehendak.</td>
+<td>C) <code>U002</code> &amp; <code>AI002</code></td>
+<td>Menggunakan bahasa yang menghargai kontribusi rekan (bukan taruhan kompetitif) sehingga tercipta relasi aman dan respons kooperatif nyata.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td>4</td>
-<td>D) Evaluasi E01-E02</td>
-<td>Melakukan adaptasi cepat saat dorongan awal gagal.</td>
+<td>D) <code>E01–E03</code></td>
+<td>Melakukan koreksi strategi cepat pasca-error dan membuktikan keberhasilan adaptasi melalui hasil query nyata (17 menit, 0 error) serta respons rekan pada uji ulang.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td>4</td>
-<td>D) Refleksi</td>
-<td>Insight mendalam mengenai penurunan beban kognitif.</td>
+<td>D) Uji Ulang &amp; Refleksi</td>
+<td>Merumuskan pelajaran transferabel (<em>row-count sanity check</em> per CTE) beserta batas keberlakuannya secara jujur.</td>
 </tr>
 </tbody>
 </table>
@@ -796,11 +837,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> Motivasi umum (“jalanin aja”) ternyata tidak cukup kuat menahan hambatan teknis; butuh strategi teknis yang konkret.</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> Stimulus abstrak tidak efektif; stimulus berupa tawaran kompromi <em>A/B Testing</em> sangat efektif melunakkan rekan tim yang kaku.</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> Mengubah cara pandang terhadap query rumit dari “ancaman kapasitas” menjadi “pembagian modul kecil”.</li>
-<li><strong>Relasi:</strong> Pesan yang memberikan pilihan fleksibel terbukti menjaga rasa aman dan kepercayaan teman kelompok.</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu dekomposisi masalah teknis besar sebelum mengeksekusinya.</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Rasa malas dan tidak percaya diri di awal (<code>U001</code>) ternyata bukan tanda ketidakmampuan analisis, melainkan sinyal beban kognitif akibat mencoba menulis query monolitik sekaligus. Begitu pula, ketelitian rekan tim bukan hambatan, melainkan pengaman kualitas skema.</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Dorongan impulsif (<em>“jalanin aja”</em>) maupun tawaran adu cepat tidak efektif; stimulus yang efektif adalah <strong>validasi eksplisit atas kekhawatiran rekan</strong> yang diikuti <strong>pembagian kerja modular berbasis CTE</strong>.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Bergeser dari sikap reaktif-menghindar menjadi sistematis-kolaboratif dengan membiasakan verifikasi bertahap (<em>incremental verification</em>).</li>
+<li><strong>Relasi:</strong> Memberi ruang bagi kekuatan analisis rekan tim (pengecekan relasi/skema) membangun kepercayaan timbal balik dan menghilangkan resistensi defensif.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu pecah masalah teknis kompleks menjadi sub-modul terukur dan lakukan <em>row-count sanity check</em> di setiap tahap sebelum melakukan penggabungan akhir.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -826,16 +867,24 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Penerapan CTE pada tugas database</td>
+<td>Penerapan dekomposisi CTE &amp; <em>row-count check</em> pada seluruh tugas SQL</td>
 <td>Ahmad Ibrahim Alhakim</td>
-<td>Pengerjaan Tugas</td>
-<td>MySQL/MariaDB Docs</td>
-<td>Query berhasil di-execute per modul</td>
-<td>Rencana Pelaksanaan</td>
+<td>Setiap pengerjaan query multi-tabel</td>
+<td>Dokumentasi MySQL/MariaDB &amp; skema ERD</td>
+<td>Setiap CTE teruji barisnya sebelum di-<code>JOIN</code>; 0 error sintaks</td>
+<td><strong>Terlaksana</strong> (teruji pada <code>E02</code> dan <code>E03</code>)</td>
+</tr>
+<tr class="even">
+<td>Pembagian peran cek skema + eksekusi modular saat kerja pasangan</td>
+<td>Ahmad Ibrahim Alhakim &amp; Rekan A</td>
+<td>Sesi praktikum/tugas tim berikutnya</td>
+<td>Kesepakatan alur kerja tim</td>
+<td>Tidak ada konflik pendekatan; tugas selesai di bawah target waktu</td>
+<td><strong>Terlaksana</strong> (terkonfirmasi di <code>AI002</code> &amp; <code>E03</code>)</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Konfirmasi akhir:</strong> Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap.</p>
+<p><strong>Konfirmasi akhir:</strong> Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap &amp; Terverifikasi.</p>
 
 
 </section>

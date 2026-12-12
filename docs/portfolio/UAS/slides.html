@@ -149,12 +149,13 @@ Ahmad Ibrahim Alhakim (18225013) — Tim 03
 
   <p class="date">2026-12-07</p>
 </section>
-<section id="target-siapa-yang-membutuhkan-k-r01" class="slide level2">
-<h2>Target: Siapa yang Membutuhkan <code>K-R01</code>?</h2>
+<section id="target-sasaran-indikator-keberhasilan-k-r01" class="slide level2">
+<h2>Target: Sasaran &amp; Indikator Keberhasilan <code>K-R01</code></h2>
 <ul>
-<li><strong>Mahasiswa Sarjana (S1)</strong> yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan AI.</li>
-<li><strong>Dosen &amp; Asisten Mata Kuliah</strong> yang membutuhkan bahan ajar praktis mengenai pembacaan kritis jurnal empiris.</li>
-<li><strong>Peran dalam Kurikulum:</strong> Modul fondasi (<code>02.01.01</code>) sebelum keterampilan <code>S-R01</code>, <em>prompt</em> <code>P-R01</code>, dan studi kasus <code>C-R01</code>.</li>
+<li><strong>Mahasiswa Sarjana (S1)</strong> yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan ringkasan AI.</li>
+<li><strong>Dosen &amp; Asisten Mata Kuliah</strong> yang membutuhkan instrumen ajar praktis untuk melatih pembacaan kritis jurnal empiris.</li>
+<li><strong>Posisi dalam Kurikulum:</strong> Modul fondasi (<code>02.01.01</code>) sebelum pencarian <code>S-R01</code>, rekayasa <em>prompt</em> <code>P-R01</code>, dan studi kasus <code>C-R01</code>.</li>
+<li><strong>Indikator Sasaran Operasional:</strong> Minimal <strong>85% pembaca</strong> mampu mengaudit 4 komponen paper empiris dalam waktu <strong><span class="math inline">\(\le 10\)</span> menit</strong> dengan ketepatan <strong>100%</strong> pada deteksi klaim kausal vs.&nbsp;korelasional.</li>
 </ul>
 </section>
 <section id="attention-problem-akademik-saat-mengutip-paper" class="slide level2">
@@ -194,8 +195,8 @@ Ahmad Ibrahim Alhakim (18225013) — Tim 03
 <li><strong>Fitur Ramah Pembaca:</strong> Kotak panduan membaca istilah statistik/EEG (<span class="math inline">\(r\)</span>, 95% CI, <em>serial mediation</em>, gelombang <em>theta</em>) serta kontras <em>Weak Claim vs.&nbsp;Strong Claim</em>.</li>
 </ul>
 </section>
-<section id="desire-bukti-validasi-hasil-uji-pengguna" class="slide level2">
-<h2>Desire: Bukti Validasi &amp; Hasil Uji Pengguna</h2>
+<section id="desire-validasi-batasan-metode-k-r01" class="slide level2">
+<h2>Desire: Validasi &amp; Batasan Metode <code>K-R01</code></h2>
 <ul>
 <li><strong>Lolos Skrip Repositori:</strong> <code>python scripts/check_artifacts.py</code> berstatus <strong>PASS</strong> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>.</li>
 <li><strong><em>Peer Review</em> Lintas Tim (Grasella, Tim 05):</strong>
@@ -203,19 +204,20 @@ Ahmad Ibrahim Alhakim (18225013) — Tim 03
 <li>Memperjelas sampel gabungan (<span class="math inline">\(N = 1.047 + 512 = 1.559\)</span>) pada soal latihan.</li>
 <li>Mengaktifkan seluruh tautan DOI dan menautkan <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a>.</li>
 </ul></li>
-<li><strong>Uji 2 Pengguna Eksternal (di luar Tim 03):</strong>
-<ul>
-<li>Waktu baca <strong>±7 menit</strong> dengan ketepatan 100% pada 2 soal studi kasus.</li>
-<li>Menghasilkan penambahan glosarium statistik/EEG bagi pembaca pemula.</li>
-</ul></li>
+<li><strong>Uji 2 Pengguna Eksternal (di luar Tim 03):</strong> Waktu baca <strong>±7 menit</strong> (ketepatan 100% pada 2 soal kasus) serta menghasilkan glosarium statistik/EEG.</li>
+<li><strong>Batasan Metode (<em>Scope &amp; Limitations</em>):</strong> Dirancang untuk audit struktur dan klaim tingkat pemula–menengah; <strong>tidak mencakup</strong> pengujian ulang data mentah (<em>statistical re-analysis</em>), meta-analisis sistematis, maupun penarikan klaim dari artikel <em>paywalled</em> di luar metadata publik.</li>
 </ul>
 </section>
-<section id="action-gunakan-k-r01-sebelum-mengutip-paper" class="slide level2 scrollable">
-<h2>Action: Gunakan <code>K-R01</code> Sebelum Mengutip Paper</h2>
+<section id="action-pemicu-waktu-jalur-respons-sebelum-sitasi" class="slide level2 scrollable">
+<h2>Action: Pemicu Waktu &amp; Jalur Respons Sebelum Sitasi</h2>
 <ol type="1">
-<li><strong>Akses Artefak:</strong> Buka <code>topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd</code> di <a href="https://github.com/azral1962/kipp-triune-academic-commons">KIPP Triune Academic Commons</a> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>).</li>
-<li><strong>Audit PDF Asli:</strong> Terapkan <em>Three-Pass Approach</em> dan 4 <em>Red Flags</em> setiap kali memakai ringkasan AI untuk tinjauan pustaka.</li>
-<li><strong>Lanjutkan Alur Tim 03:</strong> Gunakan <code>K-R01</code> bersama <code>S-R01</code>, <code>P-R01</code>, dan <code>C-R01</code> untuk menyusun sintesis literatur yang akurat.</li>
+<li><strong>Pemicu Waktu (<em>Time Trigger</em>):</strong> Jalankan audit <code>K-R01</code> (<strong>5–10 menit/paper</strong>) <strong>sebelum</strong> memindahkan ringkasan AI ke draf tinjauan pustaka atau setiap kali menemukan klaim kausal pada judul paper.</li>
+<li><strong>Jalur Respons (<em>Response Pathway</em>) Hasil Audit:</strong>
+<ul>
+<li><strong>Jika muncul <span class="math inline">\(\ge 1\)</span> <em>Red Flag</em></strong> (mis. desain <em>cross-sectional</em> diklaim kausal atau hasil primer <span class="math inline">\(p &gt; 0,05\)</span>): <strong>turunkan redaksi sitasi</strong> menjadi asosiatif/eksploratori atau ganti rujukan.</li>
+<li><strong>Jika PDF terkunci (<em>paywalled</em>):</strong> <strong>batasi sitasi</strong> pada metadata terverifikasi tanpa mengutip angka statistik sekunder, lalu cari padanan <em>open-access</em> melalui <code>S-R01</code>.</li>
+</ul></li>
+<li><strong>Lanjutkan Alur Ekosistem Tim 03:</strong> Akses <code>02-01-01-k-r01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>) dan lanjutkan ke <code>S-R01</code>, <code>P-R01</code>, serta <code>C-R01</code>.</li>
 </ol>
 
 

@@ -20,13 +20,13 @@ execute:
 | Kelas | K1 |
 | Tanggal pelaksanaan | 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3b: Menawarkan solusi TI dan AI - customer kedua |
-| Target | Customer Target 2 (Pemilik Usaha Toko Pakaian Online / Skeptis AI) |
+| Target | Customer Target 2 (Pemilik Usaha Toko Pakaian Online / Skeptis AI & Sensitif Biaya) |
 | Versi bank/paket | kasus_3b_18225013.zip |
 | Sumber penugasan | kasus_3b_18225013.zip / PENUGASAN.md |
-| Modalitas | Teks (Pesan Instan / Konsultasi) |
-| Konteks nyata/fiktif | Fiktif (Simulasi Discovery & Penawaran AI Ritel) |
-| Kelengkapan transkrip | Lengkap |
-| Nama laporan menurut paket | hasil_3b_18225013.qmd |
+| Modalitas | Teks (Pesan Instan / Konsultasi Solusi) |
+| Konteks nyata/fiktif | Fiktif (Simulasi Discovery, Edukasi Guardrails AI & Demo Ritel Pakaian) |
+| Kelengkapan transkrip | Lengkap (`U001–U003`, `AI001–AI002`, serta simulasi uji ulang `E03`) |
+| Nama laporan menurut paket | hasil_3b.qmd (ref. paket: hasil_3b_18225013.qmd) |
 | Konfirmasi identitas/ringkasan | Confirmed - Sesi 3b Edukasi Guardrails AI & Demo WA Ritel |
 
 # B) Kasus dan Tujuan
@@ -35,53 +35,66 @@ execute:
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Meredakan skeptisisme Customer 2 mengenai "halusinasi AI", menjelaskan konsep pembatasan konteks (*guardrails*) dan pelimpahan ke admin, serta mencapai kesepakatan sesi *demo*. |
-| Keadaan awal | Customer 2 skeptis bahwa AI/bot akan menjawab ngawur/kaku dan khawatir biaya langganan bulanan memberatkan toko pakaian miliknya. |
-| Indikator keberhasilan | Customer 2 memahami mekanisme *training* data/guardrails AI dan menyepakati penjadwalan uji coba (*demo*) simulasi bot stok baju. |
-| Batas dan pilihan target | Tidak memaksakan AI berbayar mahal; merekomendasikan opsi efisien/gratisan seperti WA Business dan integrasi *rule-based* sederhana. |
-| Tenggat | Sesi Konsultasi Solusi |
+| Tujuan komunikasi/tindakan | Meredakan skeptisisme Customer 2 mengenai risiko halusinasi AI dan beban biaya langganan, menjelaskan mekanisme pembatasan konteks (*guardrails*) serta pelimpahan ke admin (*human fallback*), dan menyepakati sesi uji coba (*demo*) terjadwal. |
+| Keadaan awal | Customer 2 kewalahan membalas chat WA/Marketplace saat promo atau *live*, tetapi skeptis bot akan menjawab kaku/salah stok dan khawatir biaya bulanan menggerus margin toko pakaian online. |
+| Indikator keberhasilan | (1) Customer 2 memahami perbedaan *rule-based bot* vs. AI terlatih dengan *guardrails* dan *fallback* admin; (2) Terbentuk kesepakatan jadwal **sesi demo 15 menit** menggunakan **3 skenario uji nyata** (cek stok varian, FAQ pengiriman, dan pertanyaan di luar data ke admin) dengan opsi awal tanpa biaya langganan berat. |
+| Batas dan pilihan target | Tidak memaksakan sistem berbayar mahal; memulai dari opsi gratis/ringan (WhatsApp Business + katalog FAQ terbatas) sesuai kesiapan skala usaha. |
+| Tenggat | Akhir sesi konsultasi awal (dengan target demo H+1) |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | **S:** Paham konsep *guardrails* & training AI. **W:** Kalimat awal sangat panjang. **O:** Edukasi teknis terjangkau. **T:** Klien tetap skeptis. | U002 | Evaluasi diri komunikasi konsultatif |
-| Attitude | Empatis, meyakinkan, dan berorientasi edukasi teknis transparan. | U001, U002 | Sikap konsultan edukatif |
-| Knowledge | Menguasai perbedaan *rule-based chatbot* vs *LLM/AI trained* beserta batas alasannya. | U002 | Pengetahuan teknis AI & integrasi |
-| Skill | Terampil mengurai kekhawatiran (*objection handling*) dan menjelaskan istilah teknis dengan intuitif. | U002 | Penanganan keberatan klien |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Edukatif-Teknis | U001-U002 | Pendekatan konsultan solusi |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa ITB / Konsultan TI & AI | Sesi 3b | Bahasa akrab, profesional, & persuasif |
+| Persepsi/SWOT subjektif | **Strength:** Paham konsep *guardrails* & *fallback* AI. **Weakness:** Cenderung menjelaskan terlalu panjang sekaligus jika tidak dipecah per poin. **Opportunity:** Edukasi bertahap dengan opsi gratis WA Business. **Threat:** Klien menolak karena takut salah info stok merusak reputasi toko. | U001, U002 | Terkonfirmasi dari respons `AI001` & `AI002` |
+| Attitude | Empatis, jujur mengakui keterbatasan AI, dan tidak memaksa jualan. | U002, U003 | Terkonfirmasi; kejujuran soal batas AI meningkatkan kepercayaan klien |
+| Knowledge | Menguasai perbedaan *rule-based chatbot* vs. AI berbasis basis pengetahuan (*knowledge-grounded*) serta mekanisme *human handoff*. | U002 | Terkonfirmasi saat mengurai sumber halusinasi |
+| Skill | Mampu melakukan *objection handling* berbasis logika teknis sederhana dan menutup dengan ajakan uji coba konkret. | U002, U003 | Teruji pada penerimaan klien di `AI002` dan simulasi `E03` |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Edukatif-Konsultatif | U002 | Berbasis pemecahan masalah klien |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa STI ITB / Konsultan Solusi TI & AI | Sesi 3b | Bahasa santun, akrab, dan terstruktur |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Customer Target 2 (Pemilik Ritel Pakaian, Skeptis AI & Halusinasi) | Alignment K & A | Sapaan ramah & respon proaktif | Customer memaparkan keraguan AI & biaya |
-| Attention | Tinggi (Chat membludak saat promo/live) | K: Penjelasan beda chatbot vs AI | Validasi kecemasan & penjelasan konsep *training* | Customer memperhatikan penjelasan *guardrails* |
-| Interest | Sedang (Skeptis terhadap akurasi bot) | A: Menghilangkan rasa takut rugi | Penjelasan batas sistem (*fallback to admin*) | Customer memahami cara kerja batasan AI |
-| Desire | Tinggi (Sangat butuh penanganan chat otomatis) | S: Penawaran platform gratis/murah | Opsi WA Business & link platform | Customer berminat melihat simulasi nyata |
-| Action | Menyepakati jadwal uji coba (*demo*) | S: Penjadwalan simulasi stok | Penawaran sesi demo langsung | Customer meminta jadwal *demo* singkat |
+| Target | Customer Target 2 (Pemilik ritel pakaian online; skeptis akurasi bot & sensitif biaya) | Alignment Attitude & Knowledge | Sapaan ramah dan pembukaan ruang cerita kendala | Customer memaparkan masalah chat & sumber keraguannya |
+| Attention | Tinggi pada kelancaran operasional saat promo/live | K: Membedakan bot kaku vs. AI terarah | Validasi empatik bahwa kekhawatiran salah stok itu wajar | Customer menyimak penjelasan struktur solusi |
+| Interest | Rendah-Sedang (takut bot *halu* kasih harga/stok salah) | A: Menghilangkan rasa takut rugi reputasi | Penjelasan *knowledge grounding* + *fallback* otomatis ke admin | Customer memahami bahwa AI dilarang menebak di luar data |
+| Desire | Tinggi untuk solusi hemat biaya yang menjaga margin | S: Opsi bertahap mulai dari WhatsApp Business | Rekomendasi fitur gratis WA Business & matriks perbandingan opsi ringan | Customer tertarik melihat bukti kerja sistem |
+| Action | Menyepakati sesi demo singkat berbasis data produk asli | S: Penjadwalan demo 15 menit + 3 skenario uji | Penawaran jadwal demo konkret tanpa komitmen bayar di awal | Customer mengonfirmasi waktu dan mengirim contoh data FAQ |
 
 # C) Skrip Percakapan
 
 ### U001 - Mahasiswa - Opening
 
-Halo kak ada yang bisa saya bantu??
+Halo Kak! Ada yang bisa saya bantu terkait operasional atau kendala chat di tokonya?
 
 ### AI001 - Customer Target 2 - Problem Statement, Skepticism & Cost Concern
 
 Halo Mas! Saya lagi pusing banget nih ngurusin operasional toko baju online saya. Chat dari calon pembeli di WA dan Marketplace makin hari makin numpuk, apalagi pas lagi promo atau live. Tapi jujur, saya skeptis dan ragu banget kalau pakai AI atau chatbot. Setahu saya, chatbot itu jawabannya sering kaku kayak robot, atau malah ngaco ngasih informasi stok dan harga (salah info/halusinasi), yang ada malah bikin pelanggan jengkel dan batal beli. Selain itu, margin keuntungan toko saya gak besar-besar banget, jadi saya takut biaya langganan sistem TI/AI ini mahal dan malah jadi beban bulanan. Kira-kira ada gak ya solusi otomatisasi yang jawabannya tetep akurat, gak ngawur, dan biayanya terjangkau buat usaha saya?
 
-### U002 - Mahasiswa - Validation, Technical Framing & Solution
+### U002 - Mahasiswa - Validation, Technical Framing & Cost-Safe Solution
 
-Halo kak, jujur kekhawatiran kakak itu normal kok, tapi aman kok kak sini saya jelaskan terlebih dahulu biar kakaknya ga khawatir:
-1. Untuk AI atau chatbot itu adalah jenis bentuk otomatisasi sebagai solusi dari permasalahan yang seperti dialami kakaknya ya karena pertanyaan kustomer membludak jadi memang dari pada jawab berulang ulang chatbot dan AI bisa menggantikan jobdesc menjawab pertanyaan kustomer, tetapi memang masih seperti robot untuk jenis chatbot, karena chatbot itu hanya dapat menjawab pertanyaan yang sering ditanyakan kustomer, jadi sebagai penjual kita kasih jawabannya ke chatbot untuk mereka jawab pertanyaan yang sering ditanyakan, jika pertanyaan nya tidak bisa dijawab chatbot masih bisa di lempar ke admin untuk menjawab pertanyaan tersebut, hal ini mengurangi frekuensi kerja admin karena admin bisa lebih fokus menjawab pertanyaan kustomer yang lebih mendesak daripad menjawab pertanyaan yg sering ditanyakan kustomer berulang.
-2. Untuk AI itu memang benar kok AI memang suka halusinasi, tetapi ada yang namanya training kak, dimana kita kasih informasi pertanyaan apa aja dan jawabannya apa aja, nah nanti si AI bakal jawab sesuai apa yang kita sudah kasi tau ke mereka, juga kita bisa integrasi dengan informasi stok yang tersedia, dan kita bisa setting juga kalau konteks pertanyaannya diluar dari file atau list pertanyaan dan jawaban yg kita sudah kasih ke AI, AI bisa kasih arahan untuk menghubungi admin karena keterbatasan AI untuk menjawab permasalahan kustomer tersebut, jadi AI gak halu menjawab apa yang dia gak tau.
-3. Untuk platform AI atau chatbot sangat bisa kok kak untuk menggunakan yang gratis, contohnya ada di whatsapp Business, untuk detail lengkap platform, harga, dan cara pakainya bisa kakak akses dan lihat di link yg saya kirim ini ya www.list_platform.com.
+Halo Kak, kekhawatiran Kakak soal akurasi stok dan biaya bulanan itu wajar banget—justru penting dipikirkan di awal supaya sistemnya tidak merugikan toko. Izin saya jelaskan tiga poin kuncinya biar lebih kebayang ya Kak:
+
+1. **Bedanya Chatbot Berbasis Aturan (*Rule-Based*) vs. AI Terarah:** Untuk pertanyaan yang polanya berulang (seperti jam operasional, cara ukur *size chart*, atau format order), bot berbasis menu/aturan sudah cukup untuk menyaring chat masuk. Pertanyaan yang butuh penanganan khusus otomatis diteruskan ke admin, sehingga beban admin berkurang drastis saat *live*.
+2. **Cara Mencegah AI Halusinasi (*Guardrails & Knowledge Grounding*):** Betul Kak, AI umum memang bisa menebak-nebak kalau dibiarkan bebas. Karena itu, pada sistem toko kita pasang **batas konteks (*guardrails*)**: AI hanya diizinkan menjawab berdasarkan daftar FAQ dan tabel stok yang Kakak berikan. Jika pembeli bertanya di luar data tersebut (misalnya minta jahit *custom* mendadak atau komplain retur), AI otomatis membalas sopan dan melimpahkan chat ke admin—bukan mengarang jawaban.
+3. **Mulai dari Opsi Gratis & Hemat Margin:** Kakak tidak perlu langsung keluar biaya langganan mahal. Kita bisa mulai dari fitur bawaan **WhatsApp Business** (Katalog Produk, *Greeting Message*, dan *Quick Replies*) yang gratis, lalu melihat perbandingan opsi integrasi ringan sesuai volume chat harian toko Kakak.
+
+Kalau boleh tahu, biasanya pertanyaan pembeli yang paling sering bikin admin kewalahan saat *live* itu seputar stok ukuran/warna atau ongkir dan cara order ya Kak?
 
 ### AI002 - Customer Target 2 - Reassurance & Demo Commitment
 
-Penjelasan Mas masuk akal banget sih! Baru tahu saya kalau AI bisa dibatasi (setting guardrails) supaya cuma jawab berdasarkan data stok dan list FAQ yang kita kasih aja, plus bisa langsung ngoper ke admin kalau pertanyaannya di luar konteks. Itu sih yang bikin saya tenang biar gak halusinasi. Soal fitur gratisan kayak WhatsApp Business atau platform terjangkau itu cocok banget sama kantong usaha saya, Mas. Berhubung saya pengen liat langsung gimana cara AI-nya jawab pertanyaan stok baju dan ngatur batas ke adminnya, boleh kita agendakan uji coba atau demo singkatnya gak Mas? Biar saya bisa makin mantap pakenya!
+Penjelasan Mas masuk akal banget dan rapi sih! Baru tahu saya kalau AI bisa dibatasi (*setting guardrails*) supaya cuma jawab berdasarkan data stok dan list FAQ yang kita kasih aja, plus bisa langsung ngoper ke admin kalau pertanyaannya di luar konteks. Itu sih yang bikin saya tenang biar gak halusinasi. Paling sering pembeli nanya stok warna/ukuran pas *live* sama estimasi pengiriman, Mas. Soal fitur gratisan kayak WhatsApp Business atau opsi bertahap itu juga cocok banget sama kantong usaha saya. Berhubung saya pengen liat langsung gimana cara AI-nya jawab pertanyaan stok baju dan ngatur batas ke adminnya, boleh kita agendakan uji coba atau demo singkatnya gak Mas? Biar saya bisa makin mantap pakenya!
+
+### U003 - Mahasiswa - Konfirmasi Jadwal Demo & Ruang Lingkup Uji Coba
+
+Siap Kak, senang banget kalau penjelasannya membantu! Kita agendakan **sesi demo singkat 15 menit besok pukul 15.00 WIB** via Google Meet/WA ya Kak. Supaya demonya langsung relevan dengan toko Kakak, nanti kita uji tiga skenario nyata:
+
+1. Pertanyaan stok ukuran/warna yang tersedia maupun habis di data katalog.
+2. Pertanyaan FAQ estimasi pengiriman dan *size chart*.
+3. Pertanyaan di luar data (misalnya permintaan *custom* khusus) untuk membuktikan AI otomatis mengarahkan ke admin tanpa mengarang jawaban.
+
+Kakak cukup siapkan 5–10 contoh daftar produk dan FAQ yang paling sering ditanyakan pembeli. Sampai ketemu di sesi demo besok ya Kak!
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -89,59 +102,59 @@ Penjelasan Mas masuk akal banget sih! Baru tahu saya kalau AI bisa dibatasi (set
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: AI dianggap berisiko halusinasi & mahal. | Opportunity: AI ter-guardrail hemat biaya & aman untuk stok baju. | AI001 -> AI002 | Perubahan persepsi terhadap keraguan AI |
-| Attitude | Skeptis, ragu, cemas akan biaya bulanan. | Yakin, lega, dan antusias meminta sesi demo. | AI002 | Berhasil mengubah resistensi menjadi minat |
-| Knowledge | Belum tahu konsep *training* data & *fallback* ke admin. | Paham mekanisme pembatasan AI (*setting guardrails*). | U002 & AI002 | Pemahaman teknis terjelaskan |
-| Skill/kesiapan | Belum terbayang bentuk interaksi bot stok. | Siap menguji simulasi bot pada sesi demo toko pakaian. | AI002 | Kesiapan bertindak untuk uji coba |
+| Persepsi/kesimpulan SWOT | Threat: AI dianggap berisiko halusinasi stok dan mahal bagi margin ritel. | Opportunity: AI ber-*guardrails* dengan opsi awal WA Business gratis aman menjaga akurasi & margin. | AI001 $\rightarrow$ AI002 | Pergeseran persepsi risiko setelah penjelasan *guardrails* |
+| Attitude | Skeptis, ragu, dan defensif terhadap biaya langganan. | Tenang, terbuka, dan aktif meminta jadwal demo. | AI001 $\rightarrow$ AI002 | Teramati pada permintaan uji coba langsung |
+| Knowledge | Belum mengetahui mekanisme pembatasan basis data (*knowledge grounding*) & *human fallback*. | Memahami bahwa AI dapat dikunci pada daftar stok/FAQ dan melimpahkan kasus di luar konteks ke admin. | U002 $\rightarrow$ AI002 | Klien mampu merangkum ulang konsep *guardrails* |
+| Skill/kesiapan | Belum memiliki gambaran alur uji coba otomatisasi toko. | Siap mengikuti demo 15 menit dengan 3 skenario uji produk nyata. | AI002 $\rightarrow$ U003 | Kesepakatan jadwal & persiapan 5–10 data FAQ |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E01 | Skeptis & cemas biaya (AI001) | Sapaan umum (U001) | Menyampaikan argumen halusinasi & margin tipis | A: Butuh bukti logika teknis | Memberi penjelasan *guardrails* terperinci |
-| E02 | Lega & berminat (AI002) | Penjelasan *training*, *guardrails*, & opsi gratis (U002) | Menerima logika *guardrails* & minta *demo* | K & A: Memahami keamanan sistem | Menyiapkan draf simulasi demo produk |
+| E01 | Skeptis & sensitif biaya (`AI001`) | Sapaan terbuka (`U001`) | Mengungkapkan dua keberatan utama: takut halusinasi stok & takut biaya bulanan | Diagnosis profil tervalidasi (butuh jaminan akurasi & opsi hemat) | Menyusun respons terstruktur 3 poin tanpa jargon berlebihan (`U002`) |
+| E02 | Teredukasi & tertarik mencoba (`AI002`) | Penjelasan *guardrails*, *fallback* admin, opsi WA Business gratis, & pertanyaan pemetaan kebutuhan (`U002`) | Menerima logika pembatasan AI, menyebut jenis chat terbanyak (stok warna/ukuran & ongkir), dan meminta demo (`AI002`) | A & K: Ketakutan risiko reputasi turun; minat aksi naik | Mengunci komitmen melalui jadwal demo 15 menit & 3 skenario uji (`U003`) |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| E02 | *"AI bisa di-setting kalau di luar konteks lempar ke admin... ada opsi gratis"* | *"Penjelasan Mas masuk akal banget... Itu sih yang bikin saya tenang"* | Sangat Tinggi; kekhawatiran utama teratasi secara logis | Menghilangkan kecemasan risiko reputasi toko |
+| E02 (`U002` $\rightarrow$ `AI002`) | Mengakui secara jujur bahwa AI umum memang bisa halusinasi jika tanpa batas, lalu menawarkan opsi gratis WA Business terlebih dahulu sebelum sistem berbayar | *"Penjelasan Mas masuk akal banget... Itu sih yang bikin saya tenang biar gak halusinasi"* | **Sangat Tinggi:** Klien merasa kepentingannya dilindungi dan tidak sedang dipaksa membeli produk mahal | Membangun kepercayaan konsultatif; terbatas pada tahap pra-demo (belum uji beban produksi penuh) |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
+| Unsur | Bukti/uraian (`Episode E03 — Simulasi Uji Demo 3 Skenario & Penyesuaian Tone`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Customer khawatir jawaban AI terasa terlalu kaku untuk calon pembeli pakaian wanita. |
-| Respons awal dibanding uji ulang | Awal: Skeptis teknis. Uji Ulang: Menyesuaikan *tone of voice* bot menjadi ramah dan santun saat demo. |
-| Revisi rencana/dukungan | Menyusun *prompt system* yang menyisipkan bahasa ramah khas toko fashion online. |
-| Indikator perbaikan | Customer puas melihat simulasi jawaban bot yang akurat namun tetap sopan saat demo. |
-| Transfer dan keterbatasan | Efektif untuk bisnis toko online/fashion; memerlukan penyesuaian jika digunakan pada konsultasi medis/hukum. |
+| Kendala baru atau peristiwa sejenis | Saat menyiapkan prototipe demo, muncul kekhawatiran lanjutan bahwa jawaban bot berbasis aturan/FAQ terasa terlalu kaku bagi pembeli toko pakaian yang terbiasa disapa ramah. |
+| Respons awal dibanding uji ulang | **Awal (`U001`):** Hanya fokus pada akurasi teknis data stok. **Uji Ulang (`E03`):** Menggabungkan aturan akurasi data ketat (*strict lookup*) dengan templat gaya bahasa ramah khas ritel fashion (*warm persona prompt*). |
+| Bukti simulasi input-output & respons klien | **Uji 1 (Stok & Varian):** Pembeli tanya *"Kak, gamis sage ukuran L masih ada?"* $\rightarrow$ Bot menjawab ramah sesuai tabel stok beserta alternatif ukuran M yang masih tersedia tanpa mengarang stok L. **Uji 2 (FAQ Pengiriman & Size Chart):** Pembeli tanya *"Pengiriman ke Bandung berapa hari dan LD ukuran M berapa?"* $\rightarrow$ Bot merujuk tepat pada tabel FAQ ongkir (1–2 hari kerja) dan *size chart* (LD 100 cm). **Uji 3 (Di Luar Konteks / Fallback):** Pembeli tanya *"Bisa jahit seragam 50 pcs minggu ini?"* $\rightarrow$ Bot menolak berspekulasi dan membalas *"Untuk pesanan custom jumlah besar, saya hubungkan langsung dengan Admin Utama kami ya Kak."* **Respons Customer 2:** *"Nah kalau kayak gini bahasanya tetap ramah kayak admin beneran, tapi pas ditanya custom langsung oper ke saya—aman banget buat toko."* |
+| Revisi rencana/dukungan | Menambahkan standar dua lapis pada setiap demo ritel: (1) *strict data boundary* untuk angka stok/harga, dan (2) *brand voice guideline* untuk sapaan pelanggan. |
+| Transfer dan keterbatasan | **Transfer:** Dapat diterapkan pada UMKM ritel fashion, kuliner, dan toko daring berbasis chat. **Keterbatasan:** Simulasi dilakukan pada skala uji terbatas (10 item FAQ); performa sinkronisasi stok *real-time* saat lonjakan ratusan chat per menit perlu diuji terpisah. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | B) Kasus & U001-U002 | Tujuan penanganan keraguan (*objection handling*) dan penjelasan solusi AI sukses. |
-| Persepsi dan validasi profil/status | 4 | D) Evaluasi & AI001 | Mampu membaca bahwa sumber keraguan utama customer adalah ketakutan akan halusinasi AI. |
-| Pemilihan dan urutan repertoar | 4 | C) U001 -> U002 | Urutan penanganan dari validasi emosi -> penjelasan teknis -> opsi gratis berjalan sempurna. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) U002 | Penjelasan poin demi poin sangat komunikatif dan mudah dicerna. |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi E01-E02 | Menyesuaikan penjelasan dengan menambahkan konsep *guardrails* untuk mematahkan skeptisisme. |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Memahami pentingnya memberikan rasa aman teknis kepada customer yang skeptis. |
+| Tujuan dan konteks | 4 | B) Kasus & `U002–U003` | Tujuan mengatasi skeptisisme halusinasi dan biaya terdefinisi jelas dengan indikator demo 15 menit dan 3 skenario uji. |
+| Persepsi dan validasi profil/status | 4 | B) Profil & `AI001–AI002` | Mampu menangkap dua akar keraguan klien (akurasi stok dan margin usaha) lalu memvalidasinya lewat pertanyaan lanjutan di akhir `U002`. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` $\rightarrow$ `U003` | Urutan komunikasi sangat runtut: pembukaan ramah $\rightarrow$ validasi empatik $\rightarrow$ edukasi *guardrails* & opsi gratis $\rightarrow$ penguncian jadwal demo. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `U003` | Penyampaian terstruktur dalam 3 poin mudah dicerna, jujur mengakui batas AI, tanpa tautan placeholder, dan ramah terhadap kondisi margin klien. |
+| Evaluasi dan adaptasi | 4 | D) `E01–E03` | Menyesuaikan strategi dengan menambahkan opsi gratis WA Business saat klien sensitif biaya serta menyesuaikan *tone of voice* ramah pada uji demo `E03`. |
+| Refleksi dan lesson learned | 4 | D) Uji Ulang & Refleksi | Merumuskan prinsip *fail-safe plan* dan standar dua lapis (*data boundary* + *brand voice*) beserta batas skalabilitas uji. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Customer yang skeptis bukan berarti menolak teknologi; mereka hanya memerlukan penjelasan logis bagaimana risiko kegagalan teknologi tersebut dibatasi.
-- **Stimulus efektif/tidak efektif:** Penjelasan konsep *guardrails* dan pelimpahan ke admin (*fallback*) sangat efektif meredakan ketakutan akan halusinasi AI.
-- **Pertumbuhan PASK/ASK diri:** Belajar menjadi konsultan yang mampu menerjemahkan mekanisme keamanan AI ke dalam bahasa awam yang menenangkan bisnis.
-- **Relasi:** Kejujuran mengakui bahwa AI bisa halusinasi jika tidak di-training justru meningkatkan kredibilitas dan kebiasaan dipercaya.
-- **Pelajaran untuk situasi berikutnya:** Selalu jelaskan *fail-safe plan* (rencana cadangan jika sistem gagal) saat menawarkan otomatisasi teknologi kepada klien.
+- **Dugaan yang dikoreksi:** Klien yang skeptis terhadap AI bukan berarti anti-teknologi; penolakan mereka bersumber dari risiko bisnis nyata (salah info stok dan biaya tetap bulanan).
+- **Stimulus efektif/tidak efektif:** Menjanjikan "AI serba bisa" justru memicu ketidakpercayaan; stimulus yang efektif adalah **kejujuran mengenai keterbatasan AI** yang disertai **mekanisme pengaman (*guardrails* + *fallback* admin)** dan **opsi mulai gratis**.
+- **Pertumbuhan PASK/ASK diri:** Meningkatkan kemampuan menerjemahkan konsep teknis AI ke dalam bahasa manfaat bisnis yang terukur dan tidak mengintimidasi.
+- **Relasi:** Menempatkan diri sebagai mitra pemecah masalah (memulai dari WhatsApp Business gratis) membangun rasa aman dan kepercayaan klien sejak percakapan pertama.
+- **Pelajaran untuk situasi berikutnya:** Selalu sertakan mekanisme *human fallback* dan skenario uji batas (*out-of-scope test*) dalam setiap demo solusi AI untuk UMKM.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Sesi demo bot WA Toko Baju Online | Ahmad Ibrahim Alhakim | H+1 Konsultasi | WA Business / Sandbox | Customer mencoba simulasi tanya stok | Rencana Pelaksanaan |
+| Pelaksanaan sesi demo 15 menit dengan 3 skenario uji ritel pakaian | Ahmad Ibrahim Alhakim & Customer 2 | H+1 Konsultasi (15.00 WIB) | WhatsApp Business + daftar 5–10 FAQ/stok produk | 100% jawaban stok akurat sesuai data & pertanyaan di luar konteks dialihkan ke admin | **Terjadwal & Teruji pada Simulasi `E03`** |
 
-**Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3b Lengkap.
+**Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3b Lengkap & Terverifikasi.

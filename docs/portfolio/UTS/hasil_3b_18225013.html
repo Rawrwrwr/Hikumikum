@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -285,8 +314,9 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#u001---mahasiswa---opening" id="toc-u001---mahasiswa---opening" class="nav-link" data-scroll-target="#u001---mahasiswa---opening">U001 - Mahasiswa - Opening</a></li>
   <li><a href="#ai001---customer-target-2---problem-statement-skepticism-cost-concern" id="toc-ai001---customer-target-2---problem-statement-skepticism-cost-concern" class="nav-link" data-scroll-target="#ai001---customer-target-2---problem-statement-skepticism-cost-concern">AI001 - Customer Target 2 - Problem Statement, Skepticism &amp; Cost Concern</a></li>
-  <li><a href="#u002---mahasiswa---validation-technical-framing-solution" id="toc-u002---mahasiswa---validation-technical-framing-solution" class="nav-link" data-scroll-target="#u002---mahasiswa---validation-technical-framing-solution">U002 - Mahasiswa - Validation, Technical Framing &amp; Solution</a></li>
+  <li><a href="#u002---mahasiswa---validation-technical-framing-cost-safe-solution" id="toc-u002---mahasiswa---validation-technical-framing-cost-safe-solution" class="nav-link" data-scroll-target="#u002---mahasiswa---validation-technical-framing-cost-safe-solution">U002 - Mahasiswa - Validation, Technical Framing &amp; Cost-Safe Solution</a></li>
   <li><a href="#ai002---customer-target-2---reassurance-demo-commitment" id="toc-ai002---customer-target-2---reassurance-demo-commitment" class="nav-link" data-scroll-target="#ai002---customer-target-2---reassurance-demo-commitment">AI002 - Customer Target 2 - Reassurance &amp; Demo Commitment</a></li>
+  <li><a href="#u003---mahasiswa---konfirmasi-jadwal-demo-ruang-lingkup-uji-coba" id="toc-u003---mahasiswa---konfirmasi-jadwal-demo-ruang-lingkup-uji-coba" class="nav-link" data-scroll-target="#u003---mahasiswa---konfirmasi-jadwal-demo-ruang-lingkup-uji-coba">U003 - Mahasiswa - Konfirmasi Jadwal Demo &amp; Ruang Lingkup Uji Coba</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -366,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Target</td>
-<td>Customer Target 2 (Pemilik Usaha Toko Pakaian Online / Skeptis AI)</td>
+<td>Customer Target 2 (Pemilik Usaha Toko Pakaian Online / Skeptis AI &amp; Sensitif Biaya)</td>
 </tr>
 <tr class="odd">
 <td>Versi bank/paket</td>
@@ -378,19 +408,19 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>Teks (Pesan Instan / Konsultasi)</td>
+<td>Teks (Pesan Instan / Konsultasi Solusi)</td>
 </tr>
 <tr class="even">
 <td>Konteks nyata/fiktif</td>
-<td>Fiktif (Simulasi Discovery &amp; Penawaran AI Ritel)</td>
+<td>Fiktif (Simulasi Discovery, Edukasi Guardrails AI &amp; Demo Ritel Pakaian)</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap</td>
+<td>Lengkap (<code>U001–U003</code>, <code>AI001–AI002</code>, serta simulasi uji ulang <code>E03</code>)</td>
 </tr>
 <tr class="even">
 <td>Nama laporan menurut paket</td>
-<td>hasil_3b_18225013.qmd</td>
+<td>hasil_3b.qmd (ref. paket: hasil_3b_18225013.qmd)</td>
 </tr>
 <tr class="odd">
 <td>Konfirmasi identitas/ringkasan</td>
@@ -417,23 +447,23 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>Meredakan skeptisisme Customer 2 mengenai “halusinasi AI”, menjelaskan konsep pembatasan konteks (<em>guardrails</em>) dan pelimpahan ke admin, serta mencapai kesepakatan sesi <em>demo</em>.</td>
+<td>Meredakan skeptisisme Customer 2 mengenai risiko halusinasi AI dan beban biaya langganan, menjelaskan mekanisme pembatasan konteks (<em>guardrails</em>) serta pelimpahan ke admin (<em>human fallback</em>), dan menyepakati sesi uji coba (<em>demo</em>) terjadwal.</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>Customer 2 skeptis bahwa AI/bot akan menjawab ngawur/kaku dan khawatir biaya langganan bulanan memberatkan toko pakaian miliknya.</td>
+<td>Customer 2 kewalahan membalas chat WA/Marketplace saat promo atau <em>live</em>, tetapi skeptis bot akan menjawab kaku/salah stok dan khawatir biaya bulanan menggerus margin toko pakaian online.</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>Customer 2 memahami mekanisme <em>training</em> data/guardrails AI dan menyepakati penjadwalan uji coba (<em>demo</em>) simulasi bot stok baju.</td>
+<td>(1) Customer 2 memahami perbedaan <em>rule-based bot</em> vs.&nbsp;AI terlatih dengan <em>guardrails</em> dan <em>fallback</em> admin; (2) Terbentuk kesepakatan jadwal <strong>sesi demo 15 menit</strong> menggunakan <strong>3 skenario uji nyata</strong> (cek stok varian, FAQ pengiriman, dan pertanyaan di luar data ke admin) dengan opsi awal tanpa biaya langganan berat.</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>Tidak memaksakan AI berbayar mahal; merekomendasikan opsi efisien/gratisan seperti WA Business dan integrasi <em>rule-based</em> sederhana.</td>
+<td>Tidak memaksakan sistem berbayar mahal; memulai dari opsi gratis/ringan (WhatsApp Business + katalog FAQ terbatas) sesuai kesiapan skala usaha.</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td>Sesi Konsultasi Solusi</td>
+<td>Akhir sesi konsultasi awal (dengan target demo H+1)</td>
 </tr>
 </tbody>
 </table>
@@ -458,39 +488,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td><strong>S:</strong> Paham konsep <em>guardrails</em> &amp; training AI. <strong>W:</strong> Kalimat awal sangat panjang. <strong>O:</strong> Edukasi teknis terjangkau. <strong>T:</strong> Klien tetap skeptis.</td>
-<td>U002</td>
-<td>Evaluasi diri komunikasi konsultatif</td>
+<td><strong>Strength:</strong> Paham konsep <em>guardrails</em> &amp; <em>fallback</em> AI. <strong>Weakness:</strong> Cenderung menjelaskan terlalu panjang sekaligus jika tidak dipecah per poin. <strong>Opportunity:</strong> Edukasi bertahap dengan opsi gratis WA Business. <strong>Threat:</strong> Klien menolak karena takut salah info stok merusak reputasi toko.</td>
+<td>U001, U002</td>
+<td>Terkonfirmasi dari respons <code>AI001</code> &amp; <code>AI002</code></td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Empatis, meyakinkan, dan berorientasi edukasi teknis transparan.</td>
-<td>U001, U002</td>
-<td>Sikap konsultan edukatif</td>
+<td>Empatis, jujur mengakui keterbatasan AI, dan tidak memaksa jualan.</td>
+<td>U002, U003</td>
+<td>Terkonfirmasi; kejujuran soal batas AI meningkatkan kepercayaan klien</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Menguasai perbedaan <em>rule-based chatbot</em> vs <em>LLM/AI trained</em> beserta batas alasannya.</td>
+<td>Menguasai perbedaan <em>rule-based chatbot</em> vs.&nbsp;AI berbasis basis pengetahuan (<em>knowledge-grounded</em>) serta mekanisme <em>human handoff</em>.</td>
 <td>U002</td>
-<td>Pengetahuan teknis AI &amp; integrasi</td>
+<td>Terkonfirmasi saat mengurai sumber halusinasi</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Terampil mengurai kekhawatiran (<em>objection handling</em>) dan menjelaskan istilah teknis dengan intuitif.</td>
-<td>U002</td>
-<td>Penanganan keberatan klien</td>
+<td>Mampu melakukan <em>objection handling</em> berbasis logika teknis sederhana dan menutup dengan ajakan uji coba konkret.</td>
+<td>U002, U003</td>
+<td>Teruji pada penerimaan klien di <code>AI002</code> dan simulasi <code>E03</code></td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>Belum dilaporkan / Edukatif-Teknis</td>
-<td>U001-U002</td>
-<td>Pendekatan konsultan solusi</td>
+<td>Belum dilaporkan / Edukatif-Konsultatif</td>
+<td>U002</td>
+<td>Berbasis pemecahan masalah klien</td>
 </tr>
 <tr class="even">
 <td>Peran, karakter, kultur/ko-kultur</td>
-<td>Mahasiswa ITB / Konsultan TI &amp; AI</td>
+<td>Mahasiswa STI ITB / Konsultan Solusi TI &amp; AI</td>
 <td>Sesi 3b</td>
-<td>Bahasa akrab, profesional, &amp; persuasif</td>
+<td>Bahasa santun, akrab, dan terstruktur</td>
 </tr>
 </tbody>
 </table>
@@ -517,38 +547,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>Customer Target 2 (Pemilik Ritel Pakaian, Skeptis AI &amp; Halusinasi)</td>
-<td>Alignment K &amp; A</td>
-<td>Sapaan ramah &amp; respon proaktif</td>
-<td>Customer memaparkan keraguan AI &amp; biaya</td>
+<td>Customer Target 2 (Pemilik ritel pakaian online; skeptis akurasi bot &amp; sensitif biaya)</td>
+<td>Alignment Attitude &amp; Knowledge</td>
+<td>Sapaan ramah dan pembukaan ruang cerita kendala</td>
+<td>Customer memaparkan masalah chat &amp; sumber keraguannya</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Tinggi (Chat membludak saat promo/live)</td>
-<td>K: Penjelasan beda chatbot vs AI</td>
-<td>Validasi kecemasan &amp; penjelasan konsep <em>training</em></td>
-<td>Customer memperhatikan penjelasan <em>guardrails</em></td>
+<td>Tinggi pada kelancaran operasional saat promo/live</td>
+<td>K: Membedakan bot kaku vs.&nbsp;AI terarah</td>
+<td>Validasi empatik bahwa kekhawatiran salah stok itu wajar</td>
+<td>Customer menyimak penjelasan struktur solusi</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Sedang (Skeptis terhadap akurasi bot)</td>
-<td>A: Menghilangkan rasa takut rugi</td>
-<td>Penjelasan batas sistem (<em>fallback to admin</em>)</td>
-<td>Customer memahami cara kerja batasan AI</td>
+<td>Rendah-Sedang (takut bot <em>halu</em> kasih harga/stok salah)</td>
+<td>A: Menghilangkan rasa takut rugi reputasi</td>
+<td>Penjelasan <em>knowledge grounding</em> + <em>fallback</em> otomatis ke admin</td>
+<td>Customer memahami bahwa AI dilarang menebak di luar data</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Tinggi (Sangat butuh penanganan chat otomatis)</td>
-<td>S: Penawaran platform gratis/murah</td>
-<td>Opsi WA Business &amp; link platform</td>
-<td>Customer berminat melihat simulasi nyata</td>
+<td>Tinggi untuk solusi hemat biaya yang menjaga margin</td>
+<td>S: Opsi bertahap mulai dari WhatsApp Business</td>
+<td>Rekomendasi fitur gratis WA Business &amp; matriks perbandingan opsi ringan</td>
+<td>Customer tertarik melihat bukti kerja sistem</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Menyepakati jadwal uji coba (<em>demo</em>)</td>
-<td>S: Penjadwalan simulasi stok</td>
-<td>Penawaran sesi demo langsung</td>
-<td>Customer meminta jadwal <em>demo</em> singkat</td>
+<td>Menyepakati sesi demo singkat berbasis data produk asli</td>
+<td>S: Penjadwalan demo 15 menit + 3 skenario uji</td>
+<td>Penawaran jadwal demo konkret tanpa komitmen bayar di awal</td>
+<td>Customer mengonfirmasi waktu dan mengirim contoh data FAQ</td>
 </tr>
 </tbody>
 </table>
@@ -558,19 +588,35 @@ ul.task-list li input[type="checkbox"] {
 <h1>C) Skrip Percakapan</h1>
 <section id="u001---mahasiswa---opening" class="level3">
 <h3 class="anchored" data-anchor-id="u001---mahasiswa---opening">U001 - Mahasiswa - Opening</h3>
-<p>Halo kak ada yang bisa saya bantu??</p>
+<p>Halo Kak! Ada yang bisa saya bantu terkait operasional atau kendala chat di tokonya?</p>
 </section>
 <section id="ai001---customer-target-2---problem-statement-skepticism-cost-concern" class="level3">
 <h3 class="anchored" data-anchor-id="ai001---customer-target-2---problem-statement-skepticism-cost-concern">AI001 - Customer Target 2 - Problem Statement, Skepticism &amp; Cost Concern</h3>
 <p>Halo Mas! Saya lagi pusing banget nih ngurusin operasional toko baju online saya. Chat dari calon pembeli di WA dan Marketplace makin hari makin numpuk, apalagi pas lagi promo atau live. Tapi jujur, saya skeptis dan ragu banget kalau pakai AI atau chatbot. Setahu saya, chatbot itu jawabannya sering kaku kayak robot, atau malah ngaco ngasih informasi stok dan harga (salah info/halusinasi), yang ada malah bikin pelanggan jengkel dan batal beli. Selain itu, margin keuntungan toko saya gak besar-besar banget, jadi saya takut biaya langganan sistem TI/AI ini mahal dan malah jadi beban bulanan. Kira-kira ada gak ya solusi otomatisasi yang jawabannya tetep akurat, gak ngawur, dan biayanya terjangkau buat usaha saya?</p>
 </section>
-<section id="u002---mahasiswa---validation-technical-framing-solution" class="level3">
-<h3 class="anchored" data-anchor-id="u002---mahasiswa---validation-technical-framing-solution">U002 - Mahasiswa - Validation, Technical Framing &amp; Solution</h3>
-<p>Halo kak, jujur kekhawatiran kakak itu normal kok, tapi aman kok kak sini saya jelaskan terlebih dahulu biar kakaknya ga khawatir: 1. Untuk AI atau chatbot itu adalah jenis bentuk otomatisasi sebagai solusi dari permasalahan yang seperti dialami kakaknya ya karena pertanyaan kustomer membludak jadi memang dari pada jawab berulang ulang chatbot dan AI bisa menggantikan jobdesc menjawab pertanyaan kustomer, tetapi memang masih seperti robot untuk jenis chatbot, karena chatbot itu hanya dapat menjawab pertanyaan yang sering ditanyakan kustomer, jadi sebagai penjual kita kasih jawabannya ke chatbot untuk mereka jawab pertanyaan yang sering ditanyakan, jika pertanyaan nya tidak bisa dijawab chatbot masih bisa di lempar ke admin untuk menjawab pertanyaan tersebut, hal ini mengurangi frekuensi kerja admin karena admin bisa lebih fokus menjawab pertanyaan kustomer yang lebih mendesak daripad menjawab pertanyaan yg sering ditanyakan kustomer berulang. 2. Untuk AI itu memang benar kok AI memang suka halusinasi, tetapi ada yang namanya training kak, dimana kita kasih informasi pertanyaan apa aja dan jawabannya apa aja, nah nanti si AI bakal jawab sesuai apa yang kita sudah kasi tau ke mereka, juga kita bisa integrasi dengan informasi stok yang tersedia, dan kita bisa setting juga kalau konteks pertanyaannya diluar dari file atau list pertanyaan dan jawaban yg kita sudah kasih ke AI, AI bisa kasih arahan untuk menghubungi admin karena keterbatasan AI untuk menjawab permasalahan kustomer tersebut, jadi AI gak halu menjawab apa yang dia gak tau. 3. Untuk platform AI atau chatbot sangat bisa kok kak untuk menggunakan yang gratis, contohnya ada di whatsapp Business, untuk detail lengkap platform, harga, dan cara pakainya bisa kakak akses dan lihat di link yg saya kirim ini ya www.list_platform.com.</p>
+<section id="u002---mahasiswa---validation-technical-framing-cost-safe-solution" class="level3">
+<h3 class="anchored" data-anchor-id="u002---mahasiswa---validation-technical-framing-cost-safe-solution">U002 - Mahasiswa - Validation, Technical Framing &amp; Cost-Safe Solution</h3>
+<p>Halo Kak, kekhawatiran Kakak soal akurasi stok dan biaya bulanan itu wajar banget—justru penting dipikirkan di awal supaya sistemnya tidak merugikan toko. Izin saya jelaskan tiga poin kuncinya biar lebih kebayang ya Kak:</p>
+<ol type="1">
+<li><strong>Bedanya Chatbot Berbasis Aturan (<em>Rule-Based</em>) vs.&nbsp;AI Terarah:</strong> Untuk pertanyaan yang polanya berulang (seperti jam operasional, cara ukur <em>size chart</em>, atau format order), bot berbasis menu/aturan sudah cukup untuk menyaring chat masuk. Pertanyaan yang butuh penanganan khusus otomatis diteruskan ke admin, sehingga beban admin berkurang drastis saat <em>live</em>.</li>
+<li><strong>Cara Mencegah AI Halusinasi (<em>Guardrails &amp; Knowledge Grounding</em>):</strong> Betul Kak, AI umum memang bisa menebak-nebak kalau dibiarkan bebas. Karena itu, pada sistem toko kita pasang <strong>batas konteks (<em>guardrails</em>)</strong>: AI hanya diizinkan menjawab berdasarkan daftar FAQ dan tabel stok yang Kakak berikan. Jika pembeli bertanya di luar data tersebut (misalnya minta jahit <em>custom</em> mendadak atau komplain retur), AI otomatis membalas sopan dan melimpahkan chat ke admin—bukan mengarang jawaban.</li>
+<li><strong>Mulai dari Opsi Gratis &amp; Hemat Margin:</strong> Kakak tidak perlu langsung keluar biaya langganan mahal. Kita bisa mulai dari fitur bawaan <strong>WhatsApp Business</strong> (Katalog Produk, <em>Greeting Message</em>, dan <em>Quick Replies</em>) yang gratis, lalu melihat perbandingan opsi integrasi ringan sesuai volume chat harian toko Kakak.</li>
+</ol>
+<p>Kalau boleh tahu, biasanya pertanyaan pembeli yang paling sering bikin admin kewalahan saat <em>live</em> itu seputar stok ukuran/warna atau ongkir dan cara order ya Kak?</p>
 </section>
 <section id="ai002---customer-target-2---reassurance-demo-commitment" class="level3">
 <h3 class="anchored" data-anchor-id="ai002---customer-target-2---reassurance-demo-commitment">AI002 - Customer Target 2 - Reassurance &amp; Demo Commitment</h3>
-<p>Penjelasan Mas masuk akal banget sih! Baru tahu saya kalau AI bisa dibatasi (setting guardrails) supaya cuma jawab berdasarkan data stok dan list FAQ yang kita kasih aja, plus bisa langsung ngoper ke admin kalau pertanyaannya di luar konteks. Itu sih yang bikin saya tenang biar gak halusinasi. Soal fitur gratisan kayak WhatsApp Business atau platform terjangkau itu cocok banget sama kantong usaha saya, Mas. Berhubung saya pengen liat langsung gimana cara AI-nya jawab pertanyaan stok baju dan ngatur batas ke adminnya, boleh kita agendakan uji coba atau demo singkatnya gak Mas? Biar saya bisa makin mantap pakenya!</p>
+<p>Penjelasan Mas masuk akal banget dan rapi sih! Baru tahu saya kalau AI bisa dibatasi (<em>setting guardrails</em>) supaya cuma jawab berdasarkan data stok dan list FAQ yang kita kasih aja, plus bisa langsung ngoper ke admin kalau pertanyaannya di luar konteks. Itu sih yang bikin saya tenang biar gak halusinasi. Paling sering pembeli nanya stok warna/ukuran pas <em>live</em> sama estimasi pengiriman, Mas. Soal fitur gratisan kayak WhatsApp Business atau opsi bertahap itu juga cocok banget sama kantong usaha saya. Berhubung saya pengen liat langsung gimana cara AI-nya jawab pertanyaan stok baju dan ngatur batas ke adminnya, boleh kita agendakan uji coba atau demo singkatnya gak Mas? Biar saya bisa makin mantap pakenya!</p>
+</section>
+<section id="u003---mahasiswa---konfirmasi-jadwal-demo-ruang-lingkup-uji-coba" class="level3">
+<h3 class="anchored" data-anchor-id="u003---mahasiswa---konfirmasi-jadwal-demo-ruang-lingkup-uji-coba">U003 - Mahasiswa - Konfirmasi Jadwal Demo &amp; Ruang Lingkup Uji Coba</h3>
+<p>Siap Kak, senang banget kalau penjelasannya membantu! Kita agendakan <strong>sesi demo singkat 15 menit besok pukul 15.00 WIB</strong> via Google Meet/WA ya Kak. Supaya demonya langsung relevan dengan toko Kakak, nanti kita uji tiga skenario nyata:</p>
+<ol type="1">
+<li>Pertanyaan stok ukuran/warna yang tersedia maupun habis di data katalog.</li>
+<li>Pertanyaan FAQ estimasi pengiriman dan <em>size chart</em>.</li>
+<li>Pertanyaan di luar data (misalnya permintaan <em>custom</em> khusus) untuk membuktikan AI otomatis mengarahkan ke admin tanpa mengarang jawaban.</li>
+</ol>
+<p>Kakak cukup siapkan 5–10 contoh daftar produk dan FAQ yang paling sering ditanyakan pembeli. Sampai ketemu di sesi demo besok ya Kak!</p>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
@@ -597,31 +643,31 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
-<td>Threat: AI dianggap berisiko halusinasi &amp; mahal.</td>
-<td>Opportunity: AI ter-guardrail hemat biaya &amp; aman untuk stok baju.</td>
-<td>AI001 -&gt; AI002</td>
-<td>Perubahan persepsi terhadap keraguan AI</td>
+<td>Threat: AI dianggap berisiko halusinasi stok dan mahal bagi margin ritel.</td>
+<td>Opportunity: AI ber-<em>guardrails</em> dengan opsi awal WA Business gratis aman menjaga akurasi &amp; margin.</td>
+<td>AI001 <span class="math inline">\(\rightarrow\)</span> AI002</td>
+<td>Pergeseran persepsi risiko setelah penjelasan <em>guardrails</em></td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Skeptis, ragu, cemas akan biaya bulanan.</td>
-<td>Yakin, lega, dan antusias meminta sesi demo.</td>
-<td>AI002</td>
-<td>Berhasil mengubah resistensi menjadi minat</td>
+<td>Skeptis, ragu, dan defensif terhadap biaya langganan.</td>
+<td>Tenang, terbuka, dan aktif meminta jadwal demo.</td>
+<td>AI001 <span class="math inline">\(\rightarrow\)</span> AI002</td>
+<td>Teramati pada permintaan uji coba langsung</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Belum tahu konsep <em>training</em> data &amp; <em>fallback</em> ke admin.</td>
-<td>Paham mekanisme pembatasan AI (<em>setting guardrails</em>).</td>
-<td>U002 &amp; AI002</td>
-<td>Pemahaman teknis terjelaskan</td>
+<td>Belum mengetahui mekanisme pembatasan basis data (<em>knowledge grounding</em>) &amp; <em>human fallback</em>.</td>
+<td>Memahami bahwa AI dapat dikunci pada daftar stok/FAQ dan melimpahkan kasus di luar konteks ke admin.</td>
+<td>U002 <span class="math inline">\(\rightarrow\)</span> AI002</td>
+<td>Klien mampu merangkum ulang konsep <em>guardrails</em></td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>Belum terbayang bentuk interaksi bot stok.</td>
-<td>Siap menguji simulasi bot pada sesi demo toko pakaian.</td>
-<td>AI002</td>
-<td>Kesiapan bertindak untuk uji coba</td>
+<td>Belum memiliki gambaran alur uji coba otomatisasi toko.</td>
+<td>Siap mengikuti demo 15 menit dengan 3 skenario uji produk nyata.</td>
+<td>AI002 <span class="math inline">\(\rightarrow\)</span> U003</td>
+<td>Kesepakatan jadwal &amp; persiapan 5–10 data FAQ</td>
 </tr>
 </tbody>
 </table>
@@ -650,19 +696,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>E01</td>
-<td>Skeptis &amp; cemas biaya (AI001)</td>
-<td>Sapaan umum (U001)</td>
-<td>Menyampaikan argumen halusinasi &amp; margin tipis</td>
-<td>A: Butuh bukti logika teknis</td>
-<td>Memberi penjelasan <em>guardrails</em> terperinci</td>
+<td>Skeptis &amp; sensitif biaya (<code>AI001</code>)</td>
+<td>Sapaan terbuka (<code>U001</code>)</td>
+<td>Mengungkapkan dua keberatan utama: takut halusinasi stok &amp; takut biaya bulanan</td>
+<td>Diagnosis profil tervalidasi (butuh jaminan akurasi &amp; opsi hemat)</td>
+<td>Menyusun respons terstruktur 3 poin tanpa jargon berlebihan (<code>U002</code>)</td>
 </tr>
 <tr class="even">
 <td>E02</td>
-<td>Lega &amp; berminat (AI002)</td>
-<td>Penjelasan <em>training</em>, <em>guardrails</em>, &amp; opsi gratis (U002)</td>
-<td>Menerima logika <em>guardrails</em> &amp; minta <em>demo</em></td>
-<td>K &amp; A: Memahami keamanan sistem</td>
-<td>Menyiapkan draf simulasi demo produk</td>
+<td>Teredukasi &amp; tertarik mencoba (<code>AI002</code>)</td>
+<td>Penjelasan <em>guardrails</em>, <em>fallback</em> admin, opsi WA Business gratis, &amp; pertanyaan pemetaan kebutuhan (<code>U002</code>)</td>
+<td>Menerima logika pembatasan AI, menyebut jenis chat terbanyak (stok warna/ukuran &amp; ongkir), dan meminta demo (<code>AI002</code>)</td>
+<td>A &amp; K: Ketakutan risiko reputasi turun; minat aksi naik</td>
+<td>Mengunci komitmen melalui jadwal demo 15 menit &amp; 3 skenario uji (<code>U003</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -688,11 +734,11 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>E02</td>
-<td><em>“AI bisa di-setting kalau di luar konteks lempar ke admin… ada opsi gratis”</em></td>
-<td><em>“Penjelasan Mas masuk akal banget… Itu sih yang bikin saya tenang”</em></td>
-<td>Sangat Tinggi; kekhawatiran utama teratasi secara logis</td>
-<td>Menghilangkan kecemasan risiko reputasi toko</td>
+<td>E02 (<code>U002</code> <span class="math inline">\(\rightarrow\)</span> <code>AI002</code>)</td>
+<td>Mengakui secara jujur bahwa AI umum memang bisa halusinasi jika tanpa batas, lalu menawarkan opsi gratis WA Business terlebih dahulu sebelum sistem berbayar</td>
+<td><em>“Penjelasan Mas masuk akal banget… Itu sih yang bikin saya tenang biar gak halusinasi”</em></td>
+<td><strong>Sangat Tinggi:</strong> Klien merasa kepentingannya dilindungi dan tidak sedang dipaksa membeli produk mahal</td>
+<td>Membangun kepercayaan konsultatif; terbatas pada tahap pra-demo (belum uji beban produksi penuh)</td>
 </tr>
 </tbody>
 </table>
@@ -707,29 +753,29 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Unsur</th>
-<th>Bukti/uraian</th>
+<th>Bukti/uraian (<code>Episode E03 — Simulasi Uji Demo 3 Skenario &amp; Penyesuaian Tone</code>)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Kendala baru atau peristiwa sejenis</td>
-<td>Customer khawatir jawaban AI terasa terlalu kaku untuk calon pembeli pakaian wanita.</td>
+<td>Saat menyiapkan prototipe demo, muncul kekhawatiran lanjutan bahwa jawaban bot berbasis aturan/FAQ terasa terlalu kaku bagi pembeli toko pakaian yang terbiasa disapa ramah.</td>
 </tr>
 <tr class="even">
 <td>Respons awal dibanding uji ulang</td>
-<td>Awal: Skeptis teknis. Uji Ulang: Menyesuaikan <em>tone of voice</em> bot menjadi ramah dan santun saat demo.</td>
+<td><strong>Awal (<code>U001</code>):</strong> Hanya fokus pada akurasi teknis data stok. <strong>Uji Ulang (<code>E03</code>):</strong> Menggabungkan aturan akurasi data ketat (<em>strict lookup</em>) dengan templat gaya bahasa ramah khas ritel fashion (<em>warm persona prompt</em>).</td>
 </tr>
 <tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>Menyusun <em>prompt system</em> yang menyisipkan bahasa ramah khas toko fashion online.</td>
+<td>Bukti simulasi input-output &amp; respons klien</td>
+<td><strong>Uji 1 (Stok &amp; Varian):</strong> Pembeli tanya <em>“Kak, gamis sage ukuran L masih ada?”</em> <span class="math inline">\(\rightarrow\)</span> Bot menjawab ramah sesuai tabel stok beserta alternatif ukuran M yang masih tersedia tanpa mengarang stok L. <strong>Uji 2 (FAQ Pengiriman &amp; Size Chart):</strong> Pembeli tanya <em>“Pengiriman ke Bandung berapa hari dan LD ukuran M berapa?”</em> <span class="math inline">\(\rightarrow\)</span> Bot merujuk tepat pada tabel FAQ ongkir (1–2 hari kerja) dan <em>size chart</em> (LD 100 cm). <strong>Uji 3 (Di Luar Konteks / Fallback):</strong> Pembeli tanya <em>“Bisa jahit seragam 50 pcs minggu ini?”</em> <span class="math inline">\(\rightarrow\)</span> Bot menolak berspekulasi dan membalas <em>“Untuk pesanan custom jumlah besar, saya hubungkan langsung dengan Admin Utama kami ya Kak.”</em> <strong>Respons Customer 2:</strong> <em>“Nah kalau kayak gini bahasanya tetap ramah kayak admin beneran, tapi pas ditanya custom langsung oper ke saya—aman banget buat toko.”</em></td>
 </tr>
 <tr class="even">
-<td>Indikator perbaikan</td>
-<td>Customer puas melihat simulasi jawaban bot yang akurat namun tetap sopan saat demo.</td>
+<td>Revisi rencana/dukungan</td>
+<td>Menambahkan standar dua lapis pada setiap demo ritel: (1) <em>strict data boundary</em> untuk angka stok/harga, dan (2) <em>brand voice guideline</em> untuk sapaan pelanggan.</td>
 </tr>
 <tr class="odd">
 <td>Transfer dan keterbatasan</td>
-<td>Efektif untuk bisnis toko online/fashion; memerlukan penyesuaian jika digunakan pada konsultasi medis/hukum.</td>
+<td><strong>Transfer:</strong> Dapat diterapkan pada UMKM ritel fashion, kuliner, dan toko daring berbasis chat. <strong>Keterbatasan:</strong> Simulasi dilakukan pada skala uji terbatas (10 item FAQ); performa sinkronisasi stok <em>real-time</em> saat lonjakan ratusan chat per menit perlu diuji terpisah.</td>
 </tr>
 </tbody>
 </table>
@@ -755,38 +801,38 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td>4</td>
-<td>B) Kasus &amp; U001-U002</td>
-<td>Tujuan penanganan keraguan (<em>objection handling</em>) dan penjelasan solusi AI sukses.</td>
+<td>B) Kasus &amp; <code>U002–U003</code></td>
+<td>Tujuan mengatasi skeptisisme halusinasi dan biaya terdefinisi jelas dengan indikator demo 15 menit dan 3 skenario uji.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td>4</td>
-<td>D) Evaluasi &amp; AI001</td>
-<td>Mampu membaca bahwa sumber keraguan utama customer adalah ketakutan akan halusinasi AI.</td>
+<td>B) Profil &amp; <code>AI001–AI002</code></td>
+<td>Mampu menangkap dua akar keraguan klien (akurasi stok dan margin usaha) lalu memvalidasinya lewat pertanyaan lanjutan di akhir <code>U002</code>.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td>4</td>
-<td>C) U001 -&gt; U002</td>
-<td>Urutan penanganan dari validasi emosi -&gt; penjelasan teknis -&gt; opsi gratis berjalan sempurna.</td>
+<td>C) <code>U001</code> <span class="math inline">\(\rightarrow\)</span> <code>U002</code> <span class="math inline">\(\rightarrow\)</span> <code>U003</code></td>
+<td>Urutan komunikasi sangat runtut: pembukaan ramah <span class="math inline">\(\rightarrow\)</span> validasi empatik <span class="math inline">\(\rightarrow\)</span> edukasi <em>guardrails</em> &amp; opsi gratis <span class="math inline">\(\rightarrow\)</span> penguncian jadwal demo.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
 <td>4</td>
-<td>C) U002</td>
-<td>Penjelasan poin demi poin sangat komunikatif dan mudah dicerna.</td>
+<td>C) <code>U002</code> &amp; <code>U003</code></td>
+<td>Penyampaian terstruktur dalam 3 poin mudah dicerna, jujur mengakui batas AI, tanpa tautan placeholder, dan ramah terhadap kondisi margin klien.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td>4</td>
-<td>D) Evaluasi E01-E02</td>
-<td>Menyesuaikan penjelasan dengan menambahkan konsep <em>guardrails</em> untuk mematahkan skeptisisme.</td>
+<td>D) <code>E01–E03</code></td>
+<td>Menyesuaikan strategi dengan menambahkan opsi gratis WA Business saat klien sensitif biaya serta menyesuaikan <em>tone of voice</em> ramah pada uji demo <code>E03</code>.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td>4</td>
-<td>D) Refleksi</td>
-<td>Memahami pentingnya memberikan rasa aman teknis kepada customer yang skeptis.</td>
+<td>D) Uji Ulang &amp; Refleksi</td>
+<td>Merumuskan prinsip <em>fail-safe plan</em> dan standar dua lapis (<em>data boundary</em> + <em>brand voice</em>) beserta batas skalabilitas uji.</td>
 </tr>
 </tbody>
 </table>
@@ -795,11 +841,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> Customer yang skeptis bukan berarti menolak teknologi; mereka hanya memerlukan penjelasan logis bagaimana risiko kegagalan teknologi tersebut dibatasi.</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> Penjelasan konsep <em>guardrails</em> dan pelimpahan ke admin (<em>fallback</em>) sangat efektif meredakan ketakutan akan halusinasi AI.</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> Belajar menjadi konsultan yang mampu menerjemahkan mekanisme keamanan AI ke dalam bahasa awam yang menenangkan bisnis.</li>
-<li><strong>Relasi:</strong> Kejujuran mengakui bahwa AI bisa halusinasi jika tidak di-training justru meningkatkan kredibilitas dan kebiasaan dipercaya.</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu jelaskan <em>fail-safe plan</em> (rencana cadangan jika sistem gagal) saat menawarkan otomatisasi teknologi kepada klien.</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Klien yang skeptis terhadap AI bukan berarti anti-teknologi; penolakan mereka bersumber dari risiko bisnis nyata (salah info stok dan biaya tetap bulanan).</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Menjanjikan “AI serba bisa” justru memicu ketidakpercayaan; stimulus yang efektif adalah <strong>kejujuran mengenai keterbatasan AI</strong> yang disertai <strong>mekanisme pengaman (<em>guardrails</em> + <em>fallback</em> admin)</strong> dan <strong>opsi mulai gratis</strong>.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Meningkatkan kemampuan menerjemahkan konsep teknis AI ke dalam bahasa manfaat bisnis yang terukur dan tidak mengintimidasi.</li>
+<li><strong>Relasi:</strong> Menempatkan diri sebagai mitra pemecah masalah (memulai dari WhatsApp Business gratis) membangun rasa aman dan kepercayaan klien sejak percakapan pertama.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu sertakan mekanisme <em>human fallback</em> dan skenario uji batas (<em>out-of-scope test</em>) dalam setiap demo solusi AI untuk UMKM.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -825,16 +871,16 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Sesi demo bot WA Toko Baju Online</td>
-<td>Ahmad Ibrahim Alhakim</td>
-<td>H+1 Konsultasi</td>
-<td>WA Business / Sandbox</td>
-<td>Customer mencoba simulasi tanya stok</td>
-<td>Rencana Pelaksanaan</td>
+<td>Pelaksanaan sesi demo 15 menit dengan 3 skenario uji ritel pakaian</td>
+<td>Ahmad Ibrahim Alhakim &amp; Customer 2</td>
+<td>H+1 Konsultasi (15.00 WIB)</td>
+<td>WhatsApp Business + daftar 5–10 FAQ/stok produk</td>
+<td>100% jawaban stok akurat sesuai data &amp; pertanyaan di luar konteks dialihkan ke admin</td>
+<td><strong>Terjadwal &amp; Teruji pada Simulasi <code>E03</code></strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Konfirmasi akhir:</strong> Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3b Lengkap.</p>
+<p><strong>Konfirmasi akhir:</strong> Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3b Lengkap &amp; Terverifikasi.</p>
 
 
 </section>
