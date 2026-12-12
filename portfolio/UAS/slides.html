@@ -149,13 +149,20 @@ Ahmad Ibrahim Alhakim (18225013) — Tim 03
 
   <p class="date">2026-12-07</p>
 </section>
-<section id="target-sasaran-indikator-keberhasilan-k-r01" class="slide level2">
-<h2>Target: Sasaran &amp; Indikator Keberhasilan <code>K-R01</code></h2>
+<section id="target-sasaran-prasyarat-indikator-keberhasilan-k-r01" class="slide level2">
+<h2>Target: Sasaran, Prasyarat &amp; Indikator Keberhasilan <code>K-R01</code></h2>
 <ul>
-<li><strong>Mahasiswa Sarjana (S1)</strong> yang menyusun tinjauan pustaka, makalah kuliah, dan proposal riset dengan bantuan ringkasan AI.</li>
-<li><strong>Dosen &amp; Asisten Mata Kuliah</strong> yang membutuhkan instrumen ajar praktis untuk melatih pembacaan kritis jurnal empiris.</li>
-<li><strong>Posisi dalam Kurikulum:</strong> Modul fondasi (<code>02.01.01</code>) sebelum pencarian <code>S-R01</code>, rekayasa <em>prompt</em> <code>P-R01</code>, dan studi kasus <code>C-R01</code>.</li>
-<li><strong>Indikator Sasaran Operasional:</strong> Minimal <strong>85% pembaca</strong> mampu mengaudit 4 komponen paper empiris dalam waktu <strong><span class="math inline">\(\le 10\)</span> menit</strong> dengan ketepatan <strong>100%</strong> pada deteksi klaim kausal vs.&nbsp;korelasional.</li>
+<li><strong>Sasaran Utama:</strong> Mahasiswa S1 penyusun tinjauan pustaka berbantuan AI serta dosen/asisten pengampu kelas riset.</li>
+<li><strong>Prasyarat Kondisi Awal (<em>Prerequisites</em>):</strong>
+<ul>
+<li>Memiliki topik kajian dan 1–3 kandidat paper empiris (ringkasan AI atau PDF).</li>
+<li>Memahami konsep dasar sampel (<span class="math inline">\(N\)</span>) serta perbedaan umum survei vs.&nbsp;eksperimen.</li>
+</ul></li>
+<li><strong>Indikator Sasaran Operasional:</strong>
+<ul>
+<li><span class="math inline">\(\ge \mathbf{85\%}\)</span> pembaca mengaudit 4 komponen bukti dalam waktu <strong><span class="math inline">\(\le 10\)</span> menit/paper</strong>.</li>
+<li><strong>100%</strong> ketepatan membedakan klaim kausal vs.&nbsp;korelasional dan <strong>0%</strong> kutipan statistik dari sumber <em>paywalled</em> tanpa PDF primer.</li>
+</ul></li>
 </ul>
 </section>
 <section id="attention-problem-akademik-saat-mengutip-paper" class="slide level2">
@@ -195,29 +202,25 @@ Ahmad Ibrahim Alhakim (18225013) — Tim 03
 <li><strong>Fitur Ramah Pembaca:</strong> Kotak panduan membaca istilah statistik/EEG (<span class="math inline">\(r\)</span>, 95% CI, <em>serial mediation</em>, gelombang <em>theta</em>) serta kontras <em>Weak Claim vs.&nbsp;Strong Claim</em>.</li>
 </ul>
 </section>
-<section id="desire-validasi-batasan-metode-k-r01" class="slide level2">
-<h2>Desire: Validasi &amp; Batasan Metode <code>K-R01</code></h2>
+<section id="desire-validasi-batasan-metode-trade-off-k-r01" class="slide level2">
+<h2>Desire: Validasi, Batasan Metode &amp; <em>Trade-Off</em> <code>K-R01</code></h2>
 <ul>
-<li><strong>Lolos Skrip Repositori:</strong> <code>python scripts/check_artifacts.py</code> berstatus <strong>PASS</strong> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>.</li>
-<li><strong><em>Peer Review</em> Lintas Tim (Grasella, Tim 05):</strong>
-<ul>
-<li>Memperjelas sampel gabungan (<span class="math inline">\(N = 1.047 + 512 = 1.559\)</span>) pada soal latihan.</li>
-<li>Mengaktifkan seluruh tautan DOI dan menautkan <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a>.</li>
-</ul></li>
-<li><strong>Uji 2 Pengguna Eksternal (di luar Tim 03):</strong> Waktu baca <strong>±7 menit</strong> (ketepatan 100% pada 2 soal kasus) serta menghasilkan glosarium statistik/EEG.</li>
-<li><strong>Batasan Metode (<em>Scope &amp; Limitations</em>):</strong> Dirancang untuk audit struktur dan klaim tingkat pemula–menengah; <strong>tidak mencakup</strong> pengujian ulang data mentah (<em>statistical re-analysis</em>), meta-analisis sistematis, maupun penarikan klaim dari artikel <em>paywalled</em> di luar metadata publik.</li>
+<li><strong>Validasi Berlapis:</strong> Lolos <code>python scripts/check_artifacts.py</code> (<strong>PASS</strong>), <em>peer review</em> Grasella (Tim 05, <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a> &amp; <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a>), serta uji 2 pengguna eksternal (<strong>±7 menit</strong>, skor <strong>100%</strong>).</li>
+<li><strong>Batasan Metode (<em>Scope &amp; Limitations</em>):</strong> Fokus pada studi empiris kuantitatif pemula–menengah; <strong>tidak mencakup</strong> <em>statistical re-analysis</em> data mentah, riset kualitatif murni, maupun ekstraksi statistik dari artikel <em>paywalled</em>.</li>
+<li><strong><em>Trade-Off</em> Operasional:</strong> Menambah waktu baca <strong>5–10 menit/paper</strong> di awal dibanding menyalin ringkasan AI instan, tetapi mencegah kesalahan sitasi fatal dan revisi besar naskah.</li>
 </ul>
 </section>
-<section id="action-pemicu-waktu-jalur-respons-sebelum-sitasi" class="slide level2 scrollable">
-<h2>Action: Pemicu Waktu &amp; Jalur Respons Sebelum Sitasi</h2>
+<section id="action-pemicu-waktu-jalur-audit-umpan-balik-pembaca" class="slide level2 scrollable">
+<h2>Action: Pemicu Waktu, Jalur Audit &amp; Umpan Balik Pembaca</h2>
 <ol type="1">
-<li><strong>Pemicu Waktu (<em>Time Trigger</em>):</strong> Jalankan audit <code>K-R01</code> (<strong>5–10 menit/paper</strong>) <strong>sebelum</strong> memindahkan ringkasan AI ke draf tinjauan pustaka atau setiap kali menemukan klaim kausal pada judul paper.</li>
-<li><strong>Jalur Respons (<em>Response Pathway</em>) Hasil Audit:</strong>
+<li><strong>Pemicu Waktu (<em>Time Triggers</em>):</strong>
 <ul>
-<li><strong>Jika muncul <span class="math inline">\(\ge 1\)</span> <em>Red Flag</em></strong> (mis. desain <em>cross-sectional</em> diklaim kausal atau hasil primer <span class="math inline">\(p &gt; 0,05\)</span>): <strong>turunkan redaksi sitasi</strong> menjadi asosiatif/eksploratori atau ganti rujukan.</li>
-<li><strong>Jika PDF terkunci (<em>paywalled</em>):</strong> <strong>batasi sitasi</strong> pada metadata terverifikasi tanpa mengutip angka statistik sekunder, lalu cari padanan <em>open-access</em> melalui <code>S-R01</code>.</li>
+<li><strong>T-0 (Pra-riset, <span class="math inline">\(\le 10\)</span> mnt):</strong> Selesaikan 2 soal kalibrasi di <code>02-01-01-k-r01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>).</li>
+<li><strong>T-1 (Sebelum menyalin sitasi AI, 5–10 mnt/paper):</strong> Jalankan <em>Three-Pass</em> &amp; cek 4 <em>Red Flags</em>.</li>
 </ul></li>
-<li><strong>Lanjutkan Alur Ekosistem Tim 03:</strong> Akses <code>02-01-01-k-r01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>) dan lanjutkan ke <code>S-R01</code>, <code>P-R01</code>, serta <code>C-R01</code>.</li>
+<li><strong>Jalur Keputusan Audit:</strong> Turunkan klaim kausal ke asosiatif jika muncul <span class="math inline">\(\ge 1\)</span> <em>Red Flag</em>; hentikan kutipan angka jika PDF <em>paywalled</em> dan cari padanan <em>open-access</em> di <code>S-R01</code> <span class="math inline">\(\rightarrow\)</span> <code>P-R01</code> <span class="math inline">\(\rightarrow\)</span> <code>C-R01</code>.</li>
+<li><strong>Jalur Umpan Balik Pembaca (<em>Feedback Loop</em>):</strong> Kirimkan evaluasi istilah atau usulan <em>Red Flag</em> baru melalui komentar <strong><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a></strong> atau buka tiket di <strong><a href="https://github.com/azral1962/kipp-triune-academic-commons/issues">GitHub Issues</a></strong> (seperti <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a>).</li>
+<li><strong>Integritas AI:</strong> AI hanya dipakai untuk penataan kerangka; seluruh angka statistik dan verifikasi PDF primer diaudit manual oleh penulis.</li>
 </ol>
 
 
