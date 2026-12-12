@@ -25,7 +25,7 @@ Makalah konseptual ini membahas interaksi antara preferensi kepribadian *Myers-B
 
 Dalam interaksi sosial dan profesional sehari-hari, kebuntuan komunikasi sering kali dianggap bersumber dari ketidakmampuan berbahasa atau niat yang tidak baik. Namun, perspektif ilmu komunikasi modern menunjukkan bahwa kegagalan interaksi lebih sering dipicu oleh ketidakselarasan antara stimulus yang dikirimkan komunikator dengan cara pemrosesan internal lawan bicara. Setiap individu memproses pesan melalui filter preferensi psikologis, kondisi emosional, serta tingkat kapasitas pengetahuan dan keterampilannya.
 
-Pemahaman terhadap tipologi kepribadian seperti *Myers-Briggs Type Indicator* (MBTI) memberikan kacamata awal untuk memetakan bagaimana seseorang menyerap informasi dan mengambil keputusan. Meski demikian, preferensi kepribadian saja tidak cukup. Dalam kerangka asesmen Komunikasi Interpersonal dan Publik (KIPP), efektivitas komunikasi juga ditentukan oleh bagaimana individu mengevaluasi situasi melalui penilaian *SWOT-like* subjektif (peluang, ancaman, kekuatan, keterbatasan) yang diakar pada status PASK (*Persepsi, Attitude, Skill, Knowledge*).
+Pemahaman terhadap tipologi kepribadian seperti *Myers-Briggs Type Indicator* (MBTI) memberikan kacamata awal untuk memetakan bagaimana seseorang menyerap informasi dan mengambil keputusan (Myers & Myers, 1995). Meski demikian, preferensi kepribadian saja tidak cukup. Dalam kerangka asesmen Komunikasi Interpersonal dan Publik (KIPP), efektivitas komunikasi juga ditentukan oleh bagaimana individu mengevaluasi situasi melalui penilaian *SWOT-like* subjektif (peluang, ancaman, kekuatan, keterbatasan) yang berakar pada status PASK (*Persepsi, Attitude, Skill, Knowledge*) (Tim Pengembangan Asesmen KIPP, 2026).
 
 Makalah ini disusun untuk menjawab empat pertanyaan kunci:
 
@@ -36,19 +36,21 @@ Makalah ini disusun untuk menjawab empat pertanyaan kunci:
 
 ## Metode dan Kedudukan Kerangka
 
-Makalah ini menggunakan metode kajian pustaka sintetis dan analisis konseptual. Sumber literatur utama diambil dari bahan ajar mata kuliah KIPP 2026, dokumen panduan asesmen UTS KIPP versi 2.0, serta literatur pendukung mengenai psikologi kepribadian dan komunikasi interpersonal. 
+Makalah ini menggunakan metode kajian pustaka sintetis dan analisis konseptual. Sumber literatur utama diambil dari bahan ajar mata kuliah KIPP 2026, dokumen panduan asesmen UTS KIPP versi 2.0, serta literatur pendukung mengenai psikologi kepribadian dan komunikasi interpersonal.
 
 Kedudukan kerangka kerja dalam makalah ini dipetakan sebagai berikut:
-* **MBTI** diposisikan sebagai instrumen deskriptif preferensi gaya komunikasi, bukan alat diagnosis klinis atau penentu takdir perilaku yang kaku.
-* **SWOT-like Subjektif** diposisikan sebagai mekanisme evaluasi kognitif internal individu terhadap suatu stimulus eksternal (menilai apakah situasi merupakan *Opportunity* atau *Threat*, serta apakah kapasitas diri memenuhi *Strength* atau *Weakness*).
-* **PASK (Persepsi, Attitude, Skill, Knowledge)** diposisikan sebagai fondasi kapasitas internal yang menentukan kualitas pertimbangan dan tindakan individu.
-* **TAIDA (Attention, Interest, Desire, Action)** diposisikan sebagai platform strategi komunikator untuk merancang urutan stimulus yang terstruktur.
+
+- **MBTI** diposisikan sebagai instrumen deskriptif preferensi gaya komunikasi, bukan alat diagnosis klinis atau penentu takdir perilaku yang kaku (Myers & Myers, 1995; Pittenger, 2005).
+- **UEI (*Perceive–Recall–Plan–Perform*)** diposisikan sebagai siklus pemrosesan kognitif-perilaku komunikator dalam mengamati stimulus, memanggil pengalaman/pengetahuan, merancang pesan, dan mengeksekusi tindakan komunikasi.
+- **SWOT-like Subjektif** diposisikan sebagai mekanisme evaluasi kognitif internal individu terhadap suatu stimulus eksternal (menilai apakah situasi merupakan *Opportunity* atau *Threat*, serta apakah kapasitas diri memenuhi *Strength* atau *Weakness*).
+- **PASK (*Persepsi, Attitude, Skill, Knowledge*)** diposisikan sebagai fondasi kapasitas internal yang menentukan kualitas pertimbangan dan tindakan individu (Tim Pengembangan Asesmen KIPP, 2026).
+- **TAIDA (*Attention, Interest, Desire, Action*)** diposisikan sebagai platform strategi komunikator untuk merancang urutan stimulus yang terstruktur.
 
 ## Kategori MBTI dan Komunikasi Efektif
 
 ### Empat pasangan preferensi
 
-MBTI mengelompokkan preferensi dasar manusia ke dalam empat dimensi dikotomi utama yang menghasilkan 16 tipe kepribadian.
+MBTI mengelompokkan preferensi dasar manusia ke dalam empat dimensi dikotomi utama yang menghasilkan 16 tipe kepribadian (Myers & Myers, 1995).
 
 | Pasangan | Pengertian preferensi | Implikasi yang mungkin bagi komunikasi | Batas/generalisasi yang dihindari |
 |---|---|---|---|
@@ -59,9 +61,9 @@ MBTI mengelompokkan preferensi dasar manusia ke dalam empat dimensi dikotomi uta
 
 ### Implikasi dan batas ilmiah
 
-Komunikasi efektif didefinisikan sebagai pencapaian kesepahaman bersama (*shared meaning*) yang mendorong tindakan konstruktif tanpa merusak hubungan interpersonal. Preferensi MBTI memengaruhi tempo, pilihan kata, dan bentuk penjelasan yang paling mudah diterima oleh komunikan. 
+Komunikasi efektif didefinisikan sebagai pencapaian kesepahaman bersama (*shared meaning*) yang mendorong tindakan konstruktif tanpa merusak hubungan interpersonal. Preferensi MBTI memengaruhi tempo, pilihan kata, dan bentuk penjelasan yang paling mudah diterima oleh komunikan.
 
-Secara ilmiah, MBTI adalah model deskriptif preferensi, bukan indikator kompetensi atau kecerdasan emosional. Oleh karena itu, keberadaan preferensi tidak boleh dijadikan pembenaran atas perilaku buruk (misalnya menggunakan label "Introvert" sebagai alasan untuk menghindari tanggung jawab komunikasi kelompok).
+Secara psikometrik, MBTI adalah model deskriptif preferensi, bukan indikator kompetensi, kecerdasan emosional, maupun prediksi mutlak perilaku seseorang di setiap situasi (Pittenger, 2005). Oleh karena itu, keberadaan preferensi tidak boleh dijadikan pembenaran atas perilaku disfungsional—misalnya menggunakan label "Introvert" sebagai alasan untuk menghindari tanggung jawab komunikasi kelompok.
 
 ## Strategi Komunikasi untuk Profil Tertentu
 
@@ -77,12 +79,13 @@ Penyesuaian strategi komunikasi dilakukan dengan menyelaraskan stimulus komunika
 ### Umpan balik dan konflik
 
 Dalam situasi konflik, pemberian umpan balik harus disesuaikan:
-* Kepada tipe **T/J**, umpan balik disampaikan secara langsung, berbasis data objektif, dan berfokus pada perbaikan alur kerja.
-* Kepada tipe **F/P**, umpan balik diawali dengan pengakuan atas kontribusi emosional/usaha mereka, disampaikan secara privat, dan berfokus pada solusi kolaboratif tanpa menghakimi pribadi.
+
+- Kepada tipe **T/J**, umpan balik disampaikan secara langsung, berbasis data objektif, dan berfokus pada perbaikan alur kerja.
+- Kepada tipe **F/P**, umpan balik diawali dengan pengakuan atas kontribusi emosional/usaha mereka, disampaikan secara privat, dan berfokus pada solusi kolaboratif tanpa menghakimi pribadi.
 
 ## Mengenali Preferensi melalui Percakapan
 
-Preferensi kepribadian dapat teramati dari pola bahasa dan fokus obrolan, namun harus divalidasi secara berhati-hati.
+Preferensi kepribadian dapat teramati dari pola bahasa dan fokus obrolan, namun harus divalidasi secara berhati-hati agar tidak terjebak pada bias konfirmasi.
 
 | Pola percakapan | Hipotesis sementara | Penjelasan alternatif | Pertanyaan validasi |
 |---|---|---|---|
@@ -96,7 +99,7 @@ Prosedur observasi yang aman menuntut komunikator untuk tidak menetapkan kualifi
 
 ### Definisi dan hubungan konsep
 
-Setiap peristiwa menghadirkan stimulus yang disaring oleh persepsi kognitif individu. Penafsiran terhadap stimulus ini menghasilkan kesimpulan *SWOT-like* subjektif, yang sangat dipengaruhi oleh status PASK individu.
+Setiap peristiwa menghadirkan stimulus yang disaring oleh persepsi kognitif individu. Penafsiran terhadap stimulus ini menghasilkan kesimpulan *SWOT-like* subjektif, yang sangat dipengaruhi oleh status PASK individu (Tim Pengembangan Asesmen KIPP, 2026).
 
 | Unsur SWOT-like | Tafsir terhadap stimulus | Hubungan dengan PASK | Bukti/pertanyaan pemeriksaan |
 |---|---|---|---|
@@ -133,12 +136,12 @@ Sebagai contoh penerapan integratif, bayangkan situasi di mana seorang mahasiswa
 
 1. **Stimulus:** Rekan belum mengunggah file tugas di folder bersama.
 2. **Dugaan Awal & SWOT Subjektif:** Ahmad Ibrahim Alhakim menduga rekan tersebut malas (*Threat* bagi kelompok). Namun, setelah diawali dialog ramah (*Attention*), terungkap bahwa rekan tersebut merasa cemas karena bagian tugasnya terlalu rumit (analisis data mentah) sementara jadwal praktikumnya padat (*Weakness* kognitif & kapasitas).
-3. **Penyesuaian PASK & Komunikasi:** Ahmad Ibrahim Alhakim mengubah pendekatan dari reaktif (ancaman/ultimatum) menjadi responsif-apresiatif. Ahmad Ibrahim Alhakim mengedukasi *Knowledge* dan *Skill* rekan dengan menawarkan re-scoping: Ahmad Ibrahim Alhakim mengambil alih bagian olah data mentah, sementara rekan difokuskan pada interpretasi pembahasan.
+3. **Penyesuaian PASK & Komunikasi:** Ahmad Ibrahim Alhakim mengubah pendekatan dari reaktif (ancaman/ultimatum) menjadi responsif-apresiatif. Ahmad Ibrahim Alhakim mengedukasi *Knowledge* dan *Skill* rekan dengan menawarkan *re-scoping*: Ahmad Ibrahim Alhakim mengambil alih bagian olah data mentah, sementara rekan difokuskan pada interpretasi pembahasan.
 4. **Hasil:** Kebutuhan rasa aman rekan terpenuhi, *Attitude* berubah menjadi kooperatif, dan kesepakatan cicilan tugas disetujui tanpa merusak persahabatan.
 
 ## Pembahasan dan Keterbatasan
 
-Sintesis dari keempat pertanyaan menunjukkan bahwa efektivitas komunikasi tidak dapat dicapai hanya dengan menghafal rumus MBTI atau memberikan dorongan motivasi abstrak. Komunikasi yang berdampak membutuhkan diagnosis cepat terhadap status PASK dan kacamata *SWOT-like* lawan bicara, yang kemudian diintervensi menggunakan urutan strategi TAIDA.
+Sintesis dari keempat pertanyaan menunjukkan bahwa efektivitas komunikasi tidak dapat dicapai hanya dengan menghafal rumus MBTI atau memberikan dorongan motivasi abstrak. Komunikasi yang berdampak membutuhkan diagnosis cepat terhadap status PASK dan kacamata *SWOT-like* lawan bicara, yang kemudian diintervensi menggunakan siklus UEI dan urutan strategi TAIDA.
 
 Keterbatasan dari kajian ini adalah bahwa preferensi MBTI bersifat fiktif-operasional dalam simulasi dan tidak menggambarkan dinamika emosional manusia yang kompleks secara utuh di dunia nyata. Selain itu, diagnosis preferensi lewat percakapan singkat memiliki risiko bias konfirmasi jika komunikator tidak melakukan validasi secara berkelanjutan.
 
@@ -151,6 +154,7 @@ Keterbatasan dari kajian ini adalah bahwa preferensi MBTI bersifat fiktif-operas
 
 ## Daftar Pustaka {.unnumbered}
 
-1. Tim Pengembangan Asesmen KIPP. (2026). *Konsep Asesmen UTS KIPP 2026 (Versi 2.0)*. Dokumen Internal Mata Kuliah Komunikasi Interpersonal dan Publik. ITB.
-2. Tim Pengembangan Asesmen KIPP. (2026). *Petunjuk Pelaksanaan dan Panduan Mahasiswa UTS KIPP 2026*. ITB.
-3. Myers, I. B., & Myers, P. B. (1995). *Gifts Differing: Understanding Personality Type*. Davies-Black Publishing.
+1. Myers, I. B., & Myers, P. B. (1995). *Gifts Differing: Understanding Personality Type*. Davies-Black Publishing.
+2. Pittenger, D. J. (2005). Cautionary comments regarding the Myers-Briggs Type Indicator. *Consulting Psychology Journal: Practice and Research*, 57(3), 210–221.
+3. Tim Pengembangan Asesmen KIPP. (2026). *Konsep Asesmen UTS KIPP 2026 (Versi 2.0)*. Dokumen Internal Mata Kuliah Komunikasi Interpersonal dan Publik. ITB.
+4. Tim Pengembangan Asesmen KIPP. (2026). *Petunjuk Pelaksanaan dan Panduan Mahasiswa UTS KIPP 2026*. ITB.

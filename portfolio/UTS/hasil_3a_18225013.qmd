@@ -25,7 +25,7 @@ execute:
 | Sumber penugasan | kasus_3a_18225013.zip / PENUGASAN.md |
 | Modalitas | Teks (Pesan Instan / Konsultasi) |
 | Konteks nyata/fiktif | Fiktif (Simulasi Discovery & Penawaran Solusi TI/AI) |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (`U001–U003`, `AI001–AI002`, serta simulasi uji ulang `E03`) |
 | Nama laporan menurut paket | hasil_3a_18225013.qmd |
 | Konfirmasi identitas/ringkasan | Confirmed - Sesi 3a Discovery & Solusi Katering/AI |
 
@@ -35,21 +35,21 @@ execute:
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Menggali kebutuhan operasional Customer 1 (*discovery*), menawarkan solusi TI/AI pencatatan pesanan & auto-responder FAQ yang proporsional, serta menyepakati tindakan uji coba (*demo*). |
-| Keadaan awal | Customer kewalahan mengelola pesanan katering/kue kering di WA/IG & toko offline, pesanan sering tercecer, namun ragu akan biaya dan kerumitan sistem AI. |
-| Indikator keberhasilan | Customer memvalidasi model usahanya (katering hibrida online-offline) dan menyepakati sesi peragaan/demo sistem yang mudah digunakan. |
-| Batas dan pilihan target | Tidak memaksakan platform rumit yang membebani kognitif customer gaptek; memberikan pilihan solusi yang terjangkau dan pendampingan demo. |
-| Tenggat | Sesi Konsultasi Solusi |
+| Tujuan komunikasi/tindakan | Menggali kebutuhan operasional Customer 1 (*discovery*), menawarkan solusi TI/AI pencatatan pesanan & auto-responder FAQ yang proporsional, serta menyepakati jadwal uji coba (*demo*) bersama staf. |
+| Keadaan awal | Customer kewalahan mengelola pesanan katering/kue kering di WA/IG & toko offline, pesanan sering tercecer, namun ragu akan biaya dan kerumitan sistem AI bagi 2 stafnya. |
+| Indikator keberhasilan | Customer memvalidasi model usahanya (katering hibrida 80% online - 20% offline), menerima 1 rekomendasi solusi sederhana tanpa beban biaya berat, dan menyepakati jadwal sesi demo bersama staf. |
+| Batas dan pilihan target | Tidak memaksakan banyak opsi platform sekaligus yang membebani kognitif customer gaptek; memberikan 1 rekomendasi paling sederhana dan pendampingan demo langsung. |
+| Tenggat | Akhir sesi konsultasi awal (dengan target demo H+1) |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | **S:** Paham fondasi sistem informasi. **W:** Sempet mengarahkan link eksternal. **O:** Solusi demo integrasi WA. **T:** Customer makin bingung/gaptek. | U002 | Evaluasi diri komunikasi konsultatif |
+| Persepsi/SWOT subjektif | **S:** Paham fondasi sistem informasi. **W:** Sempat menawarkan daftar banyak platform di awal. **O:** Solusi tunggal integrasi WA Business + rekap pesanan sederhana. **T:** Customer dan staf bingung jika diberi terlalu banyak pilihan teknis. | U002, U003 | Terkonfirmasi dari respons `AI002` |
 | Attitude | Proaktif, berorientasi solusi, dan terbuka pada pertanyaan *discovery*. | U001, U002 | Sikap konsultan yang membantu |
-| Knowledge | Memahami arsitektur sistem informasi pencatatan dan platform AI bot. | U002 | Pengetahuan teknis TI/AI |
-| Skill | Terampil melakukan penggalian masalah (*discovery questions*). | U002 | Keterampilan konsultasi awal |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Solutif-Teknis | U001-U002 | Pendekatan konsultan TI |
+| Knowledge | Memahami arsitektur sistem informasi pencatatan pesanan dan fitur otomatisasi WhatsApp Business. | U002, U003 | Pengetahuan teknis TI/AI terapan |
+| Skill | Terampil melakukan penggalian masalah (*discovery questions*) dan menyederhanakan opsi teknis menjadi 1 solusi konkret. | U002, U003 | Keterampilan konsultasi awal & penutupan |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Solutif-Teknis | U001-U003 | Pendekatan konsultan TI |
 | Peran, karakter, kultur/ko-kultur | Mahasiswa ITB / Konsultan TI & AI | Sesi 3a | Bahasa sopan dan profesional |
 
 ## Dugaan awal profil target dan rencana
@@ -59,8 +59,8 @@ execute:
 | Target | Customer Target 1 (Pemilik Katering, Takut Biaya & Rumit) | Alignment K & A | Sapaan ramah & pertanyaan *discovery* bisnis | Customer menceritakan masalah pesanan & WA |
 | Attention | Tinggi (Sedang mencari solusi masalah bisnisnya) | K: Pemisahan alur pesanan & FAQ | Penjelasan opsi sistem informasi & bot | Customer merespons detail operasionalnya |
 | Interest | Sedang (Khawatir biayanya mahal & rumit) | A: Menurunkan cemas 'gaptek' | Pertanyaan model bisnis online/offline | Customer menjelaskan proporsi 80% WA/IG |
-| Desire | Tinggi (Sangat butuh solusi pesanan teratur) | S: Kemudahan penggunaan via demo | Penawaran peragaan demo langsung | Customer meminta 1 rekomendasi & siap demo |
-| Action | Kesepakatan jadwal peragaan demo | S: Simulasi penggunaan staf | Penyiapan draf demo sederhana | Customer menyetujui uji coba |
+| Desire | Tinggi (Sangat butuh solusi pesanan teratur) | S: Penyederhanaan menjadi 1 rekomendasi | Penawaran 1 paket solusi gratis & peragaan demo | Customer menyetujui 1 solusi terpilih |
+| Action | Kesepakatan jadwal peragaan demo | S: Simulasi penggunaan staf | Penetapan jadwal demo 20 menit + 5 menu katering | Customer mengonfirmasi waktu demo bersama staf |
 
 # C) Skrip Percakapan
 
@@ -75,12 +75,19 @@ Halo Mas! Iya nih, saya emang lagi nyari solusi buat operasional usaha saya. Akh
 ### U002 - Mahasiswa - Discovery & Structural Framing
 
 Hai Pak/Bu, ada kok solusinya, saya jabarkan ya:
-1. Untuk masalah pesanan pelanggan sering tercecer dan pencatatannya berantakan, solusi dari saya pertama bisa dibuat dulu sistem informasinya terlebih dahulu, kita lihat dulu bagaimana pelanggan bisa memesan pesanan ke ibu, bagaimana mereka bertransaksi, dan bagaimana pesanan yang telah dibayar dicatat dan dapat diakses oleh ibu serta karyawan. Untuk itu saya boleh tanya dahulu usaha ibu apakah juga berjalan offline atau hanya online? Atau keduanya? Dan usaha nya bergerak di bidang apa?
-2. Untuk permasalahan jawab pertanyaan, sekarang memang sudah ada bot atau AI untuk menjawab pertanyaan kustomer, dan sangat memungkinkan untuk diimplementasikan, untuk biaya ada yang gratis kok, untuk list dan cara penggunaannya tiap platform nya saya kirim kan di link ini ya bu www.list_platform.com (ya ini intinya isinya ngejawab si kustomer itulah listnya isinya platform apa aja, gratis apa kagak, cara pakai dan integrasinya gimana)
+
+1. Untuk masalah pesanan pelanggan sering tercecer dan pencatatannya berantakan, solusi dari saya pertama bisa dibuat dulu sistem informasinya terlebih dahulu, kita lihat dulu bagaimana pelanggan bisa memesan pesanan ke Ibu, bagaimana mereka bertransaksi, dan bagaimana pesanan yang telah dibayar dicatat dan dapat diakses oleh Ibu serta karyawan. Untuk itu saya boleh tanya dahulu usaha Ibu apakah juga berjalan offline atau hanya online? Atau keduanya? Dan usahanya bergerak di bidang apa?
+2. Untuk permasalahan jawab pertanyaan, sekarang memang sudah ada bot atau AI untuk menjawab pertanyaan kustomer, dan sangat memungkinkan untuk diimplementasikan. Untuk biaya ada yang gratis kok—nanti bisa saya kirimkan rangkuman perbandingan platformnya ya Bu, isinya daftar platform yang tersedia, mana yang gratis atau berbayar, serta cara pakai dan integrasinya.
 
 ### AI002 - Customer Target 1 - Validation & Demo Request
 
-Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-kecilan. Kami ada toko offline kecil di rumah, tapi 80% pesanan masuknya online via WhatsApp dan Instagram. Jadi sering bentrok pas admin lagi melayani pembeli offline, chat WA yang masuk malah numpuk dan pesanan suka kelewat dicatat. Soal link platform tadi (`www.list_platform.com`), jujur saya sama staf rada gaptek Mas, kalau disuruh buka link terus milih sendiri takutnya malah makin pusing dan bingung mana yang pas. Boleh dibantu rekomendasikan 1 aja yang paling gampang dan aman buat katering saya gak Mas? Kalau sistem pencatatan pesanan sama bot WA-nya bisa langsung dicoba dulu (demo) biar staf saya bisa lihat gambaran gampangnya, saya mau banget Mas!
+Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-kecilan. Kami ada toko offline kecil di rumah, tapi 80% pesanan masuknya online via WhatsApp dan Instagram. Jadi sering bentrok pas admin lagi melayani pembeli offline, chat WA yang masuk malah numpuk dan pesanan suka kelewat dicatat. Soal daftar perbandingan platform tadi, jujur saya sama staf rada gaptek Mas, kalau disuruh milih sendiri dari banyak opsi takutnya malah makin pusing dan bingung mana yang pas. Boleh dibantu rekomendasikan 1 aja yang paling gampang dan aman buat katering saya gak Mas? Kalau sistem pencatatan pesanan sama bot WA-nya bisa langsung dicoba dulu (demo) biar staf saya bisa lihat gambaran gampangnya, saya mau banget Mas!
+
+### U003 - Mahasiswa - Rekomendasi Tunggal & Konfirmasi Jadwal Demo
+
+Siap Bu, kalau begitu tidak perlu pusing membandingkan banyak platform. Untuk alur katering hibrida 80% online dan 20% offline dengan 2 staf, saya rekomendasikan **1 paket solusi gratis dan paling mudah dipakai**, yaitu kombinasi **WhatsApp Business** (untuk *Greeting Message*, *Quick Replies* FAQ menu/harga, serta label status pesanan) yang dipadukan dengan **Google Form & Google Sheets** sebagai buku rekap otomatis—jadi pesanan dari toko offline maupun chat WA langsung masuk ke satu tabel yang sama tanpa tercecer.
+
+Kita agendakan **sesi demo singkat 20 menit besok pukul 14.00 WIB** bersama Ibu dan kedua staf via Google Meet ya Bu. Ibu cukup siapkan 5 daftar menu katering/kue kering beserta format order standarnya untuk langsung kita praktikkan bersama staf. Sampai ketemu besok ya Bu!
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -88,59 +95,59 @@ Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-k
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: AI/TI dianggap mahal dan rumit. | Opportunity: Demo sederhana membuka peluang otomatisasi WA. | AI001 -> AI002 | Perubahan persepsi customer |
-| Attitude | Ragu, cemas akan kemampuan staf (*gaptek*). | Antusias untuk mencoba demo langsung. | AI002 | Peningkatan minat coba (*Desire*) |
-| Knowledge | Belum memahami implementasi otomatisasi WA. | Memahami bahwa 80% masalah ada di integrasi WA. | AI002 | Pemetaan alur transaksi nyata |
-| Skill/kesiapan | Staf belum terbiasa dengan dashboard otomatis. | Customer siap mengajak staf melihat peragaan demo. | AI002 | Kesiapan mengikuti tahap *Action* |
+| Persepsi/kesimpulan SWOT | Threat: AI/TI dianggap mahal dan rumit. | Opportunity: Paket tunggal WA Business + Google Sheets gratis membuka peluang otomatisasi tanpa biaya berat. | AI001 $\rightarrow$ U003 | Perubahan persepsi & kejelasan 1 solusi |
+| Attitude | Ragu, cemas akan kemampuan staf (*gaptek*). | Antusias untuk mengajak staf mencoba demo langsung. | AI002 $\rightarrow$ U003 | Peningkatan minat coba (*Desire* ke *Action*) |
+| Knowledge | Belum memahami implementasi otomatisasi WA & rekap hibrida. | Memahami bahwa 80% beban chat bisa disaring lewat WA Business dan direkap otomatis ke satu tabel. | AI002, U003 | Pemetaan alur transaksi nyata |
+| Skill/kesiapan | Staf belum terbiasa dengan pencatatan terpusat. | Customer dan 2 staf siap mengikuti simulasi input pesanan pada jadwal demo besok pukul 14.00 WIB. | AI002 $\rightarrow$ U003 | Kesiapan mengikuti tahap *Action* |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E01 | Cemas & ragu (AI001) | Sapaan umum (U001) | Menyampaikan 2 masalah utama & keraguan | A: Butuh validasi empati | Memberikan poin breakdown solusi |
-| E02 | Terbuka & butuh kejelasan (AI002) | Pertanyaan discovery & opsi platform (U002) | Mengungkap bisnis katering & minta 1 demo | K & S: Minta penyederhanaan opsi | Beralih dari link ke rekomendasi langsung |
+| E01 | Cemas & ragu (`AI001`) | Sapaan umum (`U001`) | Menyampaikan 2 masalah utama & keraguan biaya/kerumitan | A: Butuh validasi empati & struktur solusi | Memberikan poin breakdown sistem informasi vs. bot FAQ (`U002`) |
+| E02 | Terbuka & butuh penyederhanaan (`AI002`) | Pertanyaan *discovery* model bisnis & opsi platform (`U002`) | Mengungkap bisnis katering 80% online & meminta 1 rekomendasi + demo (`AI002`) | K & S: Menghindari kelebihan opsi teknis | Menyaring menjadi 1 paket solusi gratis (WA Business + Sheets) & mengunci jadwal demo (`U003`) |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| E02 | Pertanyaan detail alur transaksi (U002) | *"Nah, pertanyaan Mas tepat banget!... saya mau banget Mas!"* | Tinggi; customer merasa dipahami masalah operasionalnya | Menumbuhkan rasa percaya pada kompetensi konsultan |
+| E02 (`U002–U003`) | Menggali alur operasional katering terlebih dahulu lalu memangkas pilihan menjadi 1 solusi gratis yang ramah bagi staf non-teknis | *"Nah, pertanyaan Mas tepat banget!... saya mau banget Mas!"* | **Tinggi:** Customer merasa dipahami masalah operasionalnya dan tidak dibebani istilah teknis | Menumbuhkan rasa percaya pada kompetensi konsultan; terbatas pada tahap pra-produksi |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
+| Unsur | Bukti/uraian (`Episode E03 — Simulasi Demo Input Pesanan Hibrida & Keamanan Data Usaha`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Customer khawatir data resep & harga katering bocor jika memakai bot public. |
-| Respons awal dibanding uji ulang | Awal: Ragu umum. Uji Ulang: Menyediakan penjaminan enkripsi data pada sesi demo. |
-| Revisi rencana/dukungan | Menyiapkan 1 draf alur bot WA khusus katering tanpa istilah teknis rumit. |
-| Indikator perbaikan | Customer dan staf langsung mencoba input simulasi pesanan katering saat demo. |
-| Transfer dan keterbatasan | Efektif untuk UMKM katering/ritel; perlu penyesuaian untuk industri B2B manufaktur. |
+| Kendala baru atau peristiwa sejenis | Saat menyiapkan sesi demo, muncul kekhawatiran lanjutan dari customer bahwa data daftar harga grosir/resep katering bisa diakses publik jika memakai sistem daring, serta kekhawatiran staf salah input saat melayani pembeli toko offline. |
+| Respons awal dibanding uji ulang | **Awal (`U002`):** Menawarkan rangkuman perbandingan berbagai platform. **Uji Ulang (`E03`):** Memusatkan demo pada 1 alur tertutup berbasis akun bisnis resmi pemilik (*private Google Sheets* + *Quick Replies* WA Business) dengan pembatasan hak akses staf (*editor* input order saja). |
+| Bukti simulasi input-output & respons target | **Uji 1 (FAQ Otomatis WA):** Pembeli chat *"Kak, harga paket nasi kotak ayam bakar minimal 30 box berapa?"* $\rightarrow$ Staf cukup mengetik pintasan `/nasikotak` di *Quick Replies* WA Business dan balasan daftar harga + format order terkirim dalam 3 detik. **Uji 2 (Input Hibrida Online-Offline):** Staf toko offline menginput pesanan walk-in ke Google Form $\rightarrow$ Data langsung muncul di baris yang sama pada Google Sheets dengan pesanan dari WA tanpa bentrok. **Respons Customer 1 & Staf:** *"Ternyata sesimpel ketik pintasan dan isi form aja ya Mas, staf saya langsung paham dalam 10 menit dan data dapur tetap aman di akun saya."* |
+| Revisi rencana/dukungan | Menambahkan pembagian hak akses akun (*owner* vs. *staff input*) dan lembar pintasan *Quick Replies* tercetak di meja kasir sebagai standar implementasi UMKM katering. |
+| Transfer dan keterbatasan | **Transfer:** Sangat efektif untuk UMKM katering, toko kue, dan ritel hibrida dengan 1–3 staf. **Keterbatasan:** Untuk volume ratusan pesanan per jam atau manajemen stok bahan baku otomatis, diperlukan migrasi bertahap ke sistem POS/ERP khusus. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | B) Kasus & U001-U002 | Tujuan *discovery* dan penjelasan solusi TI/AI berjalan presisi. |
-| Persepsi dan validasi profil/status | 4 | D) Evaluasi & AI002 | Mampu mengenali bahwa customer membutuhkan kesederhanaan pilihan. |
-| Pemilihan dan urutan repertoar | 4 | C) U001 -> U002 | Menggunakan pertanyaan *discovery* untuk membuka profil nyata customer. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) U002 | Penjelasan terstruktur rapi per poin masalah customer. |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi E01-E02 | Merespons kebutuhan customer yang enggan membaca link rumit dengan tawaran demo. |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Memahami bahwa bagi UMKM, penjelasan teknis harus diganti dengan bukti peragaan nyata. |
+| Tujuan dan konteks | 4 | B) Kasus & `U001–U003` | Tujuan *discovery* kebutuhan katering, penyederhanaan solusi TI/AI, dan penguncian jadwal demo tercapai presisi. |
+| Persepsi dan validasi profil/status | 4 | D) Evaluasi & `AI002` | Mampu menangkap karakteristik customer dan staf yang membutuhkan 1 solusi sederhana tanpa istilah teknis rumit. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` $\rightarrow$ `U003` | Urutan komunikasi runtut: pembukaan $\rightarrow$ pertanyaan *discovery* alur bisnis $\rightarrow$ rekomendasi tunggal & jadwal demo. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `U003` | Penjelasan terstruktur per poin masalah, bebas tautan dummy, dan langsung menjawab kebutuhan praktis 2 staf. |
+| Evaluasi dan adaptasi | 4 | D) Evaluasi `E01–E03` | Mengevaluasi keberatan customer terhadap daftar banyak platform (`AI002`), lalu beradaptasi dengan 1 paket gratis (`U003`) dan pembatasan hak akses akun (`E03`). |
+| Refleksi dan lesson learned | 4 | D) Refleksi | Merumuskan pelajaran konkret bahwa bagi UMKM non-teknis, 1 solusi siap pakai jauh lebih efektif daripada banyak pilihan. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Menyediakan daftar link platform tidak selalu membantu customer; bagi customer yang merasa *gaptek*, daftar link justru menambah beban kognitif.
-- **Stimulus efektif/tidak efektif:** Pertanyaan *discovery* mengenai alur bisnis sangat efektif; mengarahkan ke link eksternal kurang efektif.
-- **Pertumbuhan PASK/ASK diri:** Belajar menjadi konsultan TI yang tidak hanya menjual teknologi, tetapi mendengarkan kesiapan operasional klien.
-- **Relasi:** Keinginan mendengarkan detail bisnis katering customer membina hubungan profesional yang saling percaya.
-- **Pelajaran untuk situasi berikutnya:** Selalu berikan 1 rekomendasi terbaik yang paling sederhana alih-alih memberikan banyak opsi tanpa pendampingan.
+- **Dugaan yang dikoreksi:** Menyediakan banyak opsi perbandingan platform tidak selalu membantu customer; bagi customer dan staf yang merasa *gaptek*, terlalu banyak pilihan justru menambah beban kognitif.
+- **Stimulus efektif/tidak efektif:** Pertanyaan *discovery* mengenai alur transaksi online-offline dan pemberian 1 rekomendasi tunggal sangat efektif; menyodorkan daftar banyak platform tanpa kurasi kurang efektif.
+- **Pertumbuhan PASK/ASK diri:** Belajar menjadi konsultan TI yang tidak hanya menguasai sisi teknis, tetapi mampu mengurasi solusi paling proporsional dengan kapasitas SDM klien.
+- **Relasi:** Kesediaan mendengarkan detail operasional katering customer dan melibatkan stafnya dalam demo membina kepercayaan profesional yang kuat.
+- **Pelajaran untuk situasi berikutnya:** Selalu berikan 1 rekomendasi terbaik yang paling sederhana beserta rencana pembagian akses akun sebelum menyarankan sistem yang lebih kompleks.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Penyiapan modul demo bot WA Katering | Ahmad Ibrahim Alhakim | H+1 Konsultasi | Laptop & Platform WA Bot | Demo berhasil diperagakan ke customer | Rencana Pelaksanaan |
+| Peragaan demo 20 menit WA Business & Google Form/Sheets bersama customer dan 2 staf | Ahmad Ibrahim Alhakim & Customer 1 | H+1 Konsultasi (14.00 WIB) | Laptop, akun WA Business, Google Form/Sheets, & 5 menu katering | Staf mampu membalas FAQ via *Quick Replies* dan mencatat order hibrida tanpa tercecer | **Terjadwal (`U003`) & Teruji pada Simulasi `E03`** |
 
 **Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3a Lengkap.

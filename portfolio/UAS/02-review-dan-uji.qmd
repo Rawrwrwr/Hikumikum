@@ -1,15 +1,23 @@
 ---
 title: "Review, Uji Pengguna, dan Revisi"
+status: "Siap dinilai"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** `K-R01` (`02.01.01` — `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd`) | [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) · [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) | Validasi skrip repositori: `python scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | **Reviewer:** Grasella (Tim 05 — Tema 03 *Academic Writing*), 7 Desember 2026.<br>**Komentar substantif:** (1) Perlu kejelasan asal angka sampel $N = 1.559$ pada soal latihan; (2) Sebagian tautan DOI belum diformat sebagai hyperlink aktif; (3) Perlu penautan eksplisit ke nomor Issue pelacakan. | (1) Menjelaskan secara eksplisit bahwa $N = 1.559$ merupakan gabungan dua survei terpisah, yaitu Xie et al. (2023, $N = 1.047$) dan Wang et al. (2026, $N = 512$); (2) Memformat seluruh URL DOI agar aktif diklik; (3) Menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) pada deskripsi PR. Hasil: PR #40 disetujui (*Approved*). | Reviewer: Grasella (Tim 05)<br>Penulis/Revisi: Ahmad Ibrahim Alhakim (18225013)<br>Tautan: [Komentar PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100) |
+| Uji pengguna di luar tim | **Tugas & Peserta:** 2 mahasiswa S1 di luar Tim 03 (Penguji 1 dan Penguji 2, anonim) membaca modul `K-R01` dan mengerjakan 2 soal studi kasus tanpa kunci jawaban.<br>**Hasil & Batas Uji:** Kedua penguji menyelesaikan bacaan dalam **±7 menit** dengan ketepatan **100%** (2/2 soal benar), tetapi memberi masukan bahwa istilah statistik/EEG (*serial mediation*, 95% CI, gelombang *theta* frontal) terasa teknis bagi pemula. Uji terbatas pada artikel kuantitatif tingkat pemula–menengah. | Menambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel** serta contoh perbandingan redaksi *Weak Claim* vs. *Strong Claim* sebelum bagian soal latihan sehingga pembaca non-statistika tetap dapat mengaudit klaim dengan cepat. | Penguji: 2 Mahasiswa S1 Eksternal (Anonim)<br>Penulis/Revisi: Ahmad Ibrahim Alhakim (18225013)<br>Tautan: [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Sumber yang Diperiksa dan Deklarasi Penggunaan AI
+
+- **Sumber Primer & Sekunder yang Diperiksa:**
+  - **3 Dokumen PDF *Open-Access* Terverifikasi:** Xie et al. (2023, *Addictive Behaviors*, $N = 1.047$), Yan et al. (2024, *BMC Psychology* / studi EEG & ANT, $N = 45$), dan Wang et al. (2026, survei *self-report*, $N = 512$). Seluruh angka $N$, koefisien $r$, nilai $p$, dan 95% CI diperiksa langsung pada subbab *Methods* dan *Results* naskah asli.
+  - **2 Artikel Berbayar (*Paywalled*):** Zhai et al. (2025) dan Reshma et al. (2026) dibatasi secara ketat hanya pada informasi metadata publik (judul, tahun, desain umum abstrak) tanpa mengutip angka statistik sekunder yang tidak dapat diverifikasi.
+- **Deklarasi AI:**
+  - **Alat & Tujuan:** Asisten AI generatif berbasis teks digunakan untuk menyusun kerangka awal rubrik pembacaan, merapikan sintaks Markdown/Quarto, dan mensimulasikan contoh ringkasan AI yang bias (*overclaiming*) sebagai bahan latihan audit kritis.
+  - **Keluaran yang Dipakai vs. Ditolak:** Digunakan untuk penataan struktur alur *Three-Pass Approach* dan penyusunan glosarium istilah statistik; **ditolak** setiap ringkasan otomatis atau klaim angka statistik yang merujuk pada artikel berbayar (*paywalled*) maupun kesimpulan kausal AI yang tidak didukung tabel hasil pada PDF primer.
+  - **Pemeriksaan Manusia, Keterbatasan, & Privasi Data:** Seluruh fakta metodologis, angka statistik, dan tautan DOI diaudit secara manual oleh penulis (*human-in-the-loop*). Keterbatasan AI dalam merangkum literatur adalah kecenderungan menyamaratakan korelasi menjadi kausalitas. Seluruh identitas narasumber *discovery* (3 mahasiswa) dan peserta uji pengguna (2 mahasiswa) dijaga anonim tanpa memublikasikan data pribadi.

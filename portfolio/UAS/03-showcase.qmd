@@ -1,10 +1,46 @@
 ---
 title: "Showcase dan Hasil"
+status: "Siap dinilai"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:** Artefak `K-R01` (`02.01.01`) — `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` ([PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) · [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43)) | [Laporan Paper TAIDA](paper.qmd) | [Presentasi Slides TAIDA](slides.qmd).
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+## Kebutuhan Pengguna dan Peragaan Penggunaan Artefak
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+Berdasarkan *discovery* terhadap 3 mahasiswa S1, pengguna kerap mengutip klaim sebab-akibat dari judul atau ringkasan AI tanpa memeriksa bagian *Methods* dan *Results*. Artefak `K-R01` memperagakan alur kerja praktis untuk mengaudit paper sebelum dikutip:
+
+1. **Pemetaan Anatomi 4 Bagian Paper:** Membimbing pembaca memeriksa fungsi spesifik bagian *Abstrak, Metode, Hasil,* dan *Diskusi*.
+2. **Eksekusi *Three-Pass Approach* (5–10 Menit/Paper):**
+   - *Pass 1 (Pemindaian Struktur):* Mengidentifikasi desain studi (misalnya *cross-sectional* vs. eksperimental).
+   - *Pass 2 (Pemeriksaan Bukti):* Mengecek ukuran sampel ($N$), instrumen ukur (*self-report* vs. tes perilaku/EEG), serta signifikansi statistik ($p$, $r$, 95% CI).
+   - *Pass 3 (Audit Kritis):* Mencocokkan klaim pada *Discussion* dengan angka aktual di *Results* serta membaca paragraf *Limitations*.
+3. **Deteksi 4 *Critical Reading Red Flags*:** Diperagakan langsung pada studi EEG Yan et al. (2024)—di mana judul mengesankan dampak negatif pada fungsi atensi, padahal skor kecepatan reaksi perilaku pada *Attention Network Test* (ANT) tidak signifikan ($p > 0,05$) dan korelasi hanya muncul pada daya gelombang *theta* frontal ($r = -0,395, p = 0,007$).
+
+## Hasil Uji, Perubahan, Dampak, dan Keterbatasan
+
+- **Hasil Uji Teknis & Pengguna:** Modul lolos validasi struktur repositori (`python scripts/check_artifacts.py` $\rightarrow$ `PASS: 42 artifacts, 6 learning paths`) serta diuji coba pada 2 mahasiswa S1 eksternal dengan waktu baca rata-rata **±7 menit** dan ketepatan **100%** (2/2 soal studi kasus terjawab benar).
+- **Perubahan & Dampak:** Setelah uji pengguna dan *peer review* PR #40, ditambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel** serta kontras *Weak Claim vs. Strong Claim*, sehingga pengguna mampu menurunkan redaksi sitasi yang berlebihan menjadi klaim asosiatif yang akurat secara metodologis.
+- **Keterbatasan:** `K-R01` dirancang khusus untuk artikel riset empiris kuantitatif tingkat pemula hingga menengah; modul ini belum mencakup rubrik evaluasi untuk penelitian kualitatif murni, *systematic review*/meta-analisis, maupun pengujian ulang data mentah (*statistical re-analysis*).
+
+## Penyajian TAIDA dan Sinergi Triune (II, CI, dan AI)
+
+- **Kerangka Komunikasi TAIDA:**
+  - **Target:** Mahasiswa S1 penyusun tinjauan pustaka dan dosen/asisten pengampu mata kuliah riset (sasaran: $\ge 85\%$ pembaca mampu mengaudit paper dalam $\le 10$ menit).
+  - **Attention:** Mengangkat kasus nyata bias sitasi akibat mengandalkan ringkasan AI pada paper Yan et al. (2024).
+  - **Interest:** Menawarkan solusi terstruktur berupa *Three-Pass Approach*, 4 *Red Flags*, dan glosarium statistik praktis.
+  - **Desire:** Membuktikan kelayakan melalui hasil *PASS* skrip CI, *approval* PR #40, dan skor 100% pada uji pengguna eksternal.
+  - **Action:** Menetapkan pemicu waktu (*time trigger* 5–10 menit audit sebelum sitasi) serta jalur respons apabila ditemukan *Red Flag* atau artikel *paywalled*.
+- **Sinergi Triune (*Individual, Collective, & Artificial Intelligence*):**
+  - **Individual Intelligence (II):** Audit manual terhadap 5 rujukan ilmiah, perumusan rubrik 4 *Red Flags*, dan penulisan modul `K-R01`.
+  - **Collective Intelligence (CI):** Pembagian alur kurikulum Tim 03 (`K-R01` $\rightarrow$ `S-R01` $\rightarrow$ `P-R01` $\rightarrow$ `C-R01`), wawancara *discovery* 3 mahasiswa, *peer review* lintas tim oleh Grasella (Tim 05), serta umpan balik 2 penguji eksternal.
+  - **Artificial Intelligence (AI):** Pemanfaatan asisten AI untuk merapikan struktur penyajian dan mensimulasikan contoh ringkasan AI yang bias sebagai studi kasus audit manusia.
+
+## Tanya Jawab, Saran Lintas Tim, dan Tindak Lanjut
+
+| Pertanyaan / Saran Lintas Tim | Jawaban & Penjelasan | Tindak Lanjut Terverifikasi |
+|---|---|---|
+| **Grasella (Tim 05 — PR #40):** Dari mana asal angka $1.559$ responden pada soal studi kasus latihan? | Angka $1.559$ adalah total responden gabungan dari dua studi survei *cross-sectional* berbeda yang dibandingkan dalam soal latihan. | Memperjelas rincian pada naskah latihan bahwa angka tersebut merupakan gabungan Xie et al. (2023, $N = 1.047$) dan Wang et al. (2026, $N = 512$). |
+| **Grasella (Tim 05 — PR #40):** Beberapa tautan DOI belum dapat diklik langsung dan Issue pelacakan belum tertaut. | Seluruh rujukan perlu memiliki tautan DOI aktif agar pembaca dapat langsung memverifikasi naskah primer. | Mengubah seluruh DOI menjadi hyperlink aktif dan menautkan [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) pada PR #40 hingga mendapat *approval*. |
+| **Penguji Eksternal (Uji Pengguna):** Istilah seperti *serial mediation*, 95% CI, dan gelombang *theta* frontal cukup sulit dipahami pembaca pemula. | Pembaca dari berbagai jurusan membutuhkan panduan singkat agar tidak terhambat istilah teknis saat mengaudit tabel hasil. | Menambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel** tepat sebelum bagian latihan. |

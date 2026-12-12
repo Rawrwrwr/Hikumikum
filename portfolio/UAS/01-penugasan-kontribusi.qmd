@@ -1,14 +1,21 @@
 ---
 title: "Penugasan dan Kontribusi"
+status: "Siap dinilai"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 03 (*Hikumikum*) — Tema 02: *AI for Literature Research* (`02-literature-research`) | Periode: Desember 2026 | Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons>.
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| `K-R01` (`02.01.01` — *Struktur paper dan pembacaan kritis*, `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd`) | Wawancara anonim terhadap 3 mahasiswa S1 di luar Tim 03 menunjukkan pengguna sering mengutip klaim kausal dari abstrak/ringkasan AI tanpa memeriksa bagian *Methods* dan *Results*, serta kesulitan memahami istilah teknis statistik. | **Ahmad Ibrahim Alhakim (18225013)** — Perancang kerangka *Three-Pass Approach*, 4 *Critical Reading Red Flags*, audit 5 rujukan ilmiah, soal latihan, dan revisi *peer review*. | [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) · [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) | **Selesai & Disetujui** (*Approved* 7 Des 2026; lolos `check_artifacts.py`: `PASS: 42 artifacts, 6 learning paths`). |
+| `S-R01` (`02.02.01` — *Pembacaan dan pencarian literatur berbantuan AI*) | Mahasiswa membutuhkan strategi menyaring dan mencari alternatif sumber *open-access* ketika menemukan artikel berbayar (*paywalled*). | **Ammar Zharif Fakhrudin** — Penulis modul keterampilan pencarian dan pembacaan paper berbantuan AI. | Terintegrasi pada alur belajar Tema 02 (`02-literature-research`) | Selesai (terhubung sebagai tahap lanjutan setelah `K-R01`). |
+| `P-R01` (`02.03.01` — *Templat prompt terstruktur untuk analisis literatur*) | Pengguna membutuhkan struktur *prompt* yang mencegah AI mengarang kesimpulan di luar data metode/hasil paper. | **Erin Cherryl Angela** — Penulis templat *prompt* audit metodologi dan ekstraksi bukti paper. | Terintegrasi pada alur belajar Tema 02 (`02-literature-research`) | Selesai (terhubung sebagai tahap ketiga setelah `S-R01`). |
+| `C-R01` (`02.04.01` — *Studi kasus sintesis lima paper*) | Pengguna membutuhkan contoh utuh bagaimana hasil audit dari `K-R01`, `S-R01`, dan `P-R01` disintesis menjadi tinjauan pustaka yang valid. | **Kezia Josephine Manik, Putu Nasya Adfarizka Winarta, dan Rulyansyah Fajar Ramadhan** — Penyusun studi kasus komparatif lima paper. | Terintegrasi pada alur belajar Tema 02 (`02-literature-research`) | Selesai (menjadi puncak penerapan alur belajar Tim 03). |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Rincian Kontribusi Individual (Ahmad Ibrahim Alhakim — 18225013)
+
+1. **Perancangan Fondasi Kurikulum Tim 03 (`K-R01`):** Menyusun modul fondasi `02-01-01-k-r01.qmd` sebagai gerbang wajib sebelum mahasiswa menggunakan AI untuk merangkum literatur, mencakup anatomi 4 bagian paper empiris, strategi *Three-Pass Approach*, dan daftar periksa 4 *Critical Reading Red Flags*.
+2. **Audit Empiris & Transparansi Sumber Primer:** Melakukan verifikasi manual langsung pada 3 dokumen PDF *open-access* primer (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) serta memisahkan secara ketat 2 artikel berbayar (*paywalled*: Zhai et al., 2025; Reshma et al., 2026) agar tidak ada angka statistik sekunder yang dikutip tanpa bukti primer.
+3. **Pengujian & Penyelesaian Revisi PR:** Melaksanakan uji baca dengan 2 pengguna eksternal, menambahkan glosarium **Panduan Singkat Membaca Istilah & Statistik Tabel**, serta menuntaskan seluruh catatan *peer review* dari Tim 05 pada [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) hingga status *approved*.

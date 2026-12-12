@@ -1,15 +1,13 @@
 ---
 title: "Refleksi Individual"
+status: "Siap dinilai"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Ahmad Ibrahim Alhakim — 18225013
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Saya bertanggung jawab penuh merancang, menulis, dan memvalidasi artefak fondasi Tim 03 yaitu **`K-R01` (*Struktur paper dan pembacaan kritis*, kode `02.01.01`)** pada berkas `topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd` ([Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) · [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)). Keputusan utama yang saya ambil adalah menetapkan strategi *Three-Pass Approach*, 4 *Critical Reading Red Flags*, serta pemisahan ketat antara 3 PDF *open-access* primer (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dan 2 artikel *paywalled* (Zhai et al., 2025; Reshma et al., 2026) agar modul menjadi gerbang kendali mutu sebelum mahasiswa melangkah ke `S-R01`, `P-R01`, dan `C-R01`. Saya juga melaksanakan uji baca terhadap 2 pengguna eksternal (±7 menit waktu baca, ketepatan 100%) dan menyelesaikan revisi hingga PR #40 disetujui.
+- **Komunikasi dan kolaborasi:** Masukan *peer review* dari Grasella (Tim 05) pada [komentar PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100) serta masukan dari 2 penguji eksternal mengubah cara saya menyajikan informasi teknis. Awalnya saya menganggap pembaca otomatis memahami bahwa $N = 1.559$ adalah gabungan dua survei dan langsung mengerti istilah seperti *serial mediation* serta gelombang *theta* frontal. Setelah menerima umpan balik lintas tim dan pengguna, saya memecah rincian sampel menjadi $N = 1.047 + 512$, mengaktifkan seluruh tautan DOI, dan menambahkan kotak **Panduan Singkat Membaca Istilah & Statistik Tabel**.
+- **Integritas AI:** Saya menggunakan asisten AI generatif berbasis teks untuk membantu menyusun struktur kerangka awal modul, merapikan format Quarto/Markdown, dan membuat simulasi contoh ringkasan AI yang bias (*overclaiming*) untuk bahan latihan. Saya **menolak** menggunakan ringkasan otomatis maupun angka statistik yang berasal dari artikel *paywalled* tanpa dokumen PDF primer. Seluruh angka statistik ($N$, $r$, $p$, 95% CI) saya periksa dan cocokkan secara manual terhadap subbab *Methods* dan *Results* pada ketiga PDF *open-access* asli. Keterbatasan utama AI yang saya temukan adalah kecenderungannya menyederhanakan korelasi survei menjadi klaim kausal sehingga verifikasi manusia tetap mutlak diperlukan.
+- **Pembelajaran:** Proses penyusunan dan pengujian `K-R01` mengubah kebiasaan saya saat membaca literatur ilmiah: saya tidak lagi memercayai kesimpulan dari judul, abstrak, atau ringkasan AI sebelum memeriksa desain studi, instrumen ukur, dan nilai signifikansi pada tabel hasil. Sebagai langkah perbaikan konkret yang dapat diperiksa ke depan, saya menerapkan protokol audit 5–10 menit `K-R01` beserta pemisahan rujukan *open-access* vs. *paywalled* secara konsisten pada seluruh penyusunan makalah dan laporan kuliah saya berikutnya.

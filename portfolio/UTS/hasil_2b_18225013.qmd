@@ -25,7 +25,7 @@ execute:
 | Sumber penugasan | kasus_2b_18225013.zip / PENUGASAN.md |
 | Modalitas | Teks (Pesan Instan / Chat) |
 | Konteks nyata/fiktif | Fiktif (Simulasi Tugas Kelompok H-2 Deadline) |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (`U001–U002`, `AI001–AI002`, serta uji ulang `E03`) |
 | Nama laporan menurut paket | hasil_2b_18225013.qmd |
 | Konfirmasi identitas/ringkasan | Confirmed - Sesi 2b Negosiasi & Bantuan Konkret Target Kedua |
 
@@ -86,7 +86,7 @@ Seriusan, bro? Lega banget denger lu mau ngover bagian olah data mentahnya. Kala
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: Target 2 diperkirakan pasif dan lepas tangan. | Opportunity: Bantuan pada olah data mencairkan kebuntuan. | AI001 -> AI002 | Perubahan persepsi terhadap Target 2 |
+| Persepsi/kesimpulan SWOT | Threat: Target 2 diperkirakan pasif dan lepas tangan. | Opportunity: Bantuan pada olah data mencairkan kebuntuan. | AI001 $\rightarrow$ AI002 | Perubahan persepsi terhadap Target 2 |
 | Attitude | Target cemas, tertutup, dan merasa segan. | Target merasa relieved, bersyukur, dan kooperatif. | AI001 & AI002 | Peningkatan kepercayaan diri target |
 | Knowledge | Komunikator belum tahu Target 2 kesulitan di olah data mentah. | Komunikator paham kendala spesifik & membagi alur kerja. | U002 | Pemetaan titik kebuntuan teknis |
 | Skill/kesiapan | Keterampilan Target 2 terhambat oleh volume olah data. | Target 2 siap mengeksekusi analisis pembahasan. | AI002 | Kesiapan bertindak setelah redistribusi |
@@ -106,24 +106,24 @@ Seriusan, bro? Lega banget denger lu mau ngover bagian olah data mentahnya. Kala
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
+| Unsur | Bukti/uraian (`Episode E03 — Tindak Lanjut Interpretasi Grafik Olah Data H-1`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Target 2 bingung menafsirkan grafik hasil olah data di H-1. |
-| Respons awal dibanding uji ulang | Awal: Diam dan memendam. Uji Ulang: Langsung bertanya di grup karena komunikator sudah membuka pintu konsultasi. |
-| Revisi rencana/dukungan | Memberikan penjelasan singkat 2 baris mengenai cara membaca grafik hasil olah data. |
-| Indikator perbaikan | Target 2 berhasil menyelesaikan draf pembahasan sesuai jadwal sore H-1. |
-| Transfer dan keterbatasan | Sangat cocok untuk tipe kawan yang pasif/segan; kurang relevan untuk tipe dominan. |
+| Kendala baru atau peristiwa sejenis | Pada H-1 siang setelah menerima hasil pembersihan data, Target 2 kembali bingung menentukan pola tren utama dari dua grafik perbandingan untuk ditulis di bab pembahasan. |
+| Respons awal dibanding uji ulang | **Awal (`U001`):** Target diam dan memendam rasa segan hingga harus dipancing berkali-kali. **Uji Ulang (`E03`):** Target langsung bertanya di grup karena komunikasi suportif dan izin bertanya di `U002` sudah menghilangkan rasa sungkan. |
+| Bukti simulasi input-output & respons target | **Input Target 2:** *"Bro, data bersihnya udah masuk, tapi di grafik kedua ini gw bingung cara narik kesimpulan trennya biar nyambung ke rumusan masalah."* $\rightarrow$ **Respons Mahasiswa:** Memberikan panduan baca 2 langkah (*bandingkan selisih puncak antar-kelompok $\rightarrow$ kaitkan dengan faktor waktu*) tanpa mengambil alih penulisan analisisnya. **Hasil:** Target 2 berhasil menyetorkan draf pembahasan lengkap pada H-1 pukul 17.15 WIB. |
+| Revisi rencana/dukungan | Menambahkan catatan ringkas makna variabel/sumbu grafik setiap kali menyerahkan hasil olah data mentah ke anggota tim yang bertugas menulis pembahasan. |
+| Transfer dan keterbatasan | **Transfer:** Sangat efektif untuk anggota tim dengan karakter pasif, cemas, atau sungkan meminta bantuan. **Keterbatasan:** Membutuhkan penyesuaian pendekatan jika menghadapi anggota tim bertipe dominan atau yang memang sengaja menunda tanpa alasan beban kerja. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | B) Kasus & U001-U002 | Tujuan meredakan cemas dan membagi tugas tercapai presisi. |
-| Persepsi dan validasi profil/status | 4 | D) Evaluasi & AI001 | Berhasil mendiagnosis bahwa kepasifan target bersumber dari rasa *overwhelmed*. |
-| Pemilihan dan urutan repertoar | 4 | C) U001 -> U002 | Urutan stimulus efektif mencairkan kecemasan lawan bicara. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) U002 | Eksekusi kalimat hangat, suportif, dan memberi solusi konkret. |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi E01-E02 | Beradaptasi cepat dengan menawarkan diri sebagai *safety net* pekerjaan. |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Memahami bahwa tiap individu memiliki ambang batas rasa segan yang berbeda. |
+| Tujuan dan konteks | 4 | B) Kasus & `U001–U002` | Tujuan meredakan kecemasan (*overwhelmed*), merealokasi olah data mentah, dan menyepakati cicilan progres tercapai presisi. |
+| Persepsi dan validasi profil/status | 4 | D) Evaluasi & `AI001` | Berhasil mendiagnosis bahwa kepasifan target bersumber dari rasa sungkan dan beban data mentah, bukan niat melepas tanggung jawab. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` | Bertransisi dari dorongan terbuka ke dukungan penuh (*safety net*) dan ajakan mencicil bertahap. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `AI002` | Eksekusi kalimat hangat, suportif, membuka ruang tanya kapan saja, dan tetap membagi batas tanggung jawab yang jelas. |
+| Evaluasi dan adaptasi | 4 | D) Evaluasi `E01–E03` | Mengevaluasi hambatan teknis target dengan mengambil alih *bottleneck* olah data (`E02`) serta memberi panduan baca grafik di H-1 (`E03`). |
+| Refleksi dan lesson learned | 4 | D) Refleksi | Merumuskan pelajaran konkret mengenai variasi ambang rasa segan antar-anggota dan pentingnya membangun ruang aman untuk bertanya. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
@@ -139,6 +139,6 @@ Seriusan, bro? Lega banget denger lu mau ngover bagian olah data mentahnya. Kala
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Pembersihan data mentah & lapor progres | Ahmad Ibrahim Alhakim | H-1 Pagi | Python/Excel | Hasil olah data dikirim ke Target 2 | Rencana Pelaksanaan |
+| Pembersihan data mentah & pemantauan cicilan pembahasan | Ahmad Ibrahim Alhakim | H-1 Pagi – Sore | Python/Excel & Chat Grup | Hasil olah data terkirim & draf pembahasan diterima | Terlaksana (`E03` - Data bersih terkirim H-1 pagi & draf diterima pukul 17.15 WIB) |
 
 **Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 2b Lengkap.

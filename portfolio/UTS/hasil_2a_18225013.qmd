@@ -25,7 +25,7 @@ execute:
 | Sumber penugasan | kasus_2a_18225013.zip / PENUGASAN.md |
 | Modalitas | Teks (Pesan Instan / Chat) |
 | Konteks nyata/fiktif | Fiktif (Simulasi Tugas Kelompok H-2 Deadline) |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (`U001–U002`, `AI001–AI002`, serta uji ulang `E03`) |
 | Nama laporan menurut paket | hasil_2a_18225013.qmd |
 | Konfirmasi identitas/ringkasan | Confirmed - Sesi 2a Negosiasi Pembagian Tugas Kelompok |
 
@@ -86,7 +86,7 @@ Nah, gokil! Tengks banget ya bro udah ngertiin kondisi gw. Kalau dibantu pangkas
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: Target 1 diperkirakan lepas tanggung jawab. | Opportunity: Redistribusi beban kerja menghasilkan komitmen nyata. | AI001 -> AI002 | Perubahan persepsi terhadap Target 1 |
+| Persepsi/kesimpulan SWOT | Threat: Target 1 diperkirakan lepas tanggung jawab. | Opportunity: Redistribusi beban kerja menghasilkan komitmen nyata. | AI001 $\rightarrow$ AI002 | Perubahan persepsi terhadap Target 1 |
 | Attitude | Target defensif & cemas; Komunikator sempat mengancam. | Kedua pihak saling percaya & kooperatif. | U002 & AI002 | Hubungan tim kembali harmonis |
 | Knowledge | Komunikator belum tahu beban analisis data terlalu berat bagi Target 1. | Komunikator memahami kendala spesifik & waktu Target 1. | AI001 | Keterbukaan informasi kendala |
 | Skill/kesiapan | Keterampilan negosiasi belum terarah pada penetapan *interim deadline*. | Terampil membagi tugas (*scoping*) & menetapkan *interim deadline*. | U002 | Kesepakatan jadwal cicilan |
@@ -106,24 +106,24 @@ Nah, gokil! Tengks banget ya bro udah ngertiin kondisi gw. Kalau dibantu pangkas
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
+| Unsur | Bukti/uraian (`Episode E03 — Tindak Lanjut Hambatan Draf H-1`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Target 1 mengalami hambatan saat menyusun draf pembahasan di H-1. |
-| Respons awal dibanding uji ulang | Awal: Diam dan menunda. Uji Ulang: Proaktif bertanya di grup karena sudah merasa aman. |
-| Revisi rencana/dukungan | Menyediakan poin-poin outline pembahasan untuk mempercepat pengerjaan Target 1. |
-| Indikator perbaikan | Draf cicilan masuk tepat waktu pada H-1 sore. |
-| Transfer dan keterbatasan | Efektif untuk dinamika teman sebaya; perlu penyesuaian jika menghadapi hubungan hirarkis. |
+| Kendala baru atau peristiwa sejenis | Pada H-1 pagi, Target 1 kembali mengalami kebuntuan dalam menyusun alur pembahasan karena belum terbiasa menghubungkan hasil olah data dengan tinjauan pustaka. |
+| Respons awal dibanding uji ulang | **Awal (`U001`):** Target diam hingga H-2 dan komunikator sempat memberi ultimatum 24 jam. **Uji Ulang (`E03`):** Target proaktif bertanya di grup karena *psychological safety* sudah terbentuk, dan komunikator merespons dengan *scaffolding* terarah. |
+| Bukti simulasi input-output & respons target | **Input Target 1:** *"Bro, gw udah mulai ngetik pembahasan tapi bingung nyambungin ke tabel hasil, enaknya mulai dari mana ya?"* $\rightarrow$ **Respons Mahasiswa:** Mengirimkan kerangka 3 poin utama (*ringkasan temuan utama $\rightarrow$ perbandingan dengan pustaka $\rightarrow$ implikasi praktis*) tanpa menuliskan paragrafnya. **Hasil:** Target 1 berhasil menyetorkan draf pembahasan 1,5 halaman pada H-1 pukul 16.45 WIB. |
+| Revisi rencana/dukungan | Menambahkan standar pemberian *outline* kerangka kerja (tanpa mengambil alih eksekusi) setiap kali melakukan *re-scoping* tugas anggota tim. |
+| Transfer dan keterbatasan | **Transfer:** Efektif diterapkan pada dinamika kerja kelompok teman sebaya di perkuliahan. **Keterbatasan:** Membutuhkan penyesuaian gaya bahasa menjadi lebih formal apabila diterapkan pada tim lintas angkatan atau hubungan kerja hirarkis. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | B) Kasus & U001-U002 | Tujuan negosiasi dan penyelesaian tugas tercapai presisi. |
-| Persepsi dan validasi profil/status | 4 | D) Evaluasi & AI001 | Memvalidasi alasan keterlambatan tanpa menghakimi. |
-| Pemilihan dan urutan repertoar | 4 | C) U001 -> U002 | Bertransisi dari pertanyaan umum ke tawaran *scoping* konkret. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) U002 | Menggunakan bahasa akrab, hangat, namun tetap memiliki ketegasan batas (*accountability*). |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi E01-E02 | Menyesuaikan strategi komunikasi berdasarkan masukan beban kerja target. |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Memahami pentingnya *psychological safety* dalam kerja kelompok. |
+| Tujuan dan konteks | 4 | B) Kasus & `U001–U002` | Tujuan mengklarifikasi keterlambatan, membagi ulang beban secara adil, dan menjaga relasi pertemanan tercapai presisi. |
+| Persepsi dan validasi profil/status | 4 | D) Evaluasi & `AI001` | Mampu menangkap akar masalah (ketimpangan beban analisis data & deadline praktikum) serta memvalidasinya tanpa menghakimi. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` | Bertransisi dari pembukaan eksploratif ke validasi keluhan, pemangkasan skop kerja (*pembahasan*), dan penetapan tenggat cicilan. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `AI002` | Menggunakan bahasa sebaya yang akrab dan suportif namun tetap menjaga batas akuntabilitas anggota kelompok. |
+| Evaluasi dan adaptasi | 4 | D) Evaluasi `E01–E03` | Mengevaluasi efek kurang efektifnya ultimatum 24 jam di `U001`, lalu beradaptasi lewat *re-scoping* (`E02`) dan pemberian *outline* draf (`E03`). |
+| Refleksi dan lesson learned | 4 | D) Refleksi | Merumuskan pelajaran konkret mengenai *psychological safety* dan pentingnya *check-in* beban kerja sejak awal proyek. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
@@ -139,6 +139,6 @@ Nah, gokil! Tengks banget ya bro udah ngertiin kondisi gw. Kalau dibantu pangkas
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Penagihan cicilan draf pembahasan | Ahmad Ibrahim Alhakim | H-1 Sore | Chat Grup / PC | Draf pembahasan diterima di chat | Rencana Pelaksanaan |
+| Penagihan cicilan draf pembahasan | Ahmad Ibrahim Alhakim | H-1 Sore | Chat Grup / PC | Draf pembahasan diterima di chat | Terlaksana (`E03` - Draf diterima H-1 16.45 WIB) |
 
 **Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 2a Lengkap.
