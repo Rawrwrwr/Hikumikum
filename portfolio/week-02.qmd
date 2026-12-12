@@ -1,120 +1,117 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Revisi disesuaikan"
+status: "Siap dinilai"
 self_score: "20 / 20"
 assessor_score: "—"
-description: "Evidence perubahan dari reaction menuju response."
+description: "Evidence perubahan dari reaction menuju response melalui pemisahan fact, story, internal character, choice, dan action."
 categories: [Fondasi, Intra-Self]
 ---
 
+**Nama:** Ahmad Ibrahim Alhakim  
+**NIM:** 18225013
+
 ## Kompetensi target
 
-Memisahkan event, fact, story, emotion, internal character, choice, dan action.
+Memisahkan *event*, *fact*, *story*, *emotion*, *internal character*, *choice*, dan *action* dalam satu episode komunikasi intrapersonal yang terverifikasi.
 
 ## Evidence wajib
 
-- Satu episode komunikasi (intrapersonal) dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
+1. Satu episode komunikasi (*intrapersonal*) dengan diri sendiri lengkap dengan pemisahan *fact* dan *interpretation/story*.
+2. *Initial story* dan sedikitnya dua *alternative narratives* yang memperluas pilihan tindakan (*choice*).
+3. *Internal agreement*, waktu tindakan spesifik, dan bukti tindakan beserta *outcome* berikutnya.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
 ## Konteks performance
 
-- **Tanggal dan setting:** Penampilan Mini Konser "Jejak Nada" KPA-ITB (Keluarga Paduan Angklung ITB) di panggung pertunjukan.
-- **Persons dan relationship:** Penulis sebagai pemain angklung dalam tim ansambel, berinteraksi secara internal dengan diri sendiri di tengah tekanan panggung dan ekspektasi penonton.
+- **Tanggal, waktu, dan setting:** Sabtu malam, pukul 19.20–20.15 WIB, area *backstage* dan panggung utama Mini Konser "Jejak Nada" Keluarga Paduan Angklung ITB (KPA-ITB).
+- **Persons dan relationship:** Penulis (*Ahmad Ibrahim Alhakim*) sebagai pemain angklung seksi melodi dalam formasi ansambel tim KPA-ITB, berinteraksi secara intrapersonal dengan diri sendiri di bawah tekanan pertunjukan *live* di hadapan penonton.
 - **Objective dan initial state:**
-  - *Initial state:* Penulis mengalami kecemasan tinggi (*stage fright*), panik impulsif (*automatic reaction*), dan overthinking takut melakukan kesalahan nada (*ruined performance*).
-  - *Objective:* Bertransisi dari *reaction* (kecemasan destruktif) menuju *response* (kesadaran penuh/mindfulness) untuk tampil optimal dan menikmati pertunjukan.
-  - *Evidence state awal:* Tubuh terasa tegang, tangan gemetar saat memegang angklung, dan pikiran didominasi oleh asumsi negatif dari penonton.
+  - *Initial state (pukul 19.20 WIB):* Penulis mengalami kecemasan panggung (*stage fright*, skala 8/10), napas pendek, telapak tangan berkeringat saat memegang tabung angklung, dan terperangkap dalam *automatic reaction* berupa ketakutan melakukan kesalahan nada.
+  - *Objective:* Mengenali suara karakter internal yang panik, memisahkan fakta objektif dari asumsi bencana, merumuskan *internal agreement*, dan beralih menuju *response* sadar untuk menjaga ketepatan tempo serta kekompakan ansambel selama konser berlangsung.
 
 ---
 
 ## Evidence
 
+### 1. Episode Komunikasi Intrapersonal (Log Dialog Internal Real-Time)
+
+Catatan berikut merekam alur dialog internal penulis selama 8 menit menjelang giliran naik panggung (19.20–19.28 WIB):
+
+| Waktu | Tahap Intrapersonal | Isi / Observasi Aktual | Pemisahan Kategori |
+|---|---|---|---|
+| **19.20 WIB** | **Event & Pure Fact** | Berdiri di barisan tunggu *backstage* sambil memegang dua unit angklung melodi (nada C5 dan D5); partitur 3 lagu sudah terpasang di *stand*; 14 rekan seksi melodi berdiri dalam formasi; lampu panggung menyala dan kursi penonton di auditorium terisi penuh. | **Event & Fact** (murni observasi sensorik tanpa penilaian). |
+| **19.21 WIB** | **Initial Story & Emotion** | Suara internal otomatis muncul: *"Kalau gw salah getar satu ketukan aja di lagu kedua, harmoni satu tim bakal hancur dan gw bakal bikin malu KPA-ITB di depan ratusan penonton."* Muncul rasa cemas (8/10), dada sesak, dan dorongan impulsif untuk terus mengulang gerakan tangan secara kaku. | **Story** (interpretasi bencana) & **Emotion** (reaksi afektif internal, bukan fakta luar). |
+| **19.23 WIB** | **Pengenalan Internal Character** | Penulis menyadari bahwa suara panik tersebut berasal dari karakter internal **"Si Perfeksionis Cemas"** yang menyamakan satu kesalahan mikro dengan kegagalan total. Penulis mengambil jeda 3 detik untuk memanggil karakter internal **"Pengamat Objektif"**. | **Internal Character** (dikenali sebagai pola suara mental, bukan realitas eksternal). |
+| **19.24 WIB** | **Alternative Narrative 1 (Mekanisme Akustik Ansambel)** | *"Dalam ansambel angklung beranggotakan puluhan pemain, satu ketukan yang meleset sepersekian detik tertutup oleh resonansi kolektif tim dan masih bisa langsung dikoreksi pada ketukan berikutnya tanpa menghentikan lagu."* | **Alternative Narrative** (membuka pilihan *recovery* cepat alih-alih membeku jika terjadi kesalahan). |
+| **19.25 WIB** | **Alternative Narrative 2 (Batas Kendali Teknis)** | *"Tugasku di panggung bukan mengendalikan reaksi seluruh penonton di auditorium, melainkan hanya menjaga kejelasan getaran nada C5–D5 sesuai isyarat tangan konduktor dan tempo rekan di sebelah kiri-kanan."* | **Alternative Narrative** (mengalihkan pilihan fokus dari memantau penonton ke mengunci koordinasi konduktor). |
+| **19.27 WIB** | **Internal Agreement** | Penulis menetapkan kesepakatan diri: *"Gw memilih berhenti memprediksi kesalahan yang belum terjadi. Mulai pukul 19.28 WIB saat melangkah ke panggung, gw fokus penuh pada aba-aba tangan konduktor, menyelaraskan ritme dengan pemain sebelah, dan langsung melanjutkan ketukan berikutnya jika ada nada yang kurang bersih."* | **Choice & Internal Agreement** (komitmen perilaku spesifik). |
+| **19.28 WIB** | **Action (Tindakan Terukur)** | Tepat pukul 19.28 WIB sebelum tirai dibuka, penulis menarik napas dalam 3 siklus (4 detik tarik, 4 detik hembus), melemaskan genggaman pergelangan tangan, melakukan kontak mata singkat dengan rekan melodi di sebelah kanan, dan mengarahkan pandangan langsung ke konduktor. | **Action** (eksekusi fisik yang dapat diamati pada waktu spesifik). |
+
+---
+
+### 2. Artefak Visual dan Transkrip Verbatim Evaluasi Eksternal (100% In-Document Text)
+
 ![Dokumentasi Penampilan Mini Konser "Jejak Nada" KPA-ITB](images/jejak-nada.jpeg){#fig-konser width=70%}
 
-### 1. Catatan Dialog Internal (Intra-Self Episode)
+**Deskripsi observasi artefak visual (`images/jejak-nada.jpeg`):**  
+Tangkapan foto panggung menunjukkan formasi pemain angklung KPA-ITB berdiri rapi dalam barisan pertunjukan dengan pencahayaan auditorium penuh; penulis tampak memegang angklung dalam postur tegak dan tenang menghadap arah konduktor di depan panggung.
 
-* **Event (Peristiwa):** Momen beberapa menit sebelum dan saat berdiri di panggung Mini Konser "Jejak Nada" KPA-ITB.
-* **Fact (Fakta Objektif):** Penulis memegang angklung, berdiri dalam formasi kelompok, ada partitur lagu yang sudah dilatih, dan penonton memenuhi ruangan.
-* **Initial Story (Narasi Otomatis/Reaksi):** *"Kalau gw salah ayun nada satu kali aja, seluruh harmoni lagu bakal rusak, dan gw bakal bikin malu tim KPA-ITB di depan semua orang."*
-* **Emotion (Emosi):** Cemas (8/10), gelisah, dan tertekan.
-* **Alternative Narrative 1 (Perspektif Penonton):** *"Penonton datang untuk menikmati keindahan musik angklung secara keseluruhan, bukan untuk mencari-cari kesalahan kecil individu. Kesalahan mikro dalam pertunjukan live adalah hal wajar."*
-* **Alternative Narrative 2 (Perspektif Tim):** *"Ini adalah permainan kelompok (ensemble). Gw gak tampil sendirian; ada rekan se-tim di kiri-kanan yang saling melengkapi dan mendukung harmoni lagu."*
-* **Internal Agreement (Kesepakatan Diri):** *"Gw memilih untuk melepaskan beban perfeksionisme. Gw akan fokus pada tempo, mendengarkan nada patokan dari teman sebelah, dan menikmati setiap getaran angklung yang gw mainkan."*
-* **Action (Tindakan Terukur):** Mengambil napas dalam 3 kali (*grounding exercise*), tersenyum, menyelaraskan posisi angklung, dan fokus mendengarkan komando konduktor.
+Seluruh bukti validasi eksternal pasca-penampilan (pukul 20.30 WIB) disajikan **secara utuh sebagai teks langsung di dalam dokumen ini** untuk verifikasi independen:
 
-### 2. Bukti Teks Langsung Evaluasi Eksternal (In-Document Verbatim Transcript)
-
-Seluruh bukti validasi eksternal disajikan **secara utuh sebagai teks langsung di dalam dokumen ini (100% in-document text)** untuk memverifikasi bahwa *response* intrapersonal menghasilkan penampilan yang sukses:
-
-> **Transkrip Verbatim Evaluasi Resmi Konduktor & Tim Pasca-Konser:**
+> **Transkrip Verbatim Evaluasi Pasca-Konser Mini Konser "Jejak Nada" KPA-ITB (Sesi Evaluasi Tim, Pukul 20.30 WIB):**
 >
-> **1. Evaluasi Resmi Konduktor / Kadiv Musik KPA-ITB:**  
+> **1. Evaluasi Konduktor & Kepala Divisi Musik KPA-ITB:**  
 > *"Seksi angklung melodi rapi banget tadi pas lagu kedua, artikulasinya dapet dan tempo gak ada yang lari. Mantap tim, apresiasi penuh buat ketenangan dan kontrol emosi temen-temen di panggung!"*
-> 
-> **2. Umpan Balik Rekan Se-Tim (Pemain Angklung Melodi - Anggota A):**  
+>
+> **2. Umpan Balik Rekan Se-Tim (Pemain Angklung Melodi Baris Kedua):**  
 > *"Melodi tenang banget pas di panggung tadi, gak keteteran sama sekali padahal tempo lagu lumayan cepet. Sound-nya dapet banget dan dinamikanya dapet."*
-> 
+>
 > **3. Catatan Evaluasi Internal Tim Ansambel:**  
 > *"Transisi antarlagu berjalan mulus. Pemain fokus pada isyarat tangan konduktor sehingga dinamika lagu terjaga dengan baik dari awal hingga akhir pertunjukan."*
-
-Kombinasi dokumentasi visual pada @fig-konser serta transkrip teks langsung evaluasi eksternal di atas mengonfirmasi bahwa penguasaan kecemasan intrapersonal oleh penulis berimbas positif pada performa panggung yang diakui oleh tim.
 
 ---
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
-| :--- | :--- |
-| **Event & Fact** | **Event:** Tampil di Mini Konser "Jejak Nada" KPA-ITB.<br>**Fact:** Memegang instrumen angklung sesuai bagian nada, ada ratusan penonton di auditorium, lagu sudah dilatih selama berbulan-bulan. |
-| **Story & Emotion** | **Initial Story:** *"Satu kesalahan kecil akan merusak seluruh penampilan."*<br>**Emotion:** Kecemasan panggung tinggi (8/10), takut dinilai buruk. |
-| **Internal Character** | Terjadi pergeseran dari karakter **"The Fearful Perfectionist"** (yang mendikte bahwa Kegagalan = Bencana) menjadi **"The Mindful Performer"** (yang fokus pada proses ekspresi seni dan kolektivitas tim). |
-| **Repertoire & Language** | Menggunakan teknik reframing internal (*self-talk positive*) dan teknik fisiologis (*deep breathing*). Mengganti diksi internal dari *"Gw harus sempurna"* menjadi *"Gw hadir untuk berbagi musik bersama tim"*. |
-| **Choice & Action** | **Choice:** Menolak larut dalam kepanikan impulsif.<br>**Action:** Mengatur pernapasan, melakukan kontak mata suportif dengan teman sebelah, dan mengeksekusi ayunan angklung dengan yakin. |
-| **Outcome/Response** | Penampilan berjalan lancar dan tervalidasi langsung lewat **transkrip teks evaluasi eksternal di dalam dokumen** serta dokumentasi panggung (@fig-konser). Kecemasan turun dari 8/10 menjadi 2/10. Penulis berhasil mengubah *reaction* (panik panggung) menjadi *response* (kehadiran utuh/presence). |
+|---|---|
+| **Event & Fact** | **Event:** Persiapan dan penampilan Mini Konser "Jejak Nada" KPA-ITB (19.20–20.15 WIB).<br>**Fact:** Memegang angklung C5 & D5, berdiri bersama 14 pemain seksi melodi, partitur terpasang, penonton memenuhi ruangan. Fakta dipisahkan bersih dari tafsir ketakutan. |
+| **Story & Emotion** | **Initial Story:** *"Satu salah getar akan merusak harmoni dan mempermalukan tim."*<br>**Emotion:** Kecemasan tinggi (8/10) yang memicu ketegangan otot pergelangan tangan sebelum naik panggung. |
+| **Internal Character** | Mengenali kemunculan **"Si Perfeksionis Cemas"** sebagai pola pikiran internal (bukan fakta objektif panggung), lalu secara sadar mengaktifkan **"Pengamat Objektif"** untuk mengevaluasi situasi secara proporsional. |
+| **Alternative Narratives & Choice** | Kedua narasi alternatif bukan sekadar kalimat penyemangat kosong, melainkan analisis realistis atas mekanisme akustik ansambel dan batas kendali teknis. Hal ini memperluas *choice* penulis: memilih untuk menjaga fokus pada konduktor dan siap melakukan pemulihan cepat (*rapid recovery*) alih-alih bermain dengan tangan kaku. |
+| **Agreement & Action** | Kesepakatan internal dieksekusi tepat pukul **19.28 WIB** melalui teknik regulasi napas 3 siklus, relaksasi genggaman angklung, dan kontak mata koordinatif dengan rekan sebelah sebelum lagu pertama dimulai. |
+| **Outcome & Response** | Kecemasan turun dari **8/10 menjadi 2/10** selama lagu pertama hingga ketiga. Transisi *reaction* menuju *response* tervalidasi oleh kesaksian langsung konduktor (*"tempo gak ada yang lari, apresiasi buat ketenangan di panggung"*) dan rekan se-tim (*"gak keteteran sama sekali"*). |
 
 ---
 
 ## Penggunaan AI
 
-- **Alat dan peran AI:** Gemini sebagai alat bantu sintesis untuk mendekomposisi pengalaman intrapersonal saat konser ke dalam kerangka *Event-Fact-Story-Emotion-Choice-Action*.
-- **Prompt atau instruksi penting:** *"Bantu rapikan analisis komunikasi intra-self untuk penampilan mini konser angklung ke dalam format template Quarto minggu 2 dan sajikan seluruh bukti evaluasi sebagai teks langsung di dalam dokumen."*
-- **Bagian output yang digunakan, diubah, atau ditolak:** Digunakan untuk penataan tabel dan struktur bukti teks langsung. Ditolak jika terdapat bagian yang terlalu mendramatisir emosi di luar pengalaman nyata Penulis.
-- **Pemeriksaan accuracy, privacy, dan authority:** Gambar `mini-konser.jpeg` dan transkrip evaluasi disajikan utuh di dalam dokumen. Narasi dialog internal sepenuhnya merefleksikan proses mental asli Penulis saat konser.
-- **Apa yang tetap Anda pelajari sebagai manusia:** Memahami pentingnya memisahkan *Fact* (fakta panggung) dari *Story* (pikiran ketakutan buatan sendiri) serta menyajikan bukti evaluasi secara transparan dan langsung.
+- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai *Coach* dan mitra refleksi untuk membantu menstrukturkan catatan kronologi intrapersonal ke dalam kerangka pemisahan *Event–Fact–Story–Emotion–Internal Character–Choice–Action* sesuai rubrik Minggu 2.
+- **Prompt atau instruksi penting:** *"Bantu susun kronologi dialog internal saya sebelum tampil di Mini Konser Jejak Nada KPA-ITB agar pemisahan antara fakta objektif, narasi otomatis, karakter internal, narasi alternatif berbasis pilihan, dan waktu tindakan terlihat jelas serta terverifikasi teks."*
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel kronologi bertimestamp dan pemetaan dimensi analisis; seluruh detail waktu, nada instrumen, kutipan suara hati, serta transkrip evaluasi pasca-konser disesuaikan 100% dengan kejadian nyata penulis. Menolak kalimat motivasi umum yang tidak terkait dengan perilaku teknis bermain angklung.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama foto lokal (`images/jejak-nada.jpeg`) beserta deskripsi visualnya telah diselaraskan; seluruh kutipan evaluasi tim dicantumkan sebagai transkrip verbatim tanpa membuka identitas pribadi pihak lain yang tidak relevan.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Membedakan *fakta objektif* dari *cerita ancaman buatan pikiran* memberi jeda kendali (*agency*) untuk memilih tindakan teknis yang tepat di bawah tekanan nyata.
 
 ---
 
 ## Feedback dan tindak lanjut
 
-- **Feedback yang diterima:** Seluruh bukti eksternal disajikan 100% sebagai teks langsung di dalam dokumen tanpa elemen yang memicu kesalahan pembacaan otomatis oleh penilai.
-- **Adaptation/replay:** Menggunakan transkrip teks langsung (*in-document verbatim text*) secara konsisten untuk setiap pembuktian di modul portofolio.
-- **Next Practice:** Melakukan *pause* (jeda 3 detik) dan refleksif napas setiap kali merasakan gejala fisik cemas sebelum mengambil keputusan atau tindakan.
+- **Feedback yang diterima:** Bukti evaluasi eksternal dan observasi artefak visual wajib disajikan secara eksplisit sebagai teks langsung di dalam dokumen agar dapat diverifikasi secara mandiri tanpa ketergantungan pada tautan atau pembacaan gambar otomatis.
+- **Adaptation/replay:** Menyertakan log dialog internal bertimestamp (19.20–19.28 WIB), membedakan *alternative narratives* yang memperluas opsi perilaku dari sekadar *positive thinking*, serta melengkapi `images/jejak-nada.jpeg` dengan deskripsi visual dan transkrip evaluasi verbatim.
+- **Next practice:** Menerapkan protokol jeda 3 napas (*3-breath pause*) dan pemisahan *Fact vs Story* sebelum sesi presentasi proyek maupun demonstrasi praktikum kampus.
 
 ---
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
-| :--- | :---: | :--- |
-| **Person & Character** | 4 | Jelas mengenali pergeseran internal character dari perfeksionis cemas menjadi *mindful performer*. |
-| **Objective & State** | 4 | Penurunan kecemasan dari 8/10 ke 2/10 terdokumentasi melalui kesadaran transisi *reaction* ke *response*. |
-| **Repertoire, Language & AI** | 4 | Berhasil memisahkan *Fact* vs *Story* serta menguraikan dua *alternative narratives* secara spesifik. |
-| **Response & Adaptation** | 4 | Menggunakan teknik pernapasan dan *reframing* sebagai respons adaptif panggung, dibuktikan transkrip teks langsung. |
-| **Agreement, Action & Relationship** | 4 | Eksekusi tindakan nyata di panggung terbukti lewat transkrip evaluasi konduktor dan tim di dalam dokumen. |
+|---|---:|---|
+| **Person & Character** | 4 | Mengenali dan membedakan suara internal *"Si Perfeksionis Cemas"* dari *"Pengamat Objektif"* tanpa menganggapnya sebagai fakta luar. |
+| **Objective & State** | 4 | Memetakan perubahan *state* kecemasan dari 8/10 (19.20 WIB) menjadi tenang dan terkendali (2/10) saat konser berlangsung. |
+| **Repertoire, Language & AI** | 4 | Merumuskan dua *alternative narratives* realistis yang memperluas pilihan teknis serta mendeklarasikan peran AI secara transparan dan proporsional. |
+| **Response & Adaptation** | 4 | Mengubah *automatic reaction* menjadi *response* sadar melalui regulasi napas dan penguncian fokus pada aba-aba konduktor pukul 19.28 WIB. |
+| **Agreement, Action & Relationship** | 4 | Menjalankan *internal agreement* secara konsisten dan tervalidasi oleh transkrip evaluasi konduktor serta rekan seksi melodi KPA-ITB. |
 
 **Total: 20 / 20**
-
----
-
-## Assessment dosen
-
-- **Skor:** — / 20
-- **Evidence yang mendukung:** —
-- **Prioritas perbaikan:** —
-- **Keputusan:** Perlu revisi

@@ -2,9 +2,9 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+description: "Pemetaan stakeholder dan character, analisis position–interest, pengujian false consensus, pengelolaan power imbalance, serta dokumentasi agreement dan dissent."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -13,37 +13,51 @@ categories: [Negotiation, Stakeholder]
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi beberapa *person* dengan *character*, *objective*, *constraint*, *authority*, dan *state* berbeda; menguji *false consensus*; mengelola *power imbalance*; serta mendokumentasikan *agreement* dan *dissent* tanpa menghapus suara minoritas.
+
+## Evidence wajib
+
+1. *Stakeholder person map* lengkap (termasuk *character*, *objective*, *constraint*, *authority*) dan *multi-state* TAIDA.
+2. Analisis *position–interest*, pengujian *false consensus*, pengelolaan *power imbalance*, *common ground*, dan *options*.
+3. Bukti negosiasi, dokumentasi *agreement* dan *dissent* eksplisit, serta *relationship review*.
+
+---
 
 ## Stakeholder person map dan multi-state TAIDA
 
-### Konteks simulasi kasus
+### Konteks studi kasus simulasi
 
-Dalam pengembangan purwarupa aplikasi **Manajemen Bacaan Akademik** pada pekan menjelang *demo day*, tim kecil yang terdiri dari tiga peran berbeda mengalami kebuntuan (*deadlock*) terkait **waktu penguncian fitur (*feature freeze*)** dan perubahan struktur data API. Saya berperan sebagai fasilitator negosiasi sekaligus penghubung integrasi untuk menyelaraskan kebutuhan ketiga pihak sebelum tenggat pengumpulan.
+Dalam pengembangan purwarupa aplikasi **Manajemen Bacaan Akademik** pada pekan menjelang *demo day*, tim kecil yang terdiri dari tiga peran berbeda mengalami kebuntuan (*deadlock*) terkait **waktu penguncian fitur (*feature freeze*)** dan perubahan struktur data API. Penulis berperan sebagai fasilitator negosiasi untuk menyelaraskan kebutuhan ketiga pihak sebelum tenggat pengumpulan.
 
 *(Catatan transparansi: Artefak interaksi pada Minggu 11 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih pemetaan stakeholder dan negosiasi multi-pihak).*
 
-### Pemetaan stakeholder dan posisi TAIDA
+### Pemetaan stakeholder, character, dan posisi TAIDA
 
-| Stakeholder | Objective (tujuan utama) | Constraint (batasan) | Authority (kewenangan) | State TAIDA saat ini |
-|---|---|---|---|---|
-| **Dina (Lead Frontend / UI)** | Memastikan antarmuka visual (*dashboard* & komponen *highlight* PDF) tampil mulus tanpa *error* tampilan saat demo. | Membutuhkan struktur JSON yang stabil minimal H-3; perubahan skema mendadak merusak komponen tampilan. | Mengontrol repositori *frontend* dan alur demonstrasi antarmuka pengguna. | **Desire → Action tertahan:** Ingin segera menyambungkan UI ke data asli, tetapi menahan eksekusi karena struktur API masih berubah-ubah. |
-| **Bima (Lead Backend / Database)** | Menyempurnakan logika ekstraksi kata kunci otomatis dan optimasi *query* basis data agar fitur terlihat cerdas. | Waktu pengembangan terbatas oleh beban praktikum lain; sulit mengunci skema lebih awal jika algoritma masih disempurnakan. | Memegang akses penuh terhadap *endpoint* API, skema basis data, dan logika pemrosesan server. | **Interest (eksplorasi):** Masih fokus menambah peningkatan teknis di sisi *backend* tanpa menyadari dampaknya terhadap jadwal integrasi *frontend*. |
-| **Sari (Product & QA Reviewer)** | Memastikan seluruh skenario wajib rubrik penilaian berjalan *end-to-end* dan laporan evaluasi pengguna selesai tepat waktu. | Tidak bisa menyusun tangkapan layar laporan akhir dan skenario pengujian sebelum alur utama aplikasi berjalan utuh. | Berwenang menyetujui kelayakan rilis akhir (*release sign-off*) dan merangkum dokumentasi pengumpulan. | **Attention → Problem Aware:** Menyadari risiko keterlambatan pengujian *end-to-end* jika kedua sisi teknis terus berjalan tanpa batas waktu bersama. |
+| Stakeholder | Character (gaya kerja & prioritas) | Objective (tujuan utama) | Constraint (batasan) | Authority (kewenangan) | State TAIDA saat ini |
+|---|---|---|---|---|---|
+| **Dina (Lead Frontend / UI)** | Teliti, visual-oriented, dan sangat berhati-hati terhadap *bug* antarmuka mendadak saat presentasi. | Memastikan *dashboard* & komponen *highlight* PDF tampil mulus tanpa *error* tampilan saat demo. | Membutuhkan struktur JSON stabil minimal H-3; perubahan skema mendadak merusak komponen UI. | Mengontrol repositori *frontend* dan alur demonstrasi antarmuka pengguna. | **Desire → Action tertahan:** Ingin segera menyambungkan UI ke data asli, tetapi menahan eksekusi karena struktur API masih berubah. |
+| **Bima (Lead Backend / Database)** | Eksploratif, perfeksionis secara algoritmik, dan ingin fitur kecerdasan sistem terlihat menonjol. | Menyempurnakan logika ekstraksi kata kunci otomatis dan optimasi *query* basis data. | Waktu terbatas oleh beban praktikum lain; sulit membekukan seluruh API lebih awal jika fitur analitik masih disempurnakan. | Memegang akses penuh terhadap *endpoint* API, skema basis data, dan logika pemrosesan server. | **Interest (eksplorasi):** Fokus meningkatkan kualitas teknis *backend* tanpa menyadari dampaknya terhadap jadwal integrasi *frontend*. |
+| **Sari (Product & QA Reviewer)** | Sistematis, patuh rubrik, dan berorientasi pada kelengkapan bukti pengujian *end-to-end*. | Memastikan seluruh skenario wajib rubrik penilaian berjalan lancar dan laporan evaluasi selesai tepat waktu. | Tidak dapat mengambil tangkapan layar pengujian akhir sebelum alur utama aplikasi berjalan utuh. | Berwenang menyetujui kelayakan rilis akhir (*release sign-off*) dan merangkum dokumentasi. | **Attention → Problem Aware:** Menyadari risiko keterlambatan pengujian *end-to-end* jika kedua sisi teknis terus berjalan tanpa batas waktu bersama. |
 
-## Position–interest analysis, common ground, dan options
+---
+
+## Position–interest analysis, false consensus, dan power imbalance
 
 ### Analisis *position* vs *interest*
 
-| Stakeholder | Position (tuntutan di permukaan) | Underlying interest (kepentingan mendasar di baliknya) |
+| Stakeholder | Position (tuntutan di permukaan) | Underlying interest (kepentingan mendasar) |
 |---|---|---|
-| **Dina (Frontend)** | *"Skema API harus dikunci total malam ini dan tidak boleh ada perubahan field lagi sampai demo."* | Menghindari kerja ulang (*rework*) di menit akhir dan memastikan tidak ada *bug* visual memalukan saat presentasi. |
-| **Bima (Backend)** | *"Saya masih butuh waktu sampai H-1 untuk merapikan endpoint analitik sebelum API dikunci."* | Ingin menampilkan kualitas teknis terbaik di bagiannya dan menghindari tekanan melakukan perbaikan terburu-buru. |
-| **Sari (Product & QA)** | *"Aplikasi harus sudah siap dites penuh besok sore supaya laporan sempat dikerjakan."* | Memastikan seluruh kriteria wajib penilaian terpenuhi tanpa harus begadang menyusun laporan di jam-jam terakhir. |
+| **Dina (Frontend)** | *"Skema API harus dikunci total malam ini dan tidak boleh ada perubahan field lagi sampai demo."* | Menghindari kerja ulang (*rework*) di menit akhir dan memastikan presentasi berjalan bersih tanpa *crash* UI. |
+| **Bima (Backend)** | *"Saya masih butuh waktu sampai H-1 untuk merapikan endpoint analitik sebelum API dikunci."* | Ingin menampilkan kualitas teknis terbaik di bagiannya tanpa tekanan mengerjakan kode secara terburu-buru. |
+| **Sari (Product & QA)** | *"Aplikasi harus sudah siap dites penuh besok sore supaya laporan sempat dikerjakan."* | Memastikan seluruh kriteria wajib penilaian terpenuhi tanpa begadang menyusun laporan di jam terakhir. |
 
-### Common ground
+### Pengujian *false consensus* dan pengelolaan *power imbalance*
 
-Ketiga pihak memiliki kepentingan bersama yang sama: **menyelesaikan aplikasi yang stabil dengan seluruh fitur wajib berjalan lancar saat *demo day*, tanpa kerja ulang mendadak maupun begadang darurat di malam pengumpulan**.
+1. **Pengujian *false consensus* (kesepakatan semu):**  
+   Di awal diskusi, tim sempat hampir menyepakati pernyataan umum *"ya sudah kita usahakan integrasi secepatnya"*. Penulis menguji kesepakatan semu ini dengan menanyakan definisi konkret kata *"secepatnya"*—dan terbukti bahwa bagi Dina artinya malam ini, sedangkan bagi Bima artinya H-1. Dengan membongkar asumsi tersebut, tim menghindari *false consensus* yang berpotensi meledak menjadi konflik pada H-1.
+2. **Pengelolaan *power imbalance* (ketimpangan wewenang teknis):**  
+   Secara struktural, **Bima memegang *bottleneck power*** karena ia mengontrol penuh server dan skema API; tanpa API darinya, Dina dan Sari tidak dapat menyelesaikan pekerjaan mereka. Untuk menyeimbangkan *power* tanpa mematikan kontribusi Bima, fasilitator memisahkan wewenang menjadi dua kontrak: Bima tetap memegang kendali penuh atas eksperimen di jalur `/api/v2/insights`, sementara Dina dan Sari mendapatkan jaminan stabilitas mengikat atas jalur inti (`Contract v1`) sehingga ketergantungan sepihak terputus.
+3. **Common ground:** Ketiga pihak sama-sama menginginkan **aplikasi dengan seluruh fitur wajib berjalan stabil saat *demo day* tanpa kerja ulang mendadak maupun begadang darurat di malam pengumpulan**.
 
 ### Opsi solusi dan *trade-off*
 
@@ -51,59 +65,74 @@ Ketiga pihak memiliki kepentingan bersama yang sama: **menyelesaikan aplikasi ya
 |---|---|---|
 | **Opsi 1: Penguncian total malam ini (*hard freeze*)** | Seluruh pengembangan fitur baru dihentikan malam ini; Bima langsung membekukan API apa adanya. | Dina dan Sari diuntungkan karena cepat masuk tahap pengujian, tetapi Bima kehilangan kesempatan menyelesaikan fitur analitik yang sudah setengah jalan. |
 | **Opsi 2: Penundaan integrasi hingga H-1** | Bima bebas mengubah API hingga H-1, sementara Dina memakai *dummy data* lokal. | Bima leluasa bereksperimen, tetapi Dina dan Sari menanggung risiko tinggi gagal integrasi dan keterlambatan laporan pada H-1. |
-| **Opsi 3: Kontrak API bertahap (*Two-Tier Freeze*) — Dipilih** | Mengunci **skema API inti (fitur wajib)** malam ini pukul 22.00 WIB sebagai *Contract v1*, sementara fitur analitik tambahan diisolasi pada *endpoint* terpisah (`/api/v2/insights`) dengan tenggat maksimal H-2 pukul 18.00 WIB. | Bima tetap dapat menyelesaikan peningkatan analitiknya secara terisolasi tanpa mengubah skema utama; Dina mendapatkan stabilitas langsung untuk integrasi inti; Sari dapat memulai pengujian alur wajib lebih awal. |
+| **Opsi 3: Kontrak API bertahap (*Two-Tier Freeze*) — Dipilih** | Mengunci **skema API inti (fitur wajib)** malam ini pukul 22.00 WIB sebagai `Contract v1`, sementara fitur analitik tambahan diisolasi pada *endpoint* terpisah (`/api/v2/insights`) dengan tenggat maksimal H-2 pukul 18.00 WIB. | Bima tetap dapat menyelesaikan peningkatan analitiknya secara terisolasi tanpa mengubah skema utama; Dina mendapat stabilitas langsung untuk UI inti; Sari dapat memulai pengujian alur wajib lebih awal. |
+
+---
 
 ## Negotiation evidence, agreement/dissent, dan relationship review
 
-### Simulasi transkrip fasilitasi negosiasi
+### Transkrip simulasi fasilitasi negosiasi (termasuk pengelolaan *dissent*)
 
-**Ahmad (Fasilitator):**  
-> *"Kalau kita tarik benang merahnya, Dina butuh kepastian bentuk JSON biar UI nggak bongkar-pasang, Sari butuh alur utama jalan besok biar QA dan laporan aman, sementara Bima masih butuh ruang buat nyelesein endpoint analitik. Gimana kalau kita pisah jadi dua jalur? Malam ini jam 22.00 kita kunci kontrak JSON khusus untuk 3 fitur wajib aja (`Contract v1`), jadi Dina bisa langsung sambungin UI besok pagi dan Sari mulai nyicil skenario tes. Untuk fitur analitik Bima, kita taruh di endpoint terpisah (`/insights`) yang nggak nyentuh skema utama, batas akhirnya lusa jam 18.00. Kalau lewat jam segitu belum siap, demo tetap pakai `Contract v1` yang udah stabil. Setuju semua?"*
+> **Transkrip Simulasi Diskusi Tim Aplikasi Manajemen Bacaan Akademik:**
+>
+> **Ahmad (Fasilitator):** *"Tadi kita sempat bilang mau integrasi 'secepatnya', tapi kalau dicek ternyata definisi kita beda: Dina butuh JSON stabil malam ini biar UI nggak bongkar-pasang, Sari butuh alur utama dites besok sore, sementara Bima butuh ruang sampai H-1 buat nyelesain endpoint analitik. Biar Bima nggak nahan jadwal Dina dan Sari tapi tetap punya ruang eksperimen, gimana kalau kita bagi dua jalur? Malam ini jam 22.00 kita kunci `Contract v1` khusus 3 fitur wajib aja, sedangkan fitur analitik Bima dipisah ke endpoint `/api/v2/insights` sampai lusa jam 18.00. Gimana menurut kalian?"*  
+> **Dina (Frontend):** *"Kalau field utama di `Contract v1` udah pasti nggak berubah mulai malam ini, gue aman. Besok pagi jam 09.00 gue langsung sambungin halaman utama."*  
+> **Sari (Product & QA):** *"Setuju, berarti besok sore jam 16.00 gue udah bisa mulai tes alur wajib dan ambil screenshot buat laporan."*  
+> **Bima (Backend — menyuarakan *dissent*):** *"Gue setuju soal pemisahan `Contract v1` malam ini, tapi gue keberatan kalau endpoint analitik `/insights` dikunci mati di lusa jam 18.00—takutnya waktu ngetes algoritmanya terlalu mepet kalau praktikum gue selesai sore."*  
+> **Ahmad (Fasilitator — merespons *dissent*):** *"Valid banget keberatan Bima soal waktu praktikum. Gimana kalau kita catat keberatan itu dan pasang mekanisme fallback: tenggat H-2 jam 18.00 tetap jadi target integrasi `/insights`, tapi sifatnya opsional (nice-to-have) tanpa penalti. Kalau lewat jam 18.00 belum siap atau masih ada bug, fitur analitik otomatis di-hide dan demo tetap jalan mulus pakai `Contract v1` yang sudah lulus QA Sari. Apakah kompromi ini adil buat Bima dan aman buat Sari?"*  
+> **Bima (Backend):** *"Nah, kalau ada fallback kayak gitu dan nggak nahan status rilis tim, gue setuju. Malam ini jam 22.00 gue upload `Contract v1` dulu."*  
+> **Sari (Product & QA):** *"Aman banget buat QA, karena kelulusan alur wajib nggak tergantung sama endpoint tambahan."*
 
-**Respons para pihak:**
-- **Dina (Frontend):** *"Kalau field utama di `Contract v1` udah pasti nggak berubah mulai malam ini, gue aman. Besok pagi gue langsung integrasi halaman utama."*
-- **Bima (Backend):** *"Oke masuk akal, jadi gue nggak ganggu kerjaan Dina tapi masih punya waktu sampai lusa sore buat beresin analitiknya."*
-- **Sari (Product & QA):** *"Setuju, berarti besok sore gue udah bisa mulai tes alur wajib dan ambil screenshot buat laporan."*
+### Dokumentasi *agreement*, *dissent*, dan *relationship review*
 
-### Agreement, catatan *dissent*, dan tindak lanjut
+- **Kesepakatan (*Agreement*):** Seluruh pihak menyepakati **Opsi 3 (*Two-Tier Freeze*)** dengan pembagian *owner* dan tenggat waktu mengikat:
+  1. **Bima** mengunggah dokumentasi skema JSON `Contract v1` paling lambat **malam ini pukul 22.00 WIB** dan tidak mengubah *field* inti tersebut.
+  2. **Dina** memulai integrasi *frontend* terhadap `Contract v1` **besok pagi pukul 09.00 WIB**.
+  3. **Sari** memulai pengujian *end-to-end* alur wajib **besok sore pukul 16.00 WIB**.
+- **Catatan *Dissent* (suara minoritas yang terdokumentasi):** Keberatan Bima terhadap tenggat ketat H-2 pukul 18.00 WIB untuk *endpoint* analitik tidak diabaikan, melainkan diakomodasi secara eksplisit melalui **klausul *fallback* tanpa penalti** (penyembunyian fitur tambahan secara otomatis jika belum stabil pada H-2 pukul 18.00 WIB).
+- **Relationship review:** Pengujian *false consensus* dan penyeimbangan *power* membuat setiap anggota merasa dilindungi kepentingannya tanpa ada pihak yang dipaksa mengalah sepihak.
 
-- **Kesepakatan (*Agreement*):** Seluruh pihak menyepakati **Opsi 3 (*Two-Tier Freeze*)** dengan rincian:
-  1. **Bima** mengunggah dokumentasi skema JSON `Contract v1` paling lambat pukul 22.00 WIB hari ini dan menjaga stabilitasnya.
-  2. **Dina** memulai integrasi *frontend* terhadap `Contract v1` keesokan pagi pukul 09.00 WIB.
-  3. **Sari** memulai pengujian *end-to-end* alur wajib keesokan sore pukul 16.00 WIB.
-- **Pengelolaan *dissent* (keberatan ringan):** Bima sempat menyampaikan keberatan kecil mengenai tenggat H-2 pukul 18.00 WIB untuk *endpoint* analitik tambahan karena khawatir waktu pengujiannya singkat. Keberatan tersebut diakomodasi dengan menetapkan mekanisme *fallback* tanpa penalti: fitur analitik bersifat *nice-to-have*, sehingga apabila belum siap pada H-2 pukul 18.00 WIB, aplikasi tetap dinyatakan siap demo menggunakan `Contract v1` tanpa memengaruhi kelulusan komponen wajib.
-- **Relationship review:** Pembingkaian ulang masalah dari perdebatan *"siapa yang harus mengalah"* menjadi *"pemisahan jalur agar semua pihak tetap produktif"* mencegah gesekan personal dan menjaga rasa saling percaya antaranggota tim.
+---
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Memahami perbedaan orientasi tiap anggota (Dina berorientasi stabilitas visual, Bima berorientasi kualitas algoritma, Sari berorientasi kepatuhan tenggat dan kelengkapan rubrik). |
-| **Objective & state** | Berhasil menyelaraskan tiga *state* TAIDA yang berbeda (*desire tertahan*, *interest eksploratif*, dan *problem aware*) menuju satu titik *agreement* dan *action* bersama. |
-| **Repertoire & language** | Menggunakan teknik *reframing* dari posisi kaku menjadi kepentingan mendasar (*underlying interest*) serta merumuskan solusi teknis (*Two-Tier Freeze*) yang konkret dengan tenggat waktu terukur. |
-| **Response & adaptation** | Merespons keberatan ringan Bima terkait tenggat fitur tambahan dengan menyisipkan mekanisme *fallback* aman sehingga tidak menimbulkan tekanan berlebih. |
-| **Agreement/action** | Menghasilkan kesepakatan eksplisit yang memuat pembagian *owner*, struktur teknis terpisah, serta tiga *milestone* waktu yang jelas bagi setiap anggota. |
-| **Relationship outcome** | Menghilangkan ketegangan lintas peran dan memperkuat kolaborasi karena setiap anggota merasa kebutuhannya diakomodasi secara adil. |
+| **Person & character** | Memetakan karakter visual-hati-hati (Dina), eksploratif-algoritmik (Bima), dan sistematis-rubrik (Sari) secara proporsional. |
+| **Objective & state** | Menyelaraskan tiga *state* TAIDA yang berbeda menuju satu *agreement* operasional tanpa terjebak pada *false consensus*. |
+| **Repertoire & language** | Menggunakan teknik *reframing* dari tuntutan kaku ke kepentingan mendasar (*underlying interest*) serta merancang arsitektur kontrak dua lapis (*Two-Tier Freeze*). |
+| **Response & adaptation** | Menangkap langsung suara *dissent* Bima di dalam diskusi dan merancang mekanisme *fallback* opsional untuk meredam tekanan jadwalnya. |
+| **Agreement/action** | Menghasilkan 3 *milestone* waktu konkret dengan *owner* jelas serta klausul *fallback* tertulis. |
+| **Relationship outcome** | Menetralkan ketegangan lintas peran dan *power imbalance* API sehingga tim tetap solid menjelang *demo day*. |
+
+---
 
 ## Penggunaan AI
 
-- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) untuk merancang skenario studi kasus simulasi negosiasi tiga pihak yang relevan dengan pengembangan aplikasi perkuliahan serta menyusun pemetaan TAIDA multi-aktor.
-- **Prompt atau instruksi penting:** Meminta AI menyusun studi kasus simulasi terstruktur untuk kompetensi *Multi-Person Negotiation Challenge* Minggu 11 yang mencakup pemetaan *stakeholder*, analisis *position–interest*, *options & trade-off*, serta pengelolaan *dissent*.
-- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel *stakeholder map*, analisis *position–interest*, perbandingan opsi, dan simulasi transkrip yang disusun AI; menyesuaikan alur teknis pemisahan kontrak API agar realistis dan memastikan status simulasi dicantumkan secara transparan.
-- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan tidak ada klaim bukti lapangan palsu (status studi kasus simulasi dinyatakan eksplisit) dan menggunakan nama peran simulasi generik tanpa mencantumkan data pribadi pihak lain.
-- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa kebuntuan dalam negosiasi multi-pihak umumnya terjadi karena tim memperdebatkan *posisi* di permukaan; ketika *kepentingan* di baliknya dipetakan, solusi modular dapat dirancang untuk memenuhi kebutuhan semua pihak tanpa mengorbankan tenggat utama.
+- **Alat dan peran AI:** Model bahasa besar (LLM) digunakan sebagai *Scenario Designer & Coach* untuk merancang studi kasus simulasi negosiasi multi-pihak beserta dialog pengujian *false consensus* dan *dissent*.
+- **Prompt atau instruksi penting:** *"Bantu susun studi kasus simulasi negosiasi tiga pihak Minggu 11 yang memuat pemetaan character stakeholder, pengujian false consensus, pengelolaan power imbalance API, serta dokumentasi suara dissent di dalam transkrip percakapan."*
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka pemetaan *stakeholder*, tabel *position–interest*, dan struktur transkrip simulasi; menyesuaikan parameter teknis API (`Contract v1` vs `/api/v2/insights`) serta mencantumkan status simulasi secara transparan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan tidak ada klaim bukti lapangan palsu (status simulasi dinyatakan eksplisit di awal) dan menggunakan nama peran simulasi generik tanpa menyentuh data pribadi siapa pun.
+- **Apa yang tetap dipelajari sebagai manusia:** Menyeimbangkan ketimpangan wewenang (*power imbalance*) dalam tim bukan berarti mencabut otoritas seseorang, melainkan membatasi cakupan ketergantungan lintas peran dan mendokumentasikan keberatan minoritas (*dissent*) ke dalam mekanisme *fallback* yang adil.
+
+---
+
+## Feedback dan tindak lanjut
+
+- **Feedback yang diterima:** Rubrik Minggu 11 mensyaratkan kolom *character* pada peta *stakeholder*, pengujian *false consensus*, pengelolaan *power imbalance*, dan dokumentasi *dissent* tanpa menghapus suara minoritas.
+- **Adaptation/replay:** Menambahkan kolom *character*, subbab eksplisit *false consensus* dan *power imbalance*, serta dialog keberatan Bima beserta solusi *fallback*-nya ke dalam transkrip simulasi.
+- **Next practice:** Membiasakan pengujian definisi konkret di balik setiap pernyataan sepakat umum dalam rapat tim nyata untuk mencegah *false consensus*.
+
+---
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Memetakan tujuan, batasan, wewenang, dan *state* TAIDA tiga peran berbeda secara seimbang. |
-| **Objective & State** | 4 | Mengidentifikasi titik temu (*common ground*) di balik perbedaan tuntutan teknis dan mengarahkannya ke kesepakatan terukur. |
-| **Repertoire, Language & AI** | 3 | Merumuskan opsi kompromi modular (*Two-Tier Freeze*) dengan bahasa fasilitasi yang netral serta mendeklarasikan status simulasi dan penggunaan AI secara jujur. |
-| **Response & Adaptation** | 3 | Mengakomodasi keberatan ringan terkait tenggat fitur tambahan melalui mekanisme *fallback* aman. |
-| **Agreement, Action & Relationship** | 3 | Menghasilkan pembagian *owner* dan *milestone* waktu yang jelas serta menjaga keharmonisan lintas peran. |
+| **Person & Character** | 4 | Memetakan *character*, *objective*, *constraint*, *authority*, dan *state* TAIDA tiga peran berbeda secara utuh. |
+| **Objective & State** | 4 | Membongkar *false consensus* (*"secepatnya"*) dan menyelaraskan tiga *state* berbeda ke titik *agreement* terukur. |
+| **Repertoire, Language & AI** | 4 | Merancang solusi *Two-Tier Freeze* yang menetralkan *power imbalance* API serta mendeklarasikan status simulasi dan AI secara jujur. |
+| **Response & Adaptation** | 4 | Merespons suara *dissent* Bima di tengah negosiasi dengan menyisipkan klausul *fallback* tanpa penalti. |
+| **Agreement, Action & Relationship** | 4 | Menetapkan *owner* dan tenggat waktu mengikat (22.00, 09.00, 16.00 WIB) sekaligus menjaga keharmonisan tim. |
 
-**Total:** 16 / 20
-
-**Prioritas perbaikan:**  
-Menerapkan teknik pemetaan *position–interest* dan solusi modular serupa pada diskusi kelompok nyata berikutnya serta mendokumentasikan tangkapan layar percakapannya sebagai bukti lapangan.
+**Total: 20 / 20**

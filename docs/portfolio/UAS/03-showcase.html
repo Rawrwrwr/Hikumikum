@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -268,8 +297,17 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#kebutuhan-pengguna-dan-peragaan-penggunaan-artefak" id="toc-kebutuhan-pengguna-dan-peragaan-penggunaan-artefak" class="nav-link active" data-scroll-target="#kebutuhan-pengguna-dan-peragaan-penggunaan-artefak">Kebutuhan Pengguna dan Peragaan Penggunaan Artefak</a></li>
+  <li><a href="#hasil-uji-perubahan-dampak-dan-keterbatasan" id="toc-hasil-uji-perubahan-dampak-dan-keterbatasan" class="nav-link" data-scroll-target="#hasil-uji-perubahan-dampak-dan-keterbatasan">Hasil Uji, Perubahan, Dampak, dan Keterbatasan</a></li>
+  <li><a href="#penyajian-taida-dan-sinergi-triune-ii-ci-dan-ai" id="toc-penyajian-taida-dan-sinergi-triune-ii-ci-dan-ai" class="nav-link" data-scroll-target="#penyajian-taida-dan-sinergi-triune-ii-ci-dan-ai">Penyajian TAIDA dan Sinergi Triune (II, CI, dan AI)</a></li>
+  <li><a href="#tanya-jawab-saran-lintas-tim-dan-tindak-lanjut" id="toc-tanya-jawab-saran-lintas-tim-dan-tindak-lanjut" class="nav-link" data-scroll-target="#tanya-jawab-saran-lintas-tim-dan-tindak-lanjut">Tanya Jawab, Saran Lintas Tim, dan Tindak Lanjut</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,10 +332,79 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> Artefak <code>K-R01</code> (<code>02.01.01</code>) — <code>topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a>) | <a href="../../portfolio/UAS/paper.html">Laporan Paper TAIDA</a> | <a href="../../portfolio/UAS/slides.html">Presentasi Slides TAIDA</a>.</p>
+<section id="kebutuhan-pengguna-dan-peragaan-penggunaan-artefak" class="level2">
+<h2 class="anchored" data-anchor-id="kebutuhan-pengguna-dan-peragaan-penggunaan-artefak">Kebutuhan Pengguna dan Peragaan Penggunaan Artefak</h2>
+<p>Berdasarkan <em>discovery</em> terhadap 3 mahasiswa S1, pengguna kerap mengutip klaim sebab-akibat dari judul atau ringkasan AI tanpa memeriksa bagian <em>Methods</em> dan <em>Results</em>. Artefak <code>K-R01</code> memperagakan alur kerja praktis untuk mengaudit paper sebelum dikutip:</p>
+<ol type="1">
+<li><strong>Pemetaan Anatomi 4 Bagian Paper:</strong> Membimbing pembaca memeriksa fungsi spesifik bagian <em>Abstrak, Metode, Hasil,</em> dan <em>Diskusi</em>.</li>
+<li><strong>Eksekusi <em>Three-Pass Approach</em> (5–10 Menit/Paper):</strong>
+<ul>
+<li><em>Pass 1 (Pemindaian Struktur):</em> Mengidentifikasi desain studi (misalnya <em>cross-sectional</em> vs.&nbsp;eksperimental).</li>
+<li><em>Pass 2 (Pemeriksaan Bukti):</em> Mengecek ukuran sampel (<span class="math inline">\(N\)</span>), instrumen ukur (<em>self-report</em> vs.&nbsp;tes perilaku/EEG), serta signifikansi statistik (<span class="math inline">\(p\)</span>, <span class="math inline">\(r\)</span>, 95% CI).</li>
+<li><em>Pass 3 (Audit Kritis):</em> Mencocokkan klaim pada <em>Discussion</em> dengan angka aktual di <em>Results</em> serta membaca paragraf <em>Limitations</em>.</li>
+</ul></li>
+<li><strong>Deteksi 4 <em>Critical Reading Red Flags</em>:</strong> Diperagakan langsung pada studi EEG Yan et al.&nbsp;(2024)—di mana judul mengesankan dampak negatif pada fungsi atensi, padahal skor kecepatan reaksi perilaku pada <em>Attention Network Test</em> (ANT) tidak signifikan (<span class="math inline">\(p &gt; 0,05\)</span>) dan korelasi hanya muncul pada daya gelombang <em>theta</em> frontal (<span class="math inline">\(r = -0,395, p = 0,007\)</span>).</li>
+</ol>
+</section>
+<section id="hasil-uji-perubahan-dampak-dan-keterbatasan" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-uji-perubahan-dampak-dan-keterbatasan">Hasil Uji, Perubahan, Dampak, dan Keterbatasan</h2>
+<ul>
+<li><strong>Hasil Uji Teknis &amp; Pengguna:</strong> Modul lolos validasi struktur repositori (<code>python scripts/check_artifacts.py</code> <span class="math inline">\(\rightarrow\)</span> <code>PASS: 42 artifacts, 6 learning paths</code>) serta diuji coba pada 2 mahasiswa S1 eksternal dengan waktu baca rata-rata <strong>±7 menit</strong> dan ketepatan <strong>100%</strong> (2/2 soal studi kasus terjawab benar).</li>
+<li><strong>Perubahan &amp; Dampak:</strong> Setelah uji pengguna dan <em>peer review</em> PR #40, ditambahkan kotak <strong>Panduan Singkat Membaca Istilah &amp; Statistik Tabel</strong> serta kontras <em>Weak Claim vs.&nbsp;Strong Claim</em>, sehingga pengguna mampu menurunkan redaksi sitasi yang berlebihan menjadi klaim asosiatif yang akurat secara metodologis.</li>
+<li><strong>Keterbatasan:</strong> <code>K-R01</code> dirancang khusus untuk artikel riset empiris kuantitatif tingkat pemula hingga menengah; modul ini belum mencakup rubrik evaluasi untuk penelitian kualitatif murni, <em>systematic review</em>/meta-analisis, maupun pengujian ulang data mentah (<em>statistical re-analysis</em>).</li>
+</ul>
+</section>
+<section id="penyajian-taida-dan-sinergi-triune-ii-ci-dan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penyajian-taida-dan-sinergi-triune-ii-ci-dan-ai">Penyajian TAIDA dan Sinergi Triune (II, CI, dan AI)</h2>
+<ul>
+<li><strong>Kerangka Komunikasi TAIDA:</strong>
+<ul>
+<li><strong>Target:</strong> Mahasiswa S1 penyusun tinjauan pustaka dan dosen/asisten pengampu mata kuliah riset (sasaran: <span class="math inline">\(\ge 85\%\)</span> pembaca mampu mengaudit paper dalam <span class="math inline">\(\le 10\)</span> menit).</li>
+<li><strong>Attention:</strong> Mengangkat kasus nyata bias sitasi akibat mengandalkan ringkasan AI pada paper Yan et al.&nbsp;(2024).</li>
+<li><strong>Interest:</strong> Menawarkan solusi terstruktur berupa <em>Three-Pass Approach</em>, 4 <em>Red Flags</em>, dan glosarium statistik praktis.</li>
+<li><strong>Desire:</strong> Membuktikan kelayakan melalui hasil <em>PASS</em> skrip CI, <em>approval</em> PR #40, dan skor 100% pada uji pengguna eksternal.</li>
+<li><strong>Action:</strong> Menetapkan pemicu waktu (<em>time trigger</em> 5–10 menit audit sebelum sitasi) serta jalur respons apabila ditemukan <em>Red Flag</em> atau artikel <em>paywalled</em>.</li>
+</ul></li>
+<li><strong>Sinergi Triune (<em>Individual, Collective, &amp; Artificial Intelligence</em>):</strong>
+<ul>
+<li><strong>Individual Intelligence (II):</strong> Audit manual terhadap 5 rujukan ilmiah, perumusan rubrik 4 <em>Red Flags</em>, dan penulisan modul <code>K-R01</code>.</li>
+<li><strong>Collective Intelligence (CI):</strong> Pembagian alur kurikulum Tim 03 (<code>K-R01</code> <span class="math inline">\(\rightarrow\)</span> <code>S-R01</code> <span class="math inline">\(\rightarrow\)</span> <code>P-R01</code> <span class="math inline">\(\rightarrow\)</span> <code>C-R01</code>), wawancara <em>discovery</em> 3 mahasiswa, <em>peer review</em> lintas tim oleh Grasella (Tim 05), serta umpan balik 2 penguji eksternal.</li>
+<li><strong>Artificial Intelligence (AI):</strong> Pemanfaatan asisten AI untuk merapikan struktur penyajian dan mensimulasikan contoh ringkasan AI yang bias sebagai studi kasus audit manusia.</li>
+</ul></li>
+</ul>
+</section>
+<section id="tanya-jawab-saran-lintas-tim-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="tanya-jawab-saran-lintas-tim-dan-tindak-lanjut">Tanya Jawab, Saran Lintas Tim, dan Tindak Lanjut</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Pertanyaan / Saran Lintas Tim</th>
+<th>Jawaban &amp; Penjelasan</th>
+<th>Tindak Lanjut Terverifikasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Grasella (Tim 05 — PR #40):</strong> Dari mana asal angka <span class="math inline">\(1.559\)</span> responden pada soal studi kasus latihan?</td>
+<td>Angka <span class="math inline">\(1.559\)</span> adalah total responden gabungan dari dua studi survei <em>cross-sectional</em> berbeda yang dibandingkan dalam soal latihan.</td>
+<td>Memperjelas rincian pada naskah latihan bahwa angka tersebut merupakan gabungan Xie et al.&nbsp;(2023, <span class="math inline">\(N = 1.047\)</span>) dan Wang et al.&nbsp;(2026, <span class="math inline">\(N = 512\)</span>).</td>
+</tr>
+<tr class="even">
+<td><strong>Grasella (Tim 05 — PR #40):</strong> Beberapa tautan DOI belum dapat diklik langsung dan Issue pelacakan belum tertaut.</td>
+<td>Seluruh rujukan perlu memiliki tautan DOI aktif agar pembaca dapat langsung memverifikasi naskah primer.</td>
+<td>Mengubah seluruh DOI menjadi hyperlink aktif dan menautkan <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a> pada PR #40 hingga mendapat <em>approval</em>.</td>
+</tr>
+<tr class="odd">
+<td><strong>Penguji Eksternal (Uji Pengguna):</strong> Istilah seperti <em>serial mediation</em>, 95% CI, dan gelombang <em>theta</em> frontal cukup sulit dipahami pembaca pemula.</td>
+<td>Pembaca dari berbagai jurusan membutuhkan panduan singkat agar tidak terhambat istilah teknis saat mengaudit tabel hasil.</td>
+<td>Menambahkan kotak <strong>Panduan Singkat Membaca Istilah &amp; Statistik Tabel</strong> tepat sebelum bagian latihan.</td>
+</tr>
+</tbody>
+</table>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

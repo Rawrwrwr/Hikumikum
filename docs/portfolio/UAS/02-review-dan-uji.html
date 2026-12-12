@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -268,8 +297,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diperiksa-dan-deklarasi-penggunaan-ai" id="toc-sumber-yang-diperiksa-dan-deklarasi-penggunaan-ai" class="nav-link active" data-scroll-target="#sumber-yang-diperiksa-dan-deklarasi-penggunaan-ai">Sumber yang Diperiksa dan Deklarasi Penggunaan AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +329,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>K-R01</code> (<code>02.01.01</code> — <code>topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd</code>) | <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a> | Validasi skrip repositori: <code>python scripts/check_artifacts.py</code> (<code>PASS: 42 artifacts, 6 learning paths</code>).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,21 +342,36 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Reviewer:</strong> Grasella (Tim 05 — Tema 03 <em>Academic Writing</em>), 7 Desember 2026.<br><strong>Komentar substantif:</strong> (1) Perlu kejelasan asal angka sampel <span class="math inline">\(N = 1.559\)</span> pada soal latihan; (2) Sebagian tautan DOI belum diformat sebagai hyperlink aktif; (3) Perlu penautan eksplisit ke nomor Issue pelacakan.</td>
+<td>(1) Menjelaskan secara eksplisit bahwa <span class="math inline">\(N = 1.559\)</span> merupakan gabungan dua survei terpisah, yaitu Xie et al.&nbsp;(2023, <span class="math inline">\(N = 1.047\)</span>) dan Wang et al.&nbsp;(2026, <span class="math inline">\(N = 512\)</span>); (2) Memformat seluruh URL DOI agar aktif diklik; (3) Menautkan <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a> pada deskripsi PR. Hasil: PR #40 disetujui (<em>Approved</em>).</td>
+<td>Reviewer: Grasella (Tim 05)<br>Penulis/Revisi: Ahmad Ibrahim Alhakim (18225013)<br>Tautan: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100">Komentar PR #40</a></td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Tugas &amp; Peserta:</strong> 2 mahasiswa S1 di luar Tim 03 (Penguji 1 dan Penguji 2, anonim) membaca modul <code>K-R01</code> dan mengerjakan 2 soal studi kasus tanpa kunci jawaban.<br><strong>Hasil &amp; Batas Uji:</strong> Kedua penguji menyelesaikan bacaan dalam <strong>±7 menit</strong> dengan ketepatan <strong>100%</strong> (2/2 soal benar), tetapi memberi masukan bahwa istilah statistik/EEG (<em>serial mediation</em>, 95% CI, gelombang <em>theta</em> frontal) terasa teknis bagi pemula. Uji terbatas pada artikel kuantitatif tingkat pemula–menengah.</td>
+<td>Menambahkan kotak <strong>Panduan Singkat Membaca Istilah &amp; Statistik Tabel</strong> serta contoh perbandingan redaksi <em>Weak Claim</em> vs.&nbsp;<em>Strong Claim</em> sebelum bagian soal latihan sehingga pembaca non-statistika tetap dapat mengaudit klaim dengan cepat.</td>
+<td>Penguji: 2 Mahasiswa S1 Eksternal (Anonim)<br>Penulis/Revisi: Ahmad Ibrahim Alhakim (18225013)<br>Tautan: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diperiksa-dan-deklarasi-penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-yang-diperiksa-dan-deklarasi-penggunaan-ai">Sumber yang Diperiksa dan Deklarasi Penggunaan AI</h2>
+<ul>
+<li><strong>Sumber Primer &amp; Sekunder yang Diperiksa:</strong>
+<ul>
+<li><strong>3 Dokumen PDF <em>Open-Access</em> Terverifikasi:</strong> Xie et al.&nbsp;(2023, <em>Addictive Behaviors</em>, <span class="math inline">\(N = 1.047\)</span>), Yan et al.&nbsp;(2024, <em>BMC Psychology</em> / studi EEG &amp; ANT, <span class="math inline">\(N = 45\)</span>), dan Wang et al.&nbsp;(2026, survei <em>self-report</em>, <span class="math inline">\(N = 512\)</span>). Seluruh angka <span class="math inline">\(N\)</span>, koefisien <span class="math inline">\(r\)</span>, nilai <span class="math inline">\(p\)</span>, dan 95% CI diperiksa langsung pada subbab <em>Methods</em> dan <em>Results</em> naskah asli.</li>
+<li><strong>2 Artikel Berbayar (<em>Paywalled</em>):</strong> Zhai et al.&nbsp;(2025) dan Reshma et al.&nbsp;(2026) dibatasi secara ketat hanya pada informasi metadata publik (judul, tahun, desain umum abstrak) tanpa mengutip angka statistik sekunder yang tidak dapat diverifikasi.</li>
+</ul></li>
+<li><strong>Deklarasi AI:</strong>
+<ul>
+<li><strong>Alat &amp; Tujuan:</strong> Asisten AI generatif berbasis teks digunakan untuk menyusun kerangka awal rubrik pembacaan, merapikan sintaks Markdown/Quarto, dan mensimulasikan contoh ringkasan AI yang bias (<em>overclaiming</em>) sebagai bahan latihan audit kritis.</li>
+<li><strong>Keluaran yang Dipakai vs.&nbsp;Ditolak:</strong> Digunakan untuk penataan struktur alur <em>Three-Pass Approach</em> dan penyusunan glosarium istilah statistik; <strong>ditolak</strong> setiap ringkasan otomatis atau klaim angka statistik yang merujuk pada artikel berbayar (<em>paywalled</em>) maupun kesimpulan kausal AI yang tidak didukung tabel hasil pada PDF primer.</li>
+<li><strong>Pemeriksaan Manusia, Keterbatasan, &amp; Privasi Data:</strong> Seluruh fakta metodologis, angka statistik, dan tautan DOI diaudit secara manual oleh penulis (<em>human-in-the-loop</em>). Keterbatasan AI dalam merangkum literatur adalah kecenderungan menyamaratakan korelasi menjadi kausalitas. Seluruh identitas narasumber <em>discovery</em> (3 mahasiswa) dan peserta uji pengguna (2 mahasiswa) dijaga anonim tanpa memublikasikan data pribadi.</li>
+</ul></li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

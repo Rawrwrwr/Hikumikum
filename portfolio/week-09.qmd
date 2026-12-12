@@ -2,9 +2,9 @@
 title: "Desire-State Communication"
 week: 9
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Current state, desired state yang dikonfirmasi target, must-keep conditions, rantai nilai, serta pengelolaan risiko."
 categories: [TAIDA, Desire]
 ---
 
@@ -13,82 +13,111 @@ categories: [TAIDA, Desire]
 
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membangun *desired state* bersama target berdasarkan konfirmasi eksplisit target (bukan proyeksi sepihak), membedakan *Desire* dari *Interest*, menghubungkannya dengan solusi secara kredibel, dan menjaga *informed choice*.
 
-## Current dan desired state milik person
+## Evidence wajib
 
-### Konteks simulasi kasus (non-kepanitiaan)
+1. *Current state*, *desired state* yang dikonfirmasi target, serta *must-keep conditions*.
+2. *Feature–benefit–value–outcome chain* yang logis terhadap kesenjangan (*gap*).
+3. Pemetaan *risk*, *evidence threshold*, *response*, dan *adaptation* yang mempertahankan *informed choice*.
 
-Dalam pengerjaan **Tugas Besar (Tubes) Rekayasa Sistem Informasi**, kelompok beranggotakan empat mahasiswa menghadapi hambatan koordinasi integrasi kode menjelang pekan pengumpulan (*deadline* H-5). Target utama komunikasi adalah **Raka (Ketua Kelompok sekaligus pengelola alur integrasi akhir)** yang cenderung memusatkan penggabungan file kode secara manual melalui pengiriman arsip `.zip` di grup WhatsApp karena khawatir penggunaan alur kolaborasi berbasis *branching* Git akan memakan waktu belajar baru bagi anggota lain.
+---
+
+## Current state, desired state, dan must-keep conditions
+
+### Konteks studi kasus simulasi (non-kepanitiaan)
+
+Dalam pengerjaan **Tugas Besar (Tubes) Rekayasa Sistem Informasi**, kelompok beranggotakan empat mahasiswa menghadapi hambatan koordinasi integrasi kode menjelang pekan pengumpulan (*deadline* H-5). Target utama komunikasi adalah **Raka (Ketua Kelompok sekaligus pengelola alur integrasi akhir)** yang selama ini menggabungkan perubahan kode anggota secara manual melalui pengiriman arsip `.zip` di grup WhatsApp.
 
 *(Catatan transparansi: Artefak interaksi pada Minggu 9 ini disusun sebagai studi kasus simulasi terstruktur untuk melatih perancangan komunikasi Desire-State di luar konteks kepanitiaan).*
 
-| Dimensi | Kondisi target (Raka — Ketua Kelompok) | Indikator / konteks |
+| Dimensi | Kondisi target (Raka — Ketua Kelompok) | Indikator & bukti konfirmasi target |
 |---|---|---|
-| **Current state** | Menggabungkan seluruh perubahan kode anggota secara manual via file `.zip` di WhatsApp; mulai kewalahan menghadapi konflik kode (*code overwrite*) dan begadang setiap kali ada revisi kecil. | Penggabungan satu modul membutuhkan waktu 1,5–2 jam pengecekan manual dan berisiko tinggi menimpa fitur anggota lain yang sudah berjalan. |
-| **Desired state** | Proses integrasi kode berjalan otomatis dan terpisah per fitur tanpa saling menimpa, sehingga H-1 pengumpulan difokuskan sepenuhnya untuk pengujian aplikasi dan penyusunan laporan, bukan memperbaiki *error* penggabungan file. | Seluruh anggota mengunggah kode ke *branch* masing-masing, konflik terdeteksi otomatis sebelum digabung ke `main`, dan ketua kelompok cukup meninjau (*review*) perubahan ringkas. |
+| **Current state** | Menggabungkan seluruh perubahan kode anggota secara manual via file `.zip` di WhatsApp; mulai kewalahan menghadapi konflik kode (*code overwrite*) dan begadang setiap kali ada revisi kecil. | Penggabungan satu modul memakan waktu 1,5–2 jam pengecekan manual dan berisiko menimpa fungsi anggota lain yang sudah berjalan. |
+| **Desired state (dikonfirmasi target)** | Alur integrasi kode yang terisolasi per fitur tanpa saling menimpa sehingga pada H-1 pengumpulan, Raka fokus menguji aplikasi dan menyusun laporan tanpa begadang membongkar arsip `.zip`. | Dikonfirmasi langsung oleh Raka dalam dialog: *"Jujur gue juga capek nyatuin `.zip` sampai dini hari; idealnya H-1 gue tinggal fokus ngetes skenario demo dan laporan."* |
+| **Must-keep conditions (syarat mutlak target)** | 1. Cabang kode utama (`main`) yang sudah stabil tidak boleh rusak oleh kesalahan perintah anggota.<br>2. Tidak menyita waktu belajar teknis yang lama di tengah tenggat H-5.<br>3. Tetap memiliki opsi kembali ke alur lama jika uji coba gagal. | Syarat mutlak yang ditetapkan Raka sebelum menyetujui perubahan alur kerja. |
+
+---
 
 ## Feature–benefit–value–outcome chain
 
-Untuk membuat **Desired State** tersebut terasa nyata dan masuk akal bagi Raka, solusi yang diajukan disusun dalam rantai nilai berikut:
-
-| Tahap rantai | Rincian konkret | Keterkaitan dengan target |
+| Tahap rantai | Rincian konkret | Keterkaitan dengan *gap* dan *desired state* target |
 |---|---|---|
-| **Feature** | Pembagian 1 *branch* Git terpisah untuk setiap modul anggota (`fitur-auth`, `fitur-dashboard`, `fitur-laporan`) disertai template aturan *Pull Request* sederhana dan simulasi *merge* 10 menit. | Menggantikan pengiriman arsip `.zip` berulang di grup chat dengan struktur kerja terisolasi. |
-| **Benefit** | Menghilangkan proses *copy-paste* file manual dan mencegah kode yang sudah stabil tertimpa perubahan anggota lain. | Menghemat waktu integrasi ketua kelompok hingga ~70% setiap kali ada pembaruan modul. |
-| **Value** | Rasa aman dan kendali penuh terhadap stabilitas aplikasi menjelang tenggat waktu pengumpulan tugas besar. | Menurunkan beban stres ketua kelompok dan meningkatkan kepercayaan diri tim menghadapi demo penilaian. |
-| **Outcome** | Aplikasi terintegrasi bersih pada H-2, memberi ruang waktu penuh pada H-1 untuk uji coba skenario (*testing*) dan finalisasi dokumentasi tanpa begadang darurat. | Target nilai maksimal komponen implementasi teknis tercapai dengan beban kerja yang terdistribusi adil. |
+| **Feature** | Pembagian 1 *branch* Git terpisah per modul (`fitur-auth`, `fitur-dashboard`, `fitur-laporan`), aturan *branch protection* pada `main`, dan contekan 4 baris perintah Git. | Menggantikan pengiriman arsip `.zip` di WhatsApp dengan ruang kerja terisolasi yang aman. |
+| **Benefit** | Menghilangkan penggabungan file secara *copy-paste* manual serta mencegah kode utama tertimpa pembaruan anggota lain. | Memangkas durasi integrasi Raka dari 1,5–2 jam menjadi peninjauan perubahan (*Pull Request*) singkat di bawah 15 menit. |
+| **Value** | Rasa aman, kendali penuh atas stabilitas kode utama, dan berkurangnya kelelahan menjelang tenggat pengumpulan. | Menjawab langsung *must-keep condition* Raka terkait keamanan cabang `main` dan efisiensi waktu. |
+| **Outcome** | Seluruh modul terintegrasi bersih pada H-2, sehingga H-1 digunakan penuh untuk pengujian *end-to-end* dan finalisasi laporan tanpa begadang darurat. | Menutup kesenjangan antara kondisi saat ini (*current state*) dan kondisi ideal yang diharapkan target (*desired state*). |
+
+---
 
 ## Risk, evidence threshold, response, dan adaptation
 
-### Pemetaan risiko (*risk*) dan ambang bukti (*evidence threshold*)
+### Pemetaan risiko, ambang bukti, dan batas *Interest vs Desire*
 
-1. **Risiko yang dirasakan target (*perceived risk*):**
-   - **Risiko kurva belajar (*learning curve*):** Kekhawatiran bahwa salah satu anggota akan salah menjalankan perintah Git (*force push* atau salah *branch*) dan justru merusak repositori utama.
-   - **Risiko keterlambatan jadwal:** Takut waktu terbuang untuk mengajari teknis Git di tengah tenggat waktu yang sudah dekat.
-2. **Ambang bukti (*evidence threshold*) yang dibutuhkan target:**
-   - Raka baru bersedia beralih dari metode `.zip` jika melihat bukti nyata bahwa *branch* `main` tetap terlindungi dan anggota lain bisa melakukan unggah kode dalam waktu kurang dari 5 menit tanpa merusak kode yang sudah ada.
+- **Perbedaan *Interest* vs *Desire* pada target:** Pada tahap *Interest*, Raka sekadar mengakui bahwa sistem *branch* Git terdengar rapi secara teori. Target baru masuk ke tahap *Desire* ketika ia mengonfirmasi keinginan pribadi untuk bebas dari pekerjaan manual menyatukan `.zip` pada H-1 dan aktif mengevaluasi syarat keamanannya.
+- **Perceived risk & uncertainty:**
+  1. Risiko kesalahan perintah Git (*force push* atau salah *branch*) oleh anggota yang belum terbiasa.
+  2. Risiko terbuangnya waktu 1–2 jam untuk *troubleshooting* Git saat jadwal mepet.
+- **Evidence threshold:** Raka membutuhkan bukti nyata bahwa cabang `main` terkunci dari perubahan tanpa izin dan anggota mampu melakukan unggah kode dalam waktu < 10 menit.
 
-### Simulasi *desire-state pitch*, respons, dan adaptasi
+### Transkrip simulasi *desire-state dialogue*, respons, dan adaptasi
 
-**Transkrip simulasi *pitch* (Ahmad → Raka):**
-> *"Rak, gue lihat semalam lu sampai jam 2 pagi cuma buat nyatuin file `.zip` dari anak-anak karena ada beberapa fungsi yang ketimpa. Kebayang nggak kalau H-2 nanti kita udah nggak perlu bongkar-pasang file manual lagi, jadi H-1 lu tinggal santai ngecek demo dan laporan? Gue udah siapin 3 branch terpisah di repo kita plus proteksi di branch `main`, jadi anak-anak nggak mungkin bisa ngerusak kode utama lu. Gue juga bikin contekan 4 baris perintah Git yang tinggal di-copy-paste; kalau dalam 10 menit dicoba bareng ternyata ribet, kita balik lagi ke cara lama. Gimana kalau kita tes dulu di satu fitur kecil sore ini?"*
+> **Transkrip Simulasi Percakapan (Ahmad → Raka, H-5 Pengumpulan):**
+>
+> **Ahmad:** *"Rak, gue lihat semalam lu sampai jam 2 pagi nyatuin file `.zip` dari anak-anak karena ada fungsi yang ketimpa. Menurut lu sendiri, kondisi ideal yang paling lu butuhin buat H-2 sama H-1 nanti kayak gimana biar nggak keteteran?"*  
+> **Raka:** *"Jujur gue juga capek nyatuin `.zip` sampai dini hari; idealnya H-1 gue tinggal fokus ngetes skenario demo dan laporan, nggak ngurusin file ketimpa lagi. Tapi syarat gue jelas: kode utama di `main` nggak boleh sampai rusak, dan kita nggak punya waktu buat ngajarin Git dari nol."*  
+> **Ahmad:** *"Masuk akal banget syarat lu. Jadi fokusnya cabang `main` harus tetap aman dan nol waktu belajar ribet ya. Gue udah siapin 3 branch terpisah (`fitur-auth`, `fitur-dashboard`, `fitur-laporan`) plus contekan 4 baris perintah Git. Gimana kalau kita tes dulu di satu fitur kecil selama 10 menit sore ini? Kalau lu rasa masih ribet atau berisiko, kita langsung balik ke cara `.zip` tanpa paksaan."*  
+> **Raka:** *"Kalau `main` bisa dikunci biar nggak bisa di-push sembarangan sama anak-anak, oke gue mau coba tes 10 menit sore ini di fitur kecil dulu."*  
+> **Ahmad:** *(Mengaktifkan aturan branch protection pada `main` dan menunjukkan pengaturan izin merge khusus untuk Raka)* *"Udah gue aktifin proteksinya—sekarang nggak ada yang bisa ngubah `main` tanpa persetujuan lu. Kita mulai tes satu branch sore ini jam 16.00 WIB ya."*  
+> **Raka:** *"Oke, sip. Jam 4 sore kita coba."*
 
-**Response dan state assessment:**
-- **Respons awal target:** Raka mengakui kelelahan akibat penggabungan manual semalam (*emotional alignment*), namun masih menanyakan kemungkinan kesalahan teknis dari anggota yang belum terbiasa menggunakan *branch*.
-- **State assessment:** Target bergeser dari *skeptical/reluctant* menjadi *conditional desire* (tertarik mencapai kondisi kerja yang lebih ringan, asalkan ada jaminan keamanan pada kode utama).
-- **Adaptation:** Saya menambahkan mekanisme **uji coba berisiko nol (*low-risk trial*)** pada satu fitur non-kritis terlebih dahulu serta mengaktifkan aturan *branch protection* sehingga kode di `main` hanya bisa berubah setelah disetujui oleh Raka. Dengan mitigasi risiko tersebut, Raka menyetujui penerapan sistem *branch* untuk sisa pengerjaan tugas besar.
+### Evaluasi respons, adaptasi, dan *informed choice*
+
+- **Konfirmasi *desired state* & *must-keep conditions*:** Penulis tidak memaksakan visinya secara sepihak, melainkan memancing Raka merumuskan sendiri kondisi ideal H-1 serta dua syarat mutlaknya (keamanan `main` dan efisiensi waktu).
+- **Adaptation:** Ketika Raka mensyaratkan perlindungan cabang `main`, penulis langsung mengaktifkan *branch protection* sehingga otoritas persetujuan *merge* tetap berada di tangan Raka.
+- **Penjagaan *informed choice*:** Penulis menyatakan secara eksplisit opsi kembali ke metode `.zip` apabila uji coba 10 menit dinilai tidak cocok, sehingga keputusan uji coba pukul 16.00 WIB diambil Raka secara sadar tanpa tekanan.
+
+---
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Memahami karakter Raka sebagai ketua kelompok yang perfeksionis dan bertanggung jawab penuh atas hasil akhir, sehingga pendekatannya berfokus pada perlindungan stabilitas kode utama, bukan mengkritik cara kerjanya. |
-| **Objective & state** | Menggeser fokus pembicaraan dari sekadar alat teknis (Git) menjadi gambaran kondisi ideal bersama (*desired state*: bebas begadang menyatukan file manual menjelang H-1). |
-| **Repertoire & language** | Menggunakan bahasa rekan satu tim yang empatik, berbasis data beban kerja nyata (*"sampai jam 2 pagi nyatuin file .zip"*), dan menawarkan opsi mundur yang aman (*"kalau ribet, balik ke cara lama"*). |
-| **Response & adaptation** | Merespons kekhawatiran risiko kerusakan kode dengan menyediakan *branch protection* dan panduan 4 baris perintah siap salin untuk menurunkan *evidence threshold* target. |
-| **Agreement/action** | Target menyepakati uji coba integrasi berbasis *branch* pada sore hari yang sama sebelum diterapkan ke seluruh modul tugas besar. |
-| **Relationship outcome** | Membangun rasa saling percaya di dalam kelompok karena solusi diposisikan untuk meringankan beban ketua kelompok tanpa mengambil alih otoritasnya atas repositori utama. |
+| **Person & character** | Memahami karakter Raka sebagai ketua kelompok yang bertanggung jawab penuh atas stabilitas hasil akhir, sehingga pendekatannya berpusat pada perlindungan kendali dan keamanan kode utama. |
+| **Objective & state** | Menggeser percakapan dari sekadar ketertarikan konsep (*Interest*) menjadi komitmen terhadap *Desired State* yang dirumuskan dan dikonfirmasi langsung oleh Raka. |
+| **Repertoire & language** | Menggunakan pertanyaan terbuka untuk menggali *desired state* target, menyajikan rantai *feature–benefit–value–outcome* secara jujur, serta menyediakan opsi keluar (*exit option*) untuk menjaga *informed choice*. |
+| **Response & adaptation** | Menangkap *must-keep condition* Raka mengenai keamanan cabang `main` dan langsung mengadaptasi solusi teknis dengan mengaktifkan *branch protection* sebelum uji coba dimulai. |
+| **Agreement/action** | Target menyepakati uji coba terukur pada satu fitur kecil pukul 16.00 WIB dengan ambang evaluasi 10 menit. |
+| **Relationship outcome** | Memperkuat rasa percaya dan kolaborasi karena otoritas Raka atas repositori utama dihormati sepenuhnya. |
+
+---
 
 ## Penggunaan AI
 
-- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) untuk merancang skenario studi kasus simulasi non-kepanitiaan yang relevan dengan konteks perkuliahan serta memetakan kerangka *feature–benefit–value–outcome* dan *risk–evidence threshold*.
-- **Prompt atau instruksi penting:** Meminta AI menyusun studi kasus simulasi terstruktur bertema koordinasi tugas besar perkuliahan untuk memenuhi kompetensi *Desire-State Communication* Minggu 9 karena portofolio minggu-minggu sebelumnya telah berfokus pada konteks kepanitiaan.
-- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan struktur tabel *current/desired state*, rantai *feature–benefit–value–outcome*, dan dialog simulasi yang dihasilkan AI; meninjau ulang kesesuaian teknis alur Git dan memastikan status simulasi dicantumkan secara eksplisit pada bagian bukti.
-- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan tidak ada klaim bukti lapangan palsu (status simulasi dinyatakan terbuka) dan tidak mencantumkan nama asli mahasiswa lain tanpa izin.
-- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa membangun *desired state* menuntut empati terhadap beban emosional target serta penyediaan batas aman (*low-risk trial*) untuk menurunkan ambang keraguan sebelum target bersedia berubah.
+- **Alat dan peran AI:** Model bahasa besar (LLM) digunakan sebagai *Coach & Scenario Designer* untuk menyusun studi kasus simulasi non-kepanitiaan serta memetakan kerangka *Current/Desired State*, *Must-Keep Conditions*, dan *Feature–Benefit–Value–Outcome*.
+- **Prompt atau instruksi penting:** *"Bantu susun skenario simulasi Desire-State Communication Minggu 9 bertema koordinasi integrasi Git tugas besar, lengkap dengan konfirmasi desired state dari target, syarat mutlak (must-keep conditions), dan penjagaan informed choice."*
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel pemetaan *state*, rantai nilai, dan struktur transkrip simulasi; menyesuaikan mekanisme teknis Git (*branch protection*, PR review) serta mencantumkan status simulasi secara terbuka di awal dokumen.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan tidak ada klaim bukti lapangan palsu (status simulasi dinyatakan eksplisit) dan menggunakan nama peran simulasi generik tanpa menyentuh privasi pihak lain.
+- **Apa yang tetap dipelajari sebagai manusia:** *Desired state* hanya kredibel apabila lahir dari kebutuhan yang dikonfirmasi sendiri oleh target, menghormati syarat mutlaknya (*must-keep conditions*), dan tetap memberi ruang pilihan sadar (*informed choice*).
+
+---
+
+## Feedback dan tindak lanjut
+
+- **Feedback yang diterima:** Rubrik Minggu 9 menekankan bahwa *desired state* harus dikonfirmasi langsung oleh target, mencakup *must-keep conditions*, membedakan *Desire* dari *Interest*, dan menjaga *informed choice*.
+- **Adaptation/replay:** Menambahkan pertanyaan terbuka dalam dialog simulasi agar Raka menyatakan sendiri *desired state* dan *must-keep conditions*-nya, mengaktifkan *branch protection* sebagai adaptasi, serta menyediakan opsi mundur yang aman.
+- **Next practice:** Menerapkan teknik menggali *must-keep conditions* dan menawarkan uji coba berisiko rendah (*low-risk trial*) dalam proyek kelompok nyata berikutnya.
+
+---
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Memetakan karakter, beban kerja, dan kekhawatiran ketua kelompok secara realistis dalam konteks kolaborasi tugas besar. |
-| **Objective & State** | 4 | Merumuskan perbandingan *current state* dan *desired state* yang kontras dan terukur dari sisi efisiensi waktu integrasi. |
-| **Repertoire, Language & AI** | 3 | Menyusun dialog *pitch* yang empatik dengan rantai *feature–benefit–value–outcome* lengkap serta mendeklarasikan status simulasi dan penggunaan AI secara jujur. |
-| **Response & Adaptation** | 3 | Mengidentifikasi *perceived risk* dan menurunkan *evidence threshold* melalui tawaran uji coba 10 menit dan *branch protection*. |
-| **Agreement, Action & Relationship** | 3 | Menghasilkan kesepakatan uji coba bertahap yang menjaga otoritas ketua kelompok sekaligus meringankan beban kerjanya. |
+| **Person & Character** | 4 | Memetakan karakter, beban kerja, dan *must-keep conditions* ketua kelompok secara realistis dan empatik. |
+| **Objective & State** | 4 | Membedakan *Interest* dari *Desire* serta memverifikasi *desired state* yang dikonfirmasi langsung oleh target. |
+| **Repertoire, Language & AI** | 4 | Menyusun rantai *feature–benefit–value–outcome* secara jujur dengan deklarasi status simulasi dan peran AI yang transparan. |
+| **Response & Adaptation** | 4 | Mengaktifkan *branch protection* sebagai respons langsung atas syarat keamanan cabang `main` dari target. |
+| **Agreement, Action & Relationship** | 4 | Menghasilkan kesepakatan uji coba 10 menit pada pukul 16.00 WIB yang menjaga *informed choice* dan otoritas target. |
 
-**Total:** 16 / 20
-
-**Prioritas perbaikan:**  
-Menerapkan rancangan komunikasi *Desire-State* ini pada interaksi kolaborasi kelompok nyata berikutnya dan mendokumentasikan tangkapan layar percakapan asli sebagai bukti empiris.
+**Total: 20 / 20**

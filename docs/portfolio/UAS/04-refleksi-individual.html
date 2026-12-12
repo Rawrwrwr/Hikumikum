@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -273,7 +302,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#nama-nim" id="toc-nama-nim" class="nav-link active" data-scroll-target="#nama-nim">[Nama — NIM]</a></li>
+  <li><a href="#ahmad-ibrahim-alhakim-18225013" id="toc-ahmad-ibrahim-alhakim-18225013" class="nav-link active" data-scroll-target="#ahmad-ibrahim-alhakim-18225013">Ahmad Ibrahim Alhakim — 18225013</a></li>
   </ul>
 </nav>
     </div>
@@ -300,14 +329,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/04-refleksi-individual.html">Contoh</a></p>
-<p>Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.</p>
-<section id="nama-nim" class="level2">
-<h2 class="anchored" data-anchor-id="nama-nim">[Nama — NIM]</h2>
+<section id="ahmad-ibrahim-alhakim-18225013" class="level2">
+<h2 class="anchored" data-anchor-id="ahmad-ibrahim-alhakim-18225013">Ahmad Ibrahim Alhakim — 18225013</h2>
 <ul>
-<li><strong>Kontribusi:</strong> [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].</li>
-<li><strong>Komunikasi dan kolaborasi:</strong> [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].</li>
-<li><strong>Integritas AI:</strong> [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].</li>
-<li><strong>Pembelajaran:</strong> [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].</li>
+<li><strong>Kontribusi:</strong> Saya bertanggung jawab penuh merancang, menulis, dan memvalidasi artefak fondasi Tim 03 yaitu <strong><code>K-R01</code> (<em>Struktur paper dan pembacaan kritis</em>, kode <code>02.01.01</code>)</strong> pada berkas <code>topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/43">Issue #43</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a>). Keputusan utama yang saya ambil adalah menetapkan strategi <em>Three-Pass Approach</em>, 4 <em>Critical Reading Red Flags</em>, serta pemisahan ketat antara 3 PDF <em>open-access</em> primer (Xie et al., 2023; Yan et al., 2024; Wang et al., 2026) dan 2 artikel <em>paywalled</em> (Zhai et al., 2025; Reshma et al., 2026) agar modul menjadi gerbang kendali mutu sebelum mahasiswa melangkah ke <code>S-R01</code>, <code>P-R01</code>, dan <code>C-R01</code>. Saya juga melaksanakan uji baca terhadap 2 pengguna eksternal (±7 menit waktu baca, ketepatan 100%) dan menyelesaikan revisi hingga PR #40 disetujui.</li>
+<li><strong>Komunikasi dan kolaborasi:</strong> Masukan <em>peer review</em> dari Grasella (Tim 05) pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100">komentar PR #40</a> serta masukan dari 2 penguji eksternal mengubah cara saya menyajikan informasi teknis. Awalnya saya menganggap pembaca otomatis memahami bahwa <span class="math inline">\(N = 1.559\)</span> adalah gabungan dua survei dan langsung mengerti istilah seperti <em>serial mediation</em> serta gelombang <em>theta</em> frontal. Setelah menerima umpan balik lintas tim dan pengguna, saya memecah rincian sampel menjadi <span class="math inline">\(N = 1.047 + 512\)</span>, mengaktifkan seluruh tautan DOI, dan menambahkan kotak <strong>Panduan Singkat Membaca Istilah &amp; Statistik Tabel</strong>.</li>
+<li><strong>Integritas AI:</strong> Saya menggunakan asisten AI generatif berbasis teks untuk membantu menyusun struktur kerangka awal modul, merapikan format Quarto/Markdown, dan membuat simulasi contoh ringkasan AI yang bias (<em>overclaiming</em>) untuk bahan latihan. Saya <strong>menolak</strong> menggunakan ringkasan otomatis maupun angka statistik yang berasal dari artikel <em>paywalled</em> tanpa dokumen PDF primer. Seluruh angka statistik (<span class="math inline">\(N\)</span>, <span class="math inline">\(r\)</span>, <span class="math inline">\(p\)</span>, 95% CI) saya periksa dan cocokkan secara manual terhadap subbab <em>Methods</em> dan <em>Results</em> pada ketiga PDF <em>open-access</em> asli. Keterbatasan utama AI yang saya temukan adalah kecenderungannya menyederhanakan korelasi survei menjadi klaim kausal sehingga verifikasi manusia tetap mutlak diperlukan.</li>
+<li><strong>Pembelajaran:</strong> Proses penyusunan dan pengujian <code>K-R01</code> mengubah kebiasaan saya saat membaca literatur ilmiah: saya tidak lagi memercayai kesimpulan dari judul, abstrak, atau ringkasan AI sebelum memeriksa desain studi, instrumen ukur, dan nilai signifikansi pada tabel hasil. Sebagai langkah perbaikan konkret yang dapat diperiksa ke depan, saya menerapkan protokol audit 5–10 menit <code>K-R01</code> beserta pemisahan rujukan <em>open-access</em> vs.&nbsp;<em>paywalled</em> secara konsisten pada seluruh penyusunan makalah dan laporan kuliah saya berikutnya.</li>
 </ul>
 
 

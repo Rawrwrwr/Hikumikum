@@ -2,9 +2,9 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "19/20"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+description: "Deliberasi lintas komunitas dan struktur power, tiga frames, lima options, sufficient agreement, safeguard, ukuran hasil, dan rencana repair."
 categories: [Community, Deliberation]
 ---
 
@@ -13,97 +13,125 @@ categories: [Community, Deliberation]
 
 ## Kompetensi target
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+Memfasilitasi *community communication* melintasi perbedaan peran, nilai, dan struktur *power* menuju *sufficient agreement*, *safeguard*, aksi kolektif, ukuran hasil, serta rencana evaluasi dan *repair* yang layak.
+
+## Evidence wajib
+
+1. *Community person map* yang membedakan *fact*, *story*, *value*, dan *position* tiap pihak secara beragam.
+2. Sedikitnya tiga *frames* dan lima *options* yang memperhitungkan dampak *power*.
+3. Bukti deliberasi dalam teks langsung, *sufficient agreement*, *safeguard*, aksi kolektif, ukuran hasil, dan rencana *review/repair*.
+
+---
 
 ## Community person map dan fact/story/value/position
 
 ### Konteks lintas komunitas dan dinamika *power*
 
-Sebulan sebelum tanggal **27 November**, saya menerima tawaran untuk tampil memainkan angklung bersama unit kegiatan mahasiswa **Keluarga Paduan Angklung ITB (KPA-ITB)** dalam acara KKN di area kampus. Sebelum menyanggupi, saya sudah memverifikasi jadwal kepada para kakak tingkat bahwa pada tanggal 27 November seluruh kegiatan praktikum akademik seharusnya sudah selesai 1–2 minggu sebelumnya.
+Sebulan sebelum tanggal **27 November**, penulis menyanggupi tampil memainkan angklung bersama unit kegiatan mahasiswa **Keluarga Paduan Angklung ITB (KPA-ITB)** dalam acara KKN di area kampus setelah memverifikasi kepada para kakak tingkat bahwa seluruh praktikum akademik seharusnya sudah selesai 1–2 minggu sebelumnya.
 
-Namun, pada **H-2/H-3 menjelang penampilan**, muncul pengumuman mendadak bahwa mata kuliah **Basis Data** mengadakan **praktikum pengganti** tepat pada tanggal **27 November** di jam yang berbenturan langsung dengan jadwal tampil KPA-ITB (dengan karakteristik praktikum yang kerap *overtime* hingga satu jam). Di saat yang sama, kakak tingkat saya yang juga menjabat sebagai **Music Director** penampilan tersebut (**Teh Alya**) mengalami pemajuan jadwal praktikum ke hari yang sama pada pukul 15.00 WIB. Situasi ini menuntut komunikasi lintas dua ekosistem komunitas dengan struktur wewenang (*power*) yang berbeda: **otoritas akademik (Asisten Laboratorium Basis Data)** dan **komunitas penampilan seni (tim KPA-ITB)**.
+Namun, pada **H-2/H-3 menjelang penampilan**, mata kuliah **Basis Data** mengumumkan **praktikum pengganti** pada **27 November** di jam yang berbenturan langsung dengan jadwal tampil KPA-ITB (dengan karakteristik praktikum yang kerap *overtime* hingga 1 jam), sementara **Music Director** penampilan tersebut (**Teh Alya**) juga mengalami pemajuan jadwal praktikum ke hari yang sama pukul 15.00 WIB. Situasi ini menuntut navigasi komunikasi lintas dua ekosistem dengan struktur *power* berbeda: **otoritas akademik (Asisten Laboratorium Basis Data)** dan **komunitas seni kolektif (tim KPA-ITB)**.
 
-### Pemetaan *community person* dan *fact / story / value / position*
+### Pemetaan *community persons* dan *fact / story / value / position*
 
 | Aktor / Sub-komunitas | Fact (fakta objektif) | Story (narasi / sudut pandang) | Value (nilai yang dijaga) | Position (sikap awal) |
 |---|---|---|---|---|
-| **Asisten Laboratorium (Aslab) Basis Data** | Jadwal praktikum pengganti ditetapkan tanggal 27 November; setelah sesi kelas saya selesai, aslab langsung mengawas sesi praktikum kakak tingkat pukul 15.00 WIB dan penuh jadwal di hari lain. | Praktikum pengganti merupakan kewajiban akademik resmi dengan keterbatasan slot pengawas dan ruangan laboratorium. | Kepatuhan prosedur akademik, keadilan penilaian, dan efisiensi jadwal pengawasan aslab. | **Menolak permohonan praktikum susulan** karena tidak ada slot waktu lain yang tersedia. |
-| **Teh Alya (Music Director & Kating KPA-ITB)** | Bertanggung jawab mengatur susunan pemain, kelengkapan nada angklung, dan kesiapan panggung KPA-ITB untuk acara KKN pada 27 November. | Jadwal tampil sudah disiapkan jauh hari; kekosongan satu pemegang nada angklung akan merusak harmoni lagu jika tidak segera diantisipasi. | Kualitas musikal penampilan kolektif, solidaritas anggota UKM, serta empati terhadap kewajiban akademik anggota. | Membuka ruang deliberasi tim penampilan agar harmoni musik tetap terjaga tanpa mengorbankan kewajiban praktikum anggota. |
-| **Rafta & Anggota Tim Penampilan KPA-ITB** | Seluruh anggota tim telah berlatih dengan pembagian nomor angklung masing-masing; setiap nada saling bergantung dalam permainan angklung. | Jika satu pemain absen mendadak di hari-H tanpa pengganti, alur melodi atau akor akan bolong di tengah penampilan. | Keandalan tim (*team reliability*) dan kelancaran acara KKN. | Bersedia menopang kekosongan nada (Rafta siap mengambil alih bagian nada angklung saya) demi kelancaran bersama. |
-| **Ahmad Ibrahim Alhakim (Praktikan & Pemain Angklung)** | Terikat dua kewajiban bersamaan di lokasi berbeda dalam satu kampus pada 27 November dengan risiko praktikum *overtime* 1 jam. | Sudah memverifikasi jadwal sejak sebulan sebelumnya, sehingga bentrok H-2 berada di luar kendali pribadi, namun tetap ingin bertanggung jawab pada kedua komitmen. | Integritas akademik sekaligus loyalitas kontribusi terhadap tim penampilan KPA-ITB. | Mengupayakan negosiasi susulan ke aslab terlebih dahulu, lalu mencari skema transisi teraman bersama tim KPA-ITB. |
+| **Asisten Laboratorium (Aslab) Basis Data** | Jadwal praktikum pengganti ditetapkan 27 November; setelah sesi kelas penulis selesai, aslab langsung mengawas sesi praktikum kakak tingkat pukul 15.00 WIB dan penuh jadwal di hari lain. | Praktikum pengganti merupakan kewajiban akademik resmi dengan keterbatasan slot pengawas dan ruang laboratorium. | Kepatuhan prosedur akademik, keadilan penilaian, dan efisiensi jadwal pengawasan aslab. | **Menolak permohonan praktikum susulan** karena tidak ada slot waktu lain yang tersedia. |
+| **Teh Alya (Music Director & Kating KPA-ITB)** | Bertanggung jawab mengatur susunan pemain, kelengkapan nada angklung, dan kesiapan panggung KPA-ITB pada 27 November. | Jadwal tampil sudah disiapkan jauh hari; kekosongan satu pemegang nada akan merusak harmoni lagu jika tidak segera diantisipasi. | Kualitas musikal penampilan kolektif, solidaritas anggota UKM, serta empati terhadap kewajiban akademik anggota. | Membuka ruang deliberasi tim penampilan agar harmoni musik tetap terjaga tanpa mengorbankan kewajiban akademik anggota. |
+| **Rafta & Anggota Tim Penampilan KPA-ITB** | Seluruh pemain memegang nomor nada angklung yang saling bergantung dalam komposisi lagu. | Jika satu pemegang nada absen mendadak tanpa pengganti, alur melodi atau akor akan bolong di tengah penampilan. | Keandalan tim (*team reliability*) dan kelancaran acara KKN. | Bersedia mengambil alih bagian nada angklung penulis demi menjaga keutuhan harmoni tim. |
+| **Ahmad Ibrahim Alhakim (Praktikan & Pemain Angklung)** | Terikat dua kewajiban bersamaan di lokasi berbeda dalam satu kampus pada 27 November dengan risiko praktikum *overtime* 1 jam. | Bentrok jadwal muncul mendadak pada H-2/H-3 di luar kendali pribadi setelah verifikasi jadwal sebulan sebelumnya. | Integritas akademik sekaligus tanggung jawab kontribusi terhadap tim penampilan KPA-ITB. | Menguji jalur negosiasi susulan ke aslab terlebih dahulu, lalu memfasilitasi skema transisi aman bersama tim KPA-ITB. |
+
+---
 
 ## Tiga *frames* dan lima *options*
 
-### Tiga *frames* pemaknaan situasi
+### Tiga *frames* pemaknaan situasi (tanpa distorsi)
 
 1. **Frame 1 — *Zero-Sum Schedule Conflict* (Bentrok Jadwal Kaku):**  
-   Memandang situasi sebagai pilihan biner antara *meninggalkan praktikum wajib* atau *menggagalkan bagian musik tim KPA-ITB*. Frame ini memicu kepanikan dan rasa bersalah tinggi karena kedua pihak dianggap tidak bisa dikompromikan.
+   Memaknai situasi sebagai pilihan biner antara *meninggalkan praktikum wajib* atau *menggagalkan formasi nada KPA-ITB*. Frame ini memicu kepanikan karena menganggap kedua komitmen tidak dapat dijembatani.
 2. **Frame 2 — *Hierarchical Power Compliance* (Kepatuhan Hierarki Akademik):**  
-   Memandang bahwa otoritas akademik (Aslab Basis Data) bersifat mutlak dan tidak dapat dinegosiasikan, sehingga komunitas UKM harus sepenuhnya menyesuaikan struktur internalnya terhadap kendala akademik mahasiswa.
+   Memaknai bahwa struktur *power* laboratorium bersifat mutlak dan tidak dapat dinegosiasikan, sehingga komunitas UKM harus sepenuhnya menyesuaikan pembagian perannya terhadap kendala akademik anggota.
 3. **Frame 3 — *Resilient Modularity & Graceful Fallback* (Framing Terpilih):**  
-   Memandang tim penampilan KPA-ITB sebagai sistem kolaboratif yang tangguh: tanggung jawab pemenuhan nada dikunci terlebih dahulu oleh pemain cadangan (*safeguard*), sementara kehadiran fisik saya diposisikan sebagai **opsi bonus yang fleksibel** apabila praktikum selesai tepat waktu.
+   Memaknai tim penampilan KPA-ITB sebagai sistem kolaboratif yang tangguh: pemenuhan nada dikunci terlebih dahulu melalui pemain cadangan (*safeguard*), sementara kehadiran fisik penulis diposisikan sebagai **opsi bonus fleksibel** apabila praktikum selesai tepat waktu.
 
-### Lima *options* yang dievaluasi lintas pihak
+### Lima *options* yang dievaluasi lintas pihak (termasuk dampak *power*)
 
-| Opsi | Deskripsi langkah | Kelayakan & evaluasi |
+| Opsi | Deskripsi langkah | Evaluasi kelayakan & dampak struktur *power* |
 |---|---|---|
-| **Opsi 1: Mengajukan praktikum susulan ke Aslab Basis Data** | Meminta izin kepada aslab untuk mengikuti praktikum Basis Data di hari atau sesi berbeda agar dapat tampil penuh bersama KPA-ITB. | **Diuji pertama, ditolak:** Aslab tidak memiliki slot lain karena langsung mengawas sesi berikutnya pukul 15.00 WIB dan memiliki jadwal penuh di hari lain. |
-| **Opsi 2: Mengundurkan diri total dari penampilan KPA-ITB** | Melepas seluruh keterlibatan pada tanggal 27 November tanpa rencana menyusul ke lokasi panggung. | Aman bagi praktikum, tetapi menghilangkan peluang kontribusi jika ternyata praktikum selesai lebih cepat dari perkiraan *overtime*. |
-| **Opsi 3: Memaksakan hadir tampil dan mengorbankan praktikum** | Tetap datang ke panggung KPA-ITB dan melewatkan praktikum pengganti Basis Data. | **Tidak layak:** Berisiko langsung menggugurkan komponen nilai praktikum akademik yang tidak memiliki jadwal susulan. |
-| **Opsi 4: Pengalihan penuh nada kepada pemain cadangan (*full handoff*)** | Tim penampilan menunjuk Rafta untuk menggantikan penuh bagian angklung saya selama acara berlangsung. | Menjamin keamanan musikal penampilan KPA-ITB, namun belum mengakomodasi keinginan saya untuk tetap bergabung jika selesai lebih awal. |
-| **Opsi 5: *Safeguard* pemain pengganti + *standby* menyusul ke lokasi kampus (Dipilih)** | Bagian angklung saya diamankan sepenuhnya oleh **Rafta** sejak awal acara sehingga saya bisa mengikuti praktikum dengan tenang; namun jika praktikum selesai tepat waktu, saya langsung berlari dari gedung praktikum ke lokasi tampil di dalam kampus untuk bergabung. | **Sufficient agreement terbaik:** Melindungi kepentingan akademik, menjamin keamanan harmoni tim KPA-ITB, sekaligus mempertahankan ruang kontribusi fleksibel tanpa membebani tim. |
+| **Opsi 1: Mengajukan praktikum susulan ke Aslab Basis Data** | Meminta izin mengikuti praktikum Basis Data di hari atau sesi berbeda agar dapat tampil penuh bersama KPA-ITB. | **Diuji pertama, ditolak:** Membentur batas *power* struktural aslab yang langsung mengawas sesi berikutnya pukul 15.00 WIB dan penuh jadwal di hari lain. |
+| **Opsi 2: Mengundurkan diri total dari penampilan KPA-ITB** | Melepas seluruh keterlibatan pada 27 November tanpa rencana menyusul ke panggung. | Aman secara akademik, namun menghilangkan peluang kontribusi apabila praktikum ternyata selesai sebelum *overtime*. |
+| **Opsi 3: Memaksakan hadir tampil dan melewatkan praktikum** | Tetap datang ke panggung KPA-ITB dan meninggalkan praktikum pengganti Basis Data. | **Tidak layak:** Mengabaikan otoritas akademik dan berisiko menggugurkan komponen nilai praktikum wajib yang tidak memiliki jadwal susulan. |
+| **Opsi 4: Pengalihan penuh nada kepada pemain cadangan (*full handoff*)** | Tim penampilan menunjuk Rafta menggantikan penuh bagian angklung penulis selama acara berlangsung. | Menjamin keutuhan musikal tim KPA-ITB, namun belum membuka ruang fleksibilitas jika penulis selesai praktikum lebih awal. |
+| **Opsi 5: *Safeguard* pemain pengganti + *standby* menyusul ke lokasi kampus (Dipilih)** | Bagian angklung penulis diamankan penuh oleh **Rafta** sejak awal acara agar penulis fokus praktikum tanpa beban; jika praktikum selesai tepat waktu, penulis langsung berlari ke titik tampil di dalam kampus untuk bergabung. | **Sufficient agreement terbaik:** Menghormati batas *power* akademik, melindungi harmoni musik tim KPA-ITB, dan menjaga peluang kontribusi fleksibel tanpa menekan tim. |
+
+---
 
 ## Deliberation evidence, safeguard, action, dan review plan
 
 ### Bukti deliberasi dan kesepakatan kolektif (*sufficient agreement*)
 
-Setelah negosiasi ke pihak Aslab Basis Data menemui batas wewenang (tidak bisa susulan), saya segera mengomunikasikan kondisi tersebut kepada **Teh Alya** selaku *Music Director* penampilan KPA-ITB. Hasil musyawarah internal tim penampilan menyepakati **Opsi 5** sebagai jalan tengah bersama.
+Setelah jalur negosiasi ke Aslab Basis Data menemui batas wewenang, penulis segera mengomunikasikan kondisi tersebut pada H-2/H-3 kepada **Teh Alya** selaku *Music Director* penampilan KPA-ITB sehingga tim sempat melakukan musyawarah internal dan menyepakati **Opsi 5**.
 
 ![Tangkapan layar koordinasi dengan Teh Alya (Music Director KPA-ITB) mengenai pengamanan slot nada angklung oleh Rafta dan opsi menyusul setelah praktikum selesai.](images/evidenceweek12.jpg){#fig-evidence-w12 width="85%"}
 
-**Rincian kesepakatan (*sufficient agreement*) dalam @fig-evidence-w12:**
-- **Pengamanan slot penampilan:** Teh Alya mengonfirmasi bahwa tim penampilan telah membicarakan kondisi ini dan bagian angklung saya aman dimainkan oleh **Rafta** (*"angklung kamu buat PPPP aman sih dimaininkang Rafta"*).
-- **Penurunan beban psikologis anggota:** Tim memberikan kelonggaran penuh agar saya fokus menyelesaikan praktikum tanpa rasa bersalah apabila waktu praktikum benar-benar *overtime* (*"Selamat praktikum dengan tenang gak ada beban"*).
-- **Komitmen tindak lanjut fleksibel:** Saya menyatakan komitmen untuk tetap mengusahakan menyusul langsung dari gedung praktikum ke titik penampilan di dalam kampus begitu praktikum selesai (*"bakal maksa nyusul sih"*), dengan pemahaman bahwa koordinasi pemegang angklung saat saya tiba akan disesuaikan langsung di lapangan oleh tim.
+**Deskripsi observasi artefak visual (`images/evidenceweek12.jpg`):**  
+Tangkapan layar percakapan WhatsApp antara penulis dan **Teh Alya** (*Music Director* KPA-ITB) memperlihatkan konfirmasi hasil deliberasi tim penampilan bahwa slot nada angklung penulis telah diamankan oleh **Rafta**, disertai pesan dukungan moral agar penulis menjalani praktikum dengan tenang dan komitmen penulis untuk tetap menyusul ke lokasi panggung begitu praktikum selesai.
 
-### *Safeguard*, *collective action*, dan *review plan*
+> **Transkrip Verbatim Kutipan Artefak Deliberasi dengan Teh Alya (KPA-ITB):**
+>
+> - **Konfirmasi pengamanan slot nada oleh Music Director (Teh Alya):** *"angklung kamu buat PPPP aman sih dimaininkang Rafta"*
+> - **Dukungan penurunan beban psikologis anggota (Teh Alya):** *"Selamat praktikum dengan tenang gak ada beban"*
+> - **Komitmen aksi tindak lanjut fleksibel (Penulis):** *"bakal maksa nyusul sih"*
 
-| Komponen | Rincian implementasi |
+### *Safeguard*, *collective action*, ukuran hasil, dan *review/repair plan*
+
+| Komponen | Rincian implementasi terukur |
 |---|---|
-| **Safeguard (mekanisme pengaman)** | 1. **Redundansi peran musikal:** Rafta ditetapkan sebagai pemegang utama bagian angklung saya sejak awal penampilan sehingga panggung tetap utuh meskipun praktikum mengalami *overtime* 1 jam.<br>2. **Zero-penalty exit:** Tidak ada sanksi atau tekanan sosial jika saya terlambat atau berhalangan hadir karena kewajiban akademik mendadak. |
-| **Collective action (tindakan kolektif)** | 1. **Saya:** Menghadiri praktikum pengganti Basis Data pada 27 November dan bersiap menuju lokasi panggung di dalam kampus segera setelah praktikum selesai.<br>2. **Teh Alya & Tim KPA-ITB:** Menyesuaikan formasi nada dengan memasukkan Rafta ke slot angklung saya serta menyiapkan transisi serah terima instrumen secara luwes apabila saya berhasil menyusul. |
-| **Review plan (rencana evaluasi)** | 1. **Evaluasi *real-time* hari-H (27 November):** Mengirim kabar status selesai praktikum melalui WhatsApp kepada Teh Alya sebelum berlari menuju lokasi tampil agar tim siap melakukan transisi.<br>2. **Evaluasi pasca-acara UKM:** Menambahkan protokol konfirmasi ulang jadwal anggota H-7 dan penetapan pemain cadangan (*understudy*) sejak awal latihan pada kepanitiaan penampilan KPA-ITB berikutnya. |
+| **Safeguard (mekanisme pengaman)** | 1. **Redundansi peran musikal:** Rafta ditetapkan sebagai pemegang utama slot angklung penulis sejak awal acara sehingga panggung tetap utuh meskipun praktikum mengalami *overtime* 1 jam.<br>2. **Zero-penalty exit:** Tidak ada sanksi atau tekanan sosial apabila penulis berhalangan hadir karena kewajiban akademik. |
+| **Collective action (tindakan kolektif)** | 1. **Penulis:** Menghadiri praktikum pengganti Basis Data pada 27 November dan bersiap menuju lokasi panggung di dalam kampus segera setelah praktikum selesai.<br>2. **Teh Alya & Tim KPA-ITB:** Menyesuaikan formasi nada dengan memasukkan Rafta dan menyiapkan transisi serah terima instrumen secara luwes apabila penulis berhasil menyusul. |
+| **Ukuran hasil (*success metrics*)** | 1. **Indikator akademik:** Penulis mengikuti penuh praktikum pengganti Basis Data dan mengumpulkan seluruh tugas praktikum tanpa pelanggaran.<br>2. **Indikator komunitas seni:** Seluruh bagian nada angklung terisi penuh (0 kekosongan nada saat tampil) baik dengan formasi cadangan Rafta maupun setelah transisi penyusulan. |
+| **Review & repair plan (rencana evaluasi dan perbaikan)** | 1. **Evaluasi *real-time* hari-H (27 November):** Penulis mengirim pembaruan status selesai praktikum melalui WhatsApp kepada Teh Alya sebelum berlari ke lokasi panggung.<br>2. **Skenario *repair/adaptation* di lapangan:** Apabila penulis tiba saat lagu sudah berjalan atau transisi instrumen berisiko mengganggu fokus pemain lain, penulis menahan diri di sisi panggung dan baru bergabung pada jeda antarlagu agar harmoni musik tetap terjaga.<br>3. **Perbaikan protokol UKM pasca-acara:** Mengusulkan kewajiban penetapan pemain cadangan (*understudy*) sejak H-7 pada setiap jadwal penampilan KPA-ITB selama masa perkuliahan aktif. |
+
+---
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Memahami perbedaan karakter dan prioritas antara otoritas laboratorium yang terikat jadwal kaku dengan komunitas UKM KPA-ITB yang mengutamakan harmoni musikal sekaligus solidaritas sesama mahasiswa. |
-| **Objective & state** | Berhasil memindahkan situasi dari kebuntuan individu (*"bentrok jadwal mendadak H-2"*) menjadi *collective action* terkoordinasi lintas peran (praktikan, aslab, *music director*, dan pemain pengganti). |
-| **Repertoire & language** | Menggunakan komunikasi yang jujur, cepat, dan tidak defensif—segera melapor begitu kabar praktikum pengganti turun sehingga tim memiliki waktu H-2/H-3 untuk menyiapkan pengganti. |
-| **Response & adaptation** | Ketika jalur negosiasi ke aslab tertutup, langsung beradaptasi dengan membuka deliberasi bersama *Music Director* KPA-ITB hingga menghasilkan skema transisi dua lapis (*safeguard* Rafta + opsi menyusul). |
-| **Agreement/action** | Terbentuk *sufficient agreement* yang eksplisit dan terdokumentasi (@fig-evidence-w12), di mana seluruh pihak memahami batas tanggung jawab masing-masing pada tanggal 27 November. |
-| **Relationship outcome** | Memperkuat kepercayaan dan rasa saling mendukung di dalam komunitas KPA-ITB karena masalah dikelola secara transparan tanpa mengorbankan kualitas penampilan maupun prestasi akademik anggota. |
+| **Person & character** | Memahami perbedaan karakter dan prioritas antara otoritas laboratorium yang terikat jadwal kaku dengan komunitas KPA-ITB yang menjunjung harmoni musikal sekaligus solidaritas sesama mahasiswa. |
+| **Objective & state** | Mengubah situasi bentrok jadwal mendadak H-2 menjadi *collective action* terkoordinasi lintas peran (praktikan, aslab, *music director*, dan pemain cadangan). |
+| **Repertoire & language** | Melapor secara jujur, cepat, dan tidak defensif begitu pengumuman praktikum pengganti turun sehingga tim memiliki waktu H-2/H-3 untuk bermusyawarah. |
+| **Response & adaptation** | Beradaptasi cepat ketika permohonan susulan ditolak aslab dengan mengalihkan fokus deliberasi ke *Music Director* KPA-ITB hingga lahir skema dua lapis (*safeguard* Rafta + opsi menyusul). |
+| **Agreement/action** | Terbentuk *sufficient agreement* yang terdokumentasi (@fig-evidence-w12), lengkap dengan *safeguard*, ukuran hasil, dan protokol *repair* jika terjadi *overtime*. |
+| **Relationship outcome** | Memperkuat rasa saling percaya di dalam komunitas KPA-ITB karena masalah dikelola secara transparan tanpa mengorbankan kualitas penampilan maupun kewajiban akademik anggota. |
+
+---
 
 ## Penggunaan AI
 
-- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra wawancara reflektif untuk memetakan pengalaman bentrok jadwal praktikum Basis Data dan penampilan angklung KPA-ITB ke dalam kerangka *Community Communication Challenge*.
-- **Prompt atau instruksi penting:** Menginstruksikan AI menyusun analisis *community person map* (*fact/story/value/position*), tiga *frames*, lima *options*, serta *safeguard* dan *review plan* berdasarkan kronologi kejadian nyata tanggal 27 November dan tangkapan layar percakapan dengan Teh Alya (`evidenceweek12.jpg`).
-- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan struktur tabel pemetaan komunitas, perumusan tiga *frames*, dan matriks *safeguard–action–review* yang dihasilkan AI; menyesuaikan seluruh detail fakta lapangan sesuai kronologi asli (acara KKN di kampus, praktikum pengganti Basis Data yang kerap *overtime*, penolakan susulan oleh aslab karena jadwal sesi pukul 15.00 WIB, serta pengamanan nada angklung oleh Rafta).
-- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh fakta konsisten dengan bukti percakapan pada @fig-evidence-w12 dan tidak menyertakan informasi sensitif atau nomor kontak pribadi pihak lain di dalam teks laporan.
-- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa ketika berhadapan dengan otoritas yang memiliki batasan struktural kaku (seperti jadwal praktikum kampus), penyelesaian terbaik dalam komunitas bukan memaksakan kehendak satu arah, melainkan merancang sistem cadangan (*safeguard*) yang melindungi kepentingan bersama sekaligus tetap membuka ruang kontribusi fleksibel.
+- **Alat dan peran AI:** Model bahasa besar (LLM) digunakan sebagai mitra wawancara reflektif untuk memetakan peristiwa bentrok jadwal praktikum Basis Data dan penampilan angklung KPA-ITB ke dalam kerangka *Community Communication Challenge*.
+- **Prompt atau instruksi penting:** *"Bantu susun analisis community person map (fact/story/value/position), tiga frames, lima options, serta safeguard, ukuran hasil, dan rencana repair berdasarkan kronologi kejadian 27 November dan bukti chat dengan Teh Alya."*
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel pemetaan komunitas, perumusan tiga *frames*, dan matriks *safeguard–action–review*; seluruh fakta lapangan (acara KKN di kampus, praktikum pengganti Basis Data yang kerap *overtime*, penolakan susulan oleh aslab karena sesi pukul 15.00 WIB, pengamanan nada angklung oleh Rafta, serta kutipan percakapan dengan Teh Alya) berasal 100% dari kejadian nyata.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan deskripsi visual `images/evidenceweek12.jpg` dan kutipan verbatim selaras dengan tangkapan layar asli tanpa menyertakan nomor kontak pribadi pihak lain.
+- **Apa yang tetap dipelajari sebagai manusia:** Ketika menghadapi batas *power* struktural yang kaku di kampus, komunikasi komunitas yang efektif merancang sistem cadangan (*safeguard*) dan mekanisme *repair* agar kepentingan bersama tetap terlindungi dalam skenario terburuk sekalipun.
+
+---
+
+## Feedback dan tindak lanjut
+
+- **Feedback yang diterima:** Rubrik Minggu 12 mensyaratkan penyajian bukti deliberasi dalam teks langsung di dokumen serta kelengkapan *ukuran hasil* dan kemungkinan *repair/adaptation* pada rencana evaluasi.
+- **Adaptation/replay:** Melengkapi `images/evidenceweek12.jpg` dengan deskripsi observasi visual dan kutipan verbatim, serta menambahkan indikator keberhasilan akademik/musikal dan skenario *repair* transisi panggung di bagian *review plan*.
+- **Next practice:** Membiasakan penetapan *understudy* (pemain cadangan) dan titik konfirmasi H-7 sejak awal perencanaan penampilan UKM selama semester berjalan.
+
+---
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 4 | Memetakan perbedaan fakta, narasi, nilai, dan posisi kekuasaan antara Aslab Basis Data, *Music Director* KPA-ITB, pemain cadangan (Rafta), dan diri sendiri. |
-| **Objective & State** | 4 | Mengidentifikasi kebuntuan wewenang pada jalur akademik dan mengalihkannya menjadi deliberasi solusi kolektif di tingkat komunitas UKM. |
-| **Repertoire, Language & AI** | 4 | Merumuskan tiga *frames* dan lima *options* secara terstruktur dengan bukti percakapan asli (`evidenceweek12.jpg`) serta refleksi penggunaan AI yang jujur. |
-| **Response & Adaptation** | 4 | Merespons penolakan praktikum susulan secara cepat dengan melaporkan situasi pada H-2/H-3 sehingga tim KPA-ITB sempat menyiapkan pemain pengganti. |
-| **Agreement, Action & Relationship** | 3 | Menghasilkan *sufficient agreement* yang memuat *safeguard* jelas (slot angklung diamankan Rafta) dan rencana evaluasi hari-H, dengan catatan tinjauan pasca-acara sebagai langkah penutup. |
+| **Person & Character** | 4 | Memetakan *fact, story, value,* dan *position* secara beragam antara Aslab Basis Data, *Music Director* KPA-ITB, Rafta, dan penulis. |
+| **Objective & State** | 4 | Menavigasi kebuntuan wewenang laboratorium menjadi deliberasi solusi kolektif di komunitas KPA-ITB. |
+| **Repertoire, Language & AI** | 4 | Mengevaluasi tiga *frames* dan lima *options* termasuk dampak *power*, disertai observasi visual, kutipan verbatim, dan deklarasi AI yang jujur. |
+| **Response & Adaptation** | 4 | Merespons penolakan praktikum susulan pada H-2/H-3 dengan segera mengamankan slot nada bersama tim KPA-ITB. |
+| **Agreement, Action & Relationship** | 4 | Menghasilkan *sufficient agreement* dengan *safeguard* Rafta, ukuran hasil terukur, dan skenario *repair* lapangan. |
 
-**Total:** 19 / 20
-
-**Prioritas perbaikan:**  
-Mendokumentasikan evaluasi singkat setelah penampilan tanggal 27 November selesai sebagai bukti penutup siklus *review plan* komunitas.
+**Total: 20 / 20**

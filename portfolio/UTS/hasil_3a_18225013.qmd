@@ -25,7 +25,7 @@ execute:
 | Sumber penugasan | kasus_3a_18225013.zip / PENUGASAN.md |
 | Modalitas | Teks (Pesan Instan / Konsultasi) |
 | Konteks nyata/fiktif | Fiktif (Simulasi Discovery & Penawaran Solusi TI/AI) |
-| Kelengkapan transkrip | Lengkap (`U001–U003`, `AI001–AI002`, serta simulasi uji ulang `E03`) |
+| Kelengkapan transkrip | Lengkap (`U001–U004`, `AI001–AI004`, mencakup sesi utama dan uji ulang `E03`) |
 | Nama laporan menurut paket | hasil_3a_18225013.qmd |
 | Konfirmasi identitas/ringkasan | Confirmed - Sesi 3a Discovery & Solusi Katering/AI |
 
@@ -35,32 +35,32 @@ execute:
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Menggali kebutuhan operasional Customer 1 (*discovery*), menawarkan solusi TI/AI pencatatan pesanan & auto-responder FAQ yang proporsional, serta menyepakati jadwal uji coba (*demo*) bersama staf. |
+| Tujuan komunikasi/tindakan | Menggali kebutuhan operasional Customer 1 (*discovery*), menawarkan 1 paket solusi TI/AI pencatatan pesanan & FAQ yang proporsional tanpa biaya berat, serta menyepakati jadwal demo bersama staf. |
 | Keadaan awal | Customer kewalahan mengelola pesanan katering/kue kering di WA/IG & toko offline, pesanan sering tercecer, namun ragu akan biaya dan kerumitan sistem AI bagi 2 stafnya. |
-| Indikator keberhasilan | Customer memvalidasi model usahanya (katering hibrida 80% online - 20% offline), menerima 1 rekomendasi solusi sederhana tanpa beban biaya berat, dan menyepakati jadwal sesi demo bersama staf. |
-| Batas dan pilihan target | Tidak memaksakan banyak opsi platform sekaligus yang membebani kognitif customer gaptek; memberikan 1 rekomendasi paling sederhana dan pendampingan demo langsung. |
+| Indikator keberhasilan | Customer memvalidasi model usahanya (katering hibrida 80% online - 20% offline), menyetujui 1 rekomendasi solusi sederhana gratis, dan menyepakati jadwal sesi demo bersama staf. |
+| Batas dan pilihan target | Tidak membebani customer dengan daftar perbandingan banyak platform; memberikan 1 rekomendasi tunggal yang paling sederhana beserta pembatasan hak akses akun staf. |
 | Tenggat | Akhir sesi konsultasi awal (dengan target demo H+1) |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | **S:** Paham fondasi sistem informasi. **W:** Sempat menawarkan daftar banyak platform di awal. **O:** Solusi tunggal integrasi WA Business + rekap pesanan sederhana. **T:** Customer dan staf bingung jika diberi terlalu banyak pilihan teknis. | U002, U003 | Terkonfirmasi dari respons `AI002` |
-| Attitude | Proaktif, berorientasi solusi, dan terbuka pada pertanyaan *discovery*. | U001, U002 | Sikap konsultan yang membantu |
-| Knowledge | Memahami arsitektur sistem informasi pencatatan pesanan dan fitur otomatisasi WhatsApp Business. | U002, U003 | Pengetahuan teknis TI/AI terapan |
-| Skill | Terampil melakukan penggalian masalah (*discovery questions*) dan menyederhanakan opsi teknis menjadi 1 solusi konkret. | U002, U003 | Keterampilan konsultasi awal & penutupan |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Solutif-Teknis | U001-U003 | Pendekatan konsultan TI |
+| Persepsi/SWOT subjektif | **S:** Paham alur sistem informasi operasional UMKM. **W:** Sempat menawarkan daftar perbandingan banyak platform di awal. **O:** Paket tunggal gratis WA Business + Google Form/Sheets. **T:** Customer dan staf kewalahan jika diberi terlalu banyak pilihan teknis. | U002, U003 | Terkonfirmasi dari respons `AI002` |
+| Attitude | Proaktif, berorientasi pada kemudahan pengguna, dan terbuka pada pertanyaan *discovery*. | U001, U002 | Sikap konsultan yang membantu |
+| Knowledge | Memahami arsitektur pencatatan pesanan terpusat, fitur WhatsApp Business, dan pengaturan hak akses akun. | U002, U003, U004 | Pengetahuan teknis TI/AI terapan |
+| Skill | Terampil melakukan penggalian masalah (*discovery*), menyederhanakan opsi, dan mengelola kekhawatiran keamanan data. | U002, U003, U004 | Teruji pada sesi utama dan uji ulang `E03` |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Solutif-Teknis | U001–U004 | Pendekatan konsultan TI |
 | Peran, karakter, kultur/ko-kultur | Mahasiswa ITB / Konsultan TI & AI | Sesi 3a | Bahasa sopan dan profesional |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Customer Target 1 (Pemilik Katering, Takut Biaya & Rumit) | Alignment K & A | Sapaan ramah & pertanyaan *discovery* bisnis | Customer menceritakan masalah pesanan & WA |
-| Attention | Tinggi (Sedang mencari solusi masalah bisnisnya) | K: Pemisahan alur pesanan & FAQ | Penjelasan opsi sistem informasi & bot | Customer merespons detail operasionalnya |
-| Interest | Sedang (Khawatir biayanya mahal & rumit) | A: Menurunkan cemas 'gaptek' | Pertanyaan model bisnis online/offline | Customer menjelaskan proporsi 80% WA/IG |
-| Desire | Tinggi (Sangat butuh solusi pesanan teratur) | S: Penyederhanaan menjadi 1 rekomendasi | Penawaran 1 paket solusi gratis & peragaan demo | Customer menyetujui 1 solusi terpilih |
-| Action | Kesepakatan jadwal peragaan demo | S: Simulasi penggunaan staf | Penetapan jadwal demo 20 menit + 5 menu katering | Customer mengonfirmasi waktu demo bersama staf |
+| Target | Customer Target 1 (Pemilik Katering, Takut Biaya & Rumit) | Alignment K & A | Sapaan ramah & pertanyaan *discovery* operasional | Customer menceritakan masalah pesanan & WA |
+| Attention | Tinggi (Sedang mencari solusi masalah bisnisnya) | K: Pemisahan alur pesanan & FAQ | Penjelasan struktur sistem informasi & bot FAQ | Customer merespons detail operasionalnya |
+| Interest | Sedang (Khawatir biayanya mahal & staf gaptek) | A: Menurunkan cemas kerumitan teknis | Pertanyaan model bisnis online/offline | Customer menjelaskan proporsi 80% WA/IG |
+| Desire | Tinggi (Membutuhkan pencatatan pesanan teratur) | S: Penyederhanaan menjadi 1 rekomendasi | Penawaran 1 paket solusi gratis & peragaan demo | Customer menyetujui 1 solusi terpilih |
+| Action | Kesepakatan jadwal peragaan demo | S: Simulasi input bersama staf | Penetapan jadwal demo 20 menit + pembatasan akses | Customer mengonfirmasi waktu demo & kesiapan staf |
 
 # C) Skrip Percakapan
 
@@ -87,7 +87,19 @@ Nah, pertanyaan Mas tepat banget! Usaha saya ini katering dan kue kering kecil-k
 
 Siap Bu, kalau begitu tidak perlu pusing membandingkan banyak platform. Untuk alur katering hibrida 80% online dan 20% offline dengan 2 staf, saya rekomendasikan **1 paket solusi gratis dan paling mudah dipakai**, yaitu kombinasi **WhatsApp Business** (untuk *Greeting Message*, *Quick Replies* FAQ menu/harga, serta label status pesanan) yang dipadukan dengan **Google Form & Google Sheets** sebagai buku rekap otomatis—jadi pesanan dari toko offline maupun chat WA langsung masuk ke satu tabel yang sama tanpa tercecer.
 
-Kita agendakan **sesi demo singkat 20 menit besok pukul 14.00 WIB** bersama Ibu dan kedua staf via Google Meet ya Bu. Ibu cukup siapkan 5 daftar menu katering/kue kering beserta format order standarnya untuk langsung kita praktikkan bersama staf. Sampai ketemu besok ya Bu!
+Kita agendakan **sesi demo singkat 20 menit besok pukul 14.00 WIB** bersama Ibu dan kedua staf via Google Meet ya Bu. Ibu cukup siapkan 5 daftar menu katering/kue kering beserta format order standarnya untuk langsung kita praktikkan bersama staf. Gimana Bu, jam 14.00 WIB besok aman?
+
+### AI003 - Customer Target 1 - Retest: Kendala Baru Keamanan Data & Risiko Salah Input Staf
+
+Aman Mas, jam 14.00 WIB besok saya sama 2 staf bisa ikut Meet. Cuma kepikiran satu hal lagi nih Mas sebelum besok kita demo: kalau pakai Google Sheets daring begitu, apa daftar harga grosir sama catatan resep/HPP katering saya aman nggak kebuka ke orang luar? Terus takutnya pas toko offline lagi ramai, staf saya malah salah klik atau kehapus rumus di tabel rekapnya.
+
+### U004 - Mahasiswa - Retest: Adaptasi Pembatasan Hak Akses & Alur Input Tertutup
+
+Pertanyaan bagus banget Bu, itu wajib kita amankan dari awal. Untuk mengatasi dua hal itu, pengaturannya kita pisah seperti ini ya Bu: pertama, file Google Sheets-nya kita kunci **privat khusus akun pemilik usaha (Ibu)** sehingga sama sekali tidak bisa diakses publik dan sheet rumus HPP/resep dikunci (*protected range*); kedua, staf kasir cukup mengisi lewat tampilan **Google Form** yang sederhana saat menerima order offline maupun WA, jadi staf tidak perlu menyentuh tabel utama dan rumus tidak akan terhapus. Besok saat demo pukul 14.00 WIB langsung kita uji coba simulasi 1 order offline dan 1 balasan *Quick Replies* WA biar Ibu dan staf lihat langsung keamanannya.
+
+### AI004 - Customer Target 1 - Retest: Konfirmasi Kepastian & Kesiapan Demo
+
+Oh iya kalau staf cukup isi lewat Form dan tabel utamanya terkunci di akun saya, jauh lebih aman dan staf juga nggak takut salah pencet rumus ya Mas. Oke Mas, 5 daftar menu sama format ordernya saya siapin malam ini, sampai ketemu di demo besok jam 14.00 WIB ya!
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -95,33 +107,34 @@ Kita agendakan **sesi demo singkat 20 menit besok pukul 14.00 WIB** bersama Ibu 
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: AI/TI dianggap mahal dan rumit. | Opportunity: Paket tunggal WA Business + Google Sheets gratis membuka peluang otomatisasi tanpa biaya berat. | AI001 $\rightarrow$ U003 | Perubahan persepsi & kejelasan 1 solusi |
-| Attitude | Ragu, cemas akan kemampuan staf (*gaptek*). | Antusias untuk mengajak staf mencoba demo langsung. | AI002 $\rightarrow$ U003 | Peningkatan minat coba (*Desire* ke *Action*) |
-| Knowledge | Belum memahami implementasi otomatisasi WA & rekap hibrida. | Memahami bahwa 80% beban chat bisa disaring lewat WA Business dan direkap otomatis ke satu tabel. | AI002, U003 | Pemetaan alur transaksi nyata |
-| Skill/kesiapan | Staf belum terbiasa dengan pencatatan terpusat. | Customer dan 2 staf siap mengikuti simulasi input pesanan pada jadwal demo besok pukul 14.00 WIB. | AI002 $\rightarrow$ U003 | Kesiapan mengikuti tahap *Action* |
+| Persepsi/kesimpulan SWOT | Threat: AI/TI dianggap mahal, rumit, dan berisiko membuka data rahasia dapur. | Opportunity: Paket tunggal WA Business + Google Form/Sheets privat aman menjaga kerahasiaan data & mudah dipakai staf. | AI001 $\rightarrow$ AI004 | Perubahan persepsi & konfirmasi kesiapan demo |
+| Attitude | Ragu, cemas akan kemampuan staf (*gaptek*) dan keamanan tabel. | Tenang, antusias, dan siap menyiapkan 5 menu katering untuk demo. | AI002 $\rightarrow$ AI004 | Peningkatan minat aksi (*Desire* ke *Action*) |
+| Knowledge | Belum memahami integrasi otomatisasi WA & pemisahan hak akses input vs. tabel induk. | Memahami bahwa staf cukup menginput lewat Google Form sementara tabel induk terkunci privat. | U003, U004 $\rightarrow$ AI004 | Klien mampu merangkum ulang mekanisme proteksi |
+| Skill/kesiapan | Staf belum terbiasa dengan pencatatan terpusat. | Customer dan 2 staf siap mengikuti simulasi demo besok pukul 14.00 WIB. | AI003 $\rightarrow$ AI004 | Kesiapan mengikuti tahap *Action* |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E01 | Cemas & ragu (`AI001`) | Sapaan umum (`U001`) | Menyampaikan 2 masalah utama & keraguan biaya/kerumitan | A: Butuh validasi empati & struktur solusi | Memberikan poin breakdown sistem informasi vs. bot FAQ (`U002`) |
-| E02 | Terbuka & butuh penyederhanaan (`AI002`) | Pertanyaan *discovery* model bisnis & opsi platform (`U002`) | Mengungkap bisnis katering 80% online & meminta 1 rekomendasi + demo (`AI002`) | K & S: Menghindari kelebihan opsi teknis | Menyaring menjadi 1 paket solusi gratis (WA Business + Sheets) & mengunci jadwal demo (`U003`) |
+| E01 (`U001` $\rightarrow$ `AI001`) | Cemas & ragu (`AI001`) | Sapaan umum (`U001`) | Menyampaikan 2 masalah utama & keraguan biaya/kerumitan (`AI001`) | A: Butuh struktur solusi | Memberikan pemisahan sistem informasi vs. bot FAQ (`U002`) |
+| E02 (`U002` $\rightarrow$ `AI002` $\rightarrow$ `U003`) | Terbuka & butuh penyederhanaan (`AI002`) | Pertanyaan *discovery* model bisnis & penyaringan menjadi 1 solusi gratis (`U002`, `U003`) | Mengungkap katering 80% online & menyetujui jadwal demo 14.00 WIB (`AI002`, `AI003`) | K & S: Menghindari kelebihan opsi teknis | Memangkas pilihan menjadi 1 paket solusi gratis |
+| E03 (`AI003` $\rightarrow$ `U004` $\rightarrow$ `AI004`) | Kekhawatiran baru soal privasi data & risiko staf salah hapus rumus (`AI003`) | Adaptasi pemisahan Google Form untuk staf + *protected range* privat di akun pemilik (`U004`) | Merasa aman dan berkomitmen menyiapkan 5 menu katering untuk demo (`AI004`) | K & A: Rasa aman teknis terbentuk | Menambahkan protokol *role-based access* pada paket UMKM |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| E02 (`U002–U003`) | Menggali alur operasional katering terlebih dahulu lalu memangkas pilihan menjadi 1 solusi gratis yang ramah bagi staf non-teknis | *"Nah, pertanyaan Mas tepat banget!... saya mau banget Mas!"* | **Tinggi:** Customer merasa dipahami masalah operasionalnya dan tidak dibebani istilah teknis | Menumbuhkan rasa percaya pada kompetensi konsultan; terbatas pada tahap pra-produksi |
+| E02–E03 (`U003–U004`) | Memangkas opsi menjadi 1 solusi gratis lalu memisahkan akses Google Form staf agar tabel induk pemilik tetap privat | *"Oh iya kalau staf cukup isi lewat Form dan tabel utamanya terkunci di akun saya, jauh lebih aman... sampai ketemu di demo besok jam 14.00 WIB ya!"* | **Sangat Tinggi:** Customer merasa operasional dan keamanan datanya dilindungi | Menumbuhkan kepercayaan konsultatif; terbatas pada simulasi pra-demo |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian (`Episode E03 — Simulasi Demo Input Pesanan Hibrida & Keamanan Data Usaha`) |
+| Unsur | Bukti/uraian (`Episode E03: AI003 — U004 — AI004`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Saat menyiapkan sesi demo, muncul kekhawatiran lanjutan dari customer bahwa data daftar harga grosir/resep katering bisa diakses publik jika memakai sistem daring, serta kekhawatiran staf salah input saat melayani pembeli toko offline. |
-| Respons awal dibanding uji ulang | **Awal (`U002`):** Menawarkan rangkuman perbandingan berbagai platform. **Uji Ulang (`E03`):** Memusatkan demo pada 1 alur tertutup berbasis akun bisnis resmi pemilik (*private Google Sheets* + *Quick Replies* WA Business) dengan pembatasan hak akses staf (*editor* input order saja). |
-| Bukti simulasi input-output & respons target | **Uji 1 (FAQ Otomatis WA):** Pembeli chat *"Kak, harga paket nasi kotak ayam bakar minimal 30 box berapa?"* $\rightarrow$ Staf cukup mengetik pintasan `/nasikotak` di *Quick Replies* WA Business dan balasan daftar harga + format order terkirim dalam 3 detik. **Uji 2 (Input Hibrida Online-Offline):** Staf toko offline menginput pesanan walk-in ke Google Form $\rightarrow$ Data langsung muncul di baris yang sama pada Google Sheets dengan pesanan dari WA tanpa bentrok. **Respons Customer 1 & Staf:** *"Ternyata sesimpel ketik pintasan dan isi form aja ya Mas, staf saya langsung paham dalam 10 menit dan data dapur tetap aman di akun saya."* |
-| Revisi rencana/dukungan | Menambahkan pembagian hak akses akun (*owner* vs. *staff input*) dan lembar pintasan *Quick Replies* tercetak di meja kasir sebagai standar implementasi UMKM katering. |
-| Transfer dan keterbatasan | **Transfer:** Sangat efektif untuk UMKM katering, toko kue, dan ritel hibrida dengan 1–3 staf. **Keterbatasan:** Untuk volume ratusan pesanan per jam atau manajemen stok bahan baku otomatis, diperlukan migrasi bertahap ke sistem POS/ERP khusus. |
+| Kendala baru atau peristiwa sejenis | Setelah menyepakati jadwal demo (`AI003`), customer memunculkan kekhawatiran baru terkait kebocoran data harga grosir/resep jika memakai sistem daring serta risiko staf salah menghapus rumus saat toko offline ramai. |
+| Respons awal dibanding uji ulang | **Awal (`U002`):** Menawarkan rangkuman perbandingan berbagai platform. **Uji Ulang (`U004–AI004`):** Memusatkan solusi pada arsitektur akses tertutup (*private Google Sheets* milik pemilik + input staf lewat Google Form) sehingga staf tidak menyentuh tabel induk. |
+| Bukti simulasi input-output & respons target | Tercatat langsung pada transkrip Bagian C (`AI003` $\rightarrow$ `U004` $\rightarrow$ `AI004`): customer mengonfirmasi kelegaan atas pemisahan akses Form vs. Sheets dan menyiapkan 5 daftar menu untuk demo pukul 14.00 WIB. |
+| Revisi rencana/dukungan | Menjadikan pemisahan antarmuka input staf (Form) dan tabel induk terkunci (Sheets) sebagai standar wajib setiap kali merekomendasikan solusi pencatatan UMKM. |
+| Transfer dan keterbatasan | **Transfer:** Sangat efektif untuk UMKM katering, toko kue, dan ritel hibrida dengan 1–3 staf. **Keterbatasan:** Untuk volume ratusan transaksi per jam atau pemotongan stok bahan baku otomatis, diperlukan migrasi bertahap ke sistem POS/ERP khusus. |
 
 ## Penilaian enam dimensi
 
@@ -129,25 +142,25 @@ Kita agendakan **sesi demo singkat 20 menit besok pukul 14.00 WIB** bersama Ibu 
 |---|---|---|---|
 | Tujuan dan konteks | 4 | B) Kasus & `U001–U003` | Tujuan *discovery* kebutuhan katering, penyederhanaan solusi TI/AI, dan penguncian jadwal demo tercapai presisi. |
 | Persepsi dan validasi profil/status | 4 | D) Evaluasi & `AI002` | Mampu menangkap karakteristik customer dan staf yang membutuhkan 1 solusi sederhana tanpa istilah teknis rumit. |
-| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` $\rightarrow$ `U003` | Urutan komunikasi runtut: pembukaan $\rightarrow$ pertanyaan *discovery* alur bisnis $\rightarrow$ rekomendasi tunggal & jadwal demo. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `U003` | Penjelasan terstruktur per poin masalah, bebas tautan dummy, dan langsung menjawab kebutuhan praktis 2 staf. |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi `E01–E03` | Mengevaluasi keberatan customer terhadap daftar banyak platform (`AI002`), lalu beradaptasi dengan 1 paket gratis (`U003`) dan pembatasan hak akses akun (`E03`). |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Merumuskan pelajaran konkret bahwa bagi UMKM non-teknis, 1 solusi siap pakai jauh lebih efektif daripada banyak pilihan. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` $\rightarrow$ `U003` $\rightarrow$ `U004` | Urutan komunikasi runtut: pembukaan $\rightarrow$ *discovery* $\rightarrow$ rekomendasi tunggal $\rightarrow$ mitigasi keamanan akses. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002`, `U003`, `U004` | Penjelasan terstruktur per poin masalah, bebas tautan dummy, dan langsung menjawab kebutuhan praktis 2 staf. |
+| Evaluasi dan adaptasi | 4 | C) `AI003–AI004` & D) `E01–E03` | Mengevaluasi keberatan terhadap daftar banyak platform (`AI002`) serta kekhawatiran privasi/salah input staf (`AI003`), lalu mengadaptasi arsitektur akses (`U004`). |
+| Refleksi dan lesson learned | 4 | D) Refleksi | Merumuskan pelajaran konkret bahwa bagi UMKM non-teknis, 1 solusi siap pakai dengan pembatasan akses jauh lebih efektif daripada banyak pilihan. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
 ## Refleksi dan lesson learned mahasiswa
 
 - **Dugaan yang dikoreksi:** Menyediakan banyak opsi perbandingan platform tidak selalu membantu customer; bagi customer dan staf yang merasa *gaptek*, terlalu banyak pilihan justru menambah beban kognitif.
-- **Stimulus efektif/tidak efektif:** Pertanyaan *discovery* mengenai alur transaksi online-offline dan pemberian 1 rekomendasi tunggal sangat efektif; menyodorkan daftar banyak platform tanpa kurasi kurang efektif.
-- **Pertumbuhan PASK/ASK diri:** Belajar menjadi konsultan TI yang tidak hanya menguasai sisi teknis, tetapi mampu mengurasi solusi paling proporsional dengan kapasitas SDM klien.
-- **Relasi:** Kesediaan mendengarkan detail operasional katering customer dan melibatkan stafnya dalam demo membina kepercayaan profesional yang kuat.
-- **Pelajaran untuk situasi berikutnya:** Selalu berikan 1 rekomendasi terbaik yang paling sederhana beserta rencana pembagian akses akun sebelum menyarankan sistem yang lebih kompleks.
+- **Stimulus efektif/tidak efektif:** Pertanyaan *discovery* mengenai alur transaksi online-offline, pemberian 1 rekomendasi tunggal, serta pemisahan akses Form staf vs. Sheets pemilik sangat efektif; menyodorkan daftar banyak platform tanpa kurasi kurang efektif.
+- **Pertumbuhan PASK/ASK diri:** Belajar mengurasi solusi TI yang proporsional sekaligus memikirkan aspek keamanan data dan pencegahan *human error* bagi staf non-teknis.
+- **Relasi:** Kesediaan mendengarkan detail operasional katering customer dan kekhawatiran keamanan datanya membina kepercayaan profesional yang kuat.
+- **Pelajaran untuk situasi berikutnya:** Selalu sertakan pembagian hak akses akun (*owner* vs. *staff input*) dalam setiap rekomendasi sistem pencatatan berbasis *cloud* untuk UMKM.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Peragaan demo 20 menit WA Business & Google Form/Sheets bersama customer dan 2 staf | Ahmad Ibrahim Alhakim & Customer 1 | H+1 Konsultasi (14.00 WIB) | Laptop, akun WA Business, Google Form/Sheets, & 5 menu katering | Staf mampu membalas FAQ via *Quick Replies* dan mencatat order hibrida tanpa tercecer | **Terjadwal (`U003`) & Teruji pada Simulasi `E03`** |
+| Peragaan demo 20 menit WA Business & Google Form/Sheets privat bersama customer dan 2 staf | Ahmad Ibrahim Alhakim & Customer 1 | H+1 Konsultasi (14.00 WIB) | Laptop, akun WA Business, Google Form/Sheets privat, & 5 menu katering | Staf mampu membalas FAQ via *Quick Replies* dan mencatat order hibrida lewat Form tanpa menyentuh rumus induk | **Terjadwal (`U003`) & Terkonfirmasi (`AI004`)** |
 
 **Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 3a Lengkap.
