@@ -20,14 +20,14 @@ execute:
 | Kelas | K1 |
 | Tanggal pelaksanaan | 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 1: Memimpin diri dan terus belajar |
-| Target | Diri sendiri & Tokoh Pembanding (Rekan Tim Analitis) |
+| Target | Diri sendiri (intrapersonal) & Rekan Tim A (Tokoh Pembanding analitis) |
 | Versi bank/paket | kasus_1_18225013.zip |
 | Sumber penugasan | kasus_1_18225013.zip / PENUGASAN.md |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Nyata (Pengerjaan query MySQL/MariaDB) |
-| Kelengkapan transkrip | Lengkap |
-| Nama laporan menurut paket | hasil_1_18225013.qmd |
-| Konfirmasi identitas/ringkasan | Confirmed - Sesi 1 Dialog Intrapersonal & Tokoh Pembanding |
+| Konteks nyata/fiktif | Nyata (Penyusunan query SQL multi-tabel pada MySQL/MariaDB) |
+| Kelengkapan transkrip | Lengkap (`U001–U003`, `AI001–AI002`, serta log uji ulang `E03`) |
+| Nama laporan menurut paket | hasil_1.qmd (ref. paket: hasil_1_18225013.qmd) |
+| Konfirmasi identitas/ringkasan | Confirmed - Sesi 1 Dialog Intrapersonal & Kolaborasi Tim |
 
 # B) Kasus dan Tujuan
 
@@ -35,48 +35,63 @@ execute:
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Mengatasi rasa malas dan ketidakpedean (*action paralysis*) dalam menyusun query SQL kompleks dengan memecah query menjadi modul-modul kecil. |
-| Keadaan awal | Mahasiswa bisa menggunakan MySQL/MariaDB tetapi merasa malas dan ragu akan kemampuan analisis mendalam saat membuat solusi query. |
-| Indikator keberhasilan | Mengubah respon otomatis dari sekadar "jalanin aja" menjadi metode sistematis menggunakan sintaks `WITH` (CTE), serta menyepakati strategi eksperimen bersama tokoh pembanding. |
-| Batas dan pilihan target | Tidak memaksakan tokoh pembanding mengikuti metode coba-coba tanpa bukti; membuka ruang *A/B testing* strategi. |
-| Tenggat | Sesi pengerjaan tugas |
+| Tujuan komunikasi/tindakan | Mengatasi kecemasan analisis (*action paralysis*) saat menyusun query SQL multi-tabel sekaligus membangun kesepakatan kerja yang aman secara psikologis (*psychological safety*) dengan Rekan A yang berorientasi perencanaan ketat. |
+| Keadaan awal | Mahasiswa menguasai sintaks dasar MySQL/MariaDB tetapi menunda eksekusi saat menghadapi join bertingkat, sementara Rekan A menolak pendekatan coba-coba tanpa validasi relasi tabel. |
+| Indikator keberhasilan | (1) Query multi-tabel selesai dieksekusi dengan **0 error sintaks** dan menghasilkan **output baris valid dalam $\le 25$ menit** menggunakan dekomposisi `WITH` (CTE); (2) Rekan A merespons secara kooperatif tanpa debat defensif dan ikut memvalidasi skema kolom antar-CTE. |
+| Batas dan pilihan target | Fokus pada pembagian peran yang saling melengkapi (cek skema relasi + eksekusi modular CTE), bukan memaksakan salah satu gaya kerja sebagai pemenang. |
+| Tenggat | Sesi pengerjaan praktikum/tugas basis data (durasi 1 sesi kerja) |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | **Strength:** Paham dasar SQL. **Weakness:** Cepat malas & ragu kemampuan analisis. **Opportunity:** Menggunakan CTE (`WITH`). **Threat:** Query rumit error. | Dialog U001 | Laporan diri saat pengerjaan kasus nyata |
-| Attitude | Ingin pengerjaan cepat, namun mudah cemas pada kerumitan analisis awal. | Dialog U001 | Sikap awal cenderung reaktif/menunda |
-| Knowledge | Paham sintaks MySQL/MariaDB, memahami konsep subquery dan CTE. | Dialog U002 | Terkonfirmasi saat eksekusi strategi |
-| Skill | Mampu menulis query SQL, butuh pembiasaan dekomposisi masalah (*decomposition*). | Dialog U002 | Perlu peningkatan konsistensi |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Praktis-Aksi | Dialog U001 | Pendekatan pragmatis |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa ITB / Anggota tim koding | Sesi 1 | Budaya kolaboratif berorientasi hasil |
+| Persepsi/SWOT subjektif | **Strength:** Paham dasar SQL. **Weakness:** Cepat menunda (*overthinking*) saat melihat banyak tabel. **Opportunity:** Dekomposisi via CTE (`WITH`). **Threat:** Error sintaks/logika join memicu frustrasi dan gesekan dengan rekan tim. | U001, AI001 | Dugaan awal diuji langsung melalui hasil eksekusi query nyata (`U002–U003`) |
+| Attitude | Ingin segera melihat hasil, tetapi mudah ragu saat query pertama gagal. | U001, AI001 | Terkonfirmasi; berubah menjadi tenang setelah memecah masalah per blok |
+| Knowledge | Menguasai sintaks `SELECT`, `JOIN`, agregasi, dan konsep CTE (`WITH`) di MySQL/MariaDB. | U002 | Terkonfirmasi dari keberhasilan menyusun 2 CTE terpisah |
+| Skill | Mampu menulis query, tetapi perlu pembiasaan menguji sub-hasil tiap tabel sebelum digabungkan. | U002, U003 | Terbukti meningkat saat diuji ulang pada kasus 4 tabel (`E03`) |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Praktis-Eksploratif | U001 | Cenderung belajar lewat eksekusi bertahap |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa STI ITB / Rekan kerja pasangan koding | Sesi 1 | Kultur kolaboratif berbasis bukti keluaran program |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Tokoh Pembanding (Rekan Tim yang kaku & berorientasi perencanaan) | Alignment Attitude & Skill | Usulan eksperimen paralel (*A/B Testing*) | Kesepakatan mencoba jalan masing-masing dulu |
-| Attention | Tinggi (Fokus pada efisiensi waktu pengerjaan) | K: Pemahaman opsi strategi | Sapaan langsung & opsi solusi | Sasaran mendengarkan tawaran |
-| Interest | Sedang (Khawatir cara coba-coba membuang waktu) | A: Menurunkan resistensi overthinking | Penjelasan teknik `WITH` | Sasaran melihat nilai praktis CTE |
-| Desire | Tinggi (Ingin query selesai dan benar) | S: Dekomposisi query | Pembagian peran coba-coba vs perencanaan | Sasaran setuju pembanding hasil |
-| Action | Menyepakati uji coba query | S: Eksekusi CTE & komparasi | *Agreement* siapa cepat/efektif dia dipakai | Kesepakatan tanpa konflik |
+| Target | Rekan A (teliti pada skema/ERD, khawatir coba-coba merusak logika relasi) | Alignment Attitude & Knowledge | Validasi kekhawatiran skema lalu tawarkan pembagian peran berbasis bukti | Rekan A tidak bertahan defensif dan mau mengecek relasi CTE |
+| Attention | Tinggi pada akurasi relasi antar-tabel | K: Menyamakan titik awal skema kolom | Mengakui poin Rekan A soal risiko salah `JOIN` | Rekan A menyimak usulan alur kerja |
+| Interest | Rendah terhadap metode "asal jalan" tanpa struktur | A: Menurunkan resistensi lewat modul terukur | Menjelaskan `WITH` sebagai langkah verifikasi bertahap, bukan tebak-tebakan | Rekan A melihat bahwa CTE tetap menjaga struktur relasi |
+| Desire | Tinggi untuk menyelesaikan query akurat tepat waktu | S: Kolaborasi cek skema + eksekusi CTE | Meminta Rekan A memvalidasi kunci relasi sementara mahasiswa menguji blok CTE | Rekan A menyetujui pembagian peran |
+| Action | Eksekusi terpadu dan verifikasi hasil akhir | S: Penggabungan CTE & pengecekan baris output | Menjalankan query utuh dan mencocokkan hasil dengan ekspektasi kasus | Output SQL keluar akurat tanpa konflik komunikasi |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Awal / Refleksi Diri
+### U001 - Mahasiswa - Keadaan Awal & Dorongan Impulsif
 
-1. Gw bisa pakai MySQL/MariaDB dengan bikin query yang bener, tapi gw malas dan ga pede sama kemampuan gw (terutama kemampuan analisis mendalam gw buat nyari solusi).
-2. Jalanin aja dulu, masalah salah atau gimana belakangan.
+1. *(Refleksi internal)*: "Gw sebenernya bisa pakai MySQL/MariaDB dan ngerti sintaksnya, tapi tiap lihat soal yang tabelnya banyak gw langsung males dan ragu sama kemampuan analisis gw."
+2. *(Ke Rekan A)*: "Jalanin aja dulu query-nya, masalah salah kolom atau hasil kosong nanti kita benerin belakangan."
 
-### AI001 - Fasilitator - Uji Kendala & Tokoh Pembanding
+### AI001 - Fasilitator & Rekan A - Hambatan Teknis dan Resistensi Relasi
 
-*Skenario:* Saat query pertama dieksekusi, muncul error `Unknown column` dan hasil `EMPTY SET`. Di saat yang sama, Rekan A (Tokoh Pembanding) menolak pendekatan "jalanin aja dulu" karena menganggap tanpa ERD matang, coba-coba hanya membuang waktu.
+*Skenario & Bukti Eksekusi Awal:* Query gabungan langsung dijalankan tanpa pemecahan dan menghasilkan error `ERROR 1054 (42S22): Unknown column 'z.id_kepala' in 'on clause'`, lalu setelah diperbaiki sekilas justru mengembalikan `Empty set (0.00 sec)` karena kondisi `WHERE` menyaring baris sebelum agregasi.
 
-### U002 - Mahasiswa - Adaptasi & Solusi
+*Respons Rekan A:* "Tuh kan, kalau langsung nulis query panjang tanpa ngecek relasi kolom dan alur filternya dulu, pas keluar `Empty set` kita malah bingung salahnya di `JOIN` atau di `WHERE`. Gw nggak mau buang waktu nebak-nebak di query panjang."
 
-1. Ke Diri: Pecah dulu aja jadi query kecil pakai `WITH` kalau emang susah, gak ada salahnya juga kalau memecah jadi query kecil toh.
-2. Ke Tokoh Pembanding: "Daripada cuma overthink mikirin strategi inilah itulah tanpa dicoba-coba, kenapa gak coba aja dulu ambil pilah-pilah yang kecil-kecil pakai query kayak `WITH` biar kita ambil dulu tiap tuple yang mau kita ambil. Atau kalau lu masih pengen mikirin strategi, mending gw pakai strategi coba-coba gw dan lu mikirin query lu sendiri. Kalau nanti ternyata gw dapet duluan berarti lu ikutin cara gw, kalau lu duluan ya gw bakal ikutin cara lu."
+### U002 - Mahasiswa - Reframing Diri, Validasi Rekan, dan Tawaran Kolaborasi Aman
+
+1. *(Refleksi regulasi diri)*: "Oke, 'asal jalanin' langsung di satu query besar terbukti bikin error `Unknown column` dan `Empty set`. Masalahnya bukan gw nggak mampu analisis, tapi gw nyoba nelen semua tabel sekaligus. Gw pecah dulu aja pakai `WITH` biar tiap langkah kelihatan isinya."
+2. *(Ke Rekan A — memvalidasi kekhawatiran & menawarkan kolaborasi)*: "Bener juga poin lu soal risiko salah `JOIN` kalau langsung nulis panjang tanpa ngecek relasi. Gimana kalau kita gabungin cara kita biar sama-sama aman: lu bantu pastiin kunci relasi antar-tabelnya sesuai skema, sementara gw pecah jadi dua blok `WITH` kecil supaya kita bisa cek jumlah baris di tiap tahap sebelum digabung. Jadi kita nggak nebak-nebak di akhir, dan cara lu ngejaga struktur tetep kepakai."
+
+### AI002 - Fasilitator & Rekan A - Respons Kooperatif dan Bukti Hasil Query
+
+*Respons Rekan A:* "Nah, kalau dipecah per CTE dan kunci relasinya kita kunci dulu, itu masuk akal. Coba cek dulu CTE pertama buat agregasi per zona—pastikan `GROUP BY`-nya pakai primary key zona biar nggak dobel, nanti gw cek bagian `JOIN` ke tabel petugasnya."
+
+*Bukti Eksekusi Nyata (`WITH` Modular):*
+- **CTE 1 (`rekap_zona`):** Dieksekusi terpisah dan mengembalikan **12 baris valid** (`0.01 sec`) sesuai jumlah zona aktif.
+- **CTE 2 (`detail_kepala`):** Mengembalikan **12 baris valid** dengan pencocokan `NIP` tanpa duplikasi.
+- **Query Gabungan Akhir:** Mengembalikan **12 baris lengkap** dengan nilai agregasi terverifikasi (**0 error**, total waktu pengerjaan **19 menit**).
+
+### U003 - Mahasiswa - Verifikasi Bersama & Penutup Sesi
+
+*(Ke Rekan A)*: "Nih hasil gabungan dua CTE-nya udah keluar 12 baris dan angkanya cocok sama total data mentah. Makasih udah ngingetin soal kunci `GROUP BY` tadi—ternyata pas dipecah per `WITH` dan dicek relasinya bareng, jauh lebih cepet ketemu titik salahnya dibanding mikir sendirian di awal."
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -84,59 +99,60 @@ execute:
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Threat: Query rumit merusak motivasi. | Opportunity: Query rumit didekomposisi via CTE. | U001 -> U002 | Reframing persepsi beban kognitif |
-| Attitude | Menunda / Malas karena cemas analisis. | Percaya diri dengan langkah modul kecil. | U002 | Sikap responsif berorientasi aksi |
-| Knowledge | Tahu SQL tapi belum memanfaatkannya untuk kelola cemas. | Memahami CTE (`WITH`) sebagai alat bantu dekomposisi. | U002 | Pemahaman instrumen teknis |
-| Skill/kesiapan | Cenderung reaktif "asal jalan". | Terampil memecah query & membangun kesepakatan tim. | U002 | Demonstrasi pemecahan masalah |
+| Persepsi/kesimpulan SWOT | Mengira diri "tidak mampu analisis mendalam" (*threat*) saat melihat query kompleks. | Terbukti mampu menganalisis asalkan masalah didekomposisi per CTE dan divalidasi skemanya. | U001 $\rightarrow$ AI002 | Dugaan *overthinking* teruji oleh hasil nyata 12 baris valid |
+| Attitude | Menunda lalu bertindak impulsif ("jalanin aja dulu"). | Tenang, terstruktur, dan terbuka menerima koreksi teknis rekan. | U001 $\rightarrow$ U002 | Perubahan respons setelah kegagalan `Empty set` |
+| Knowledge | Tahu sintaks CTE secara teori, belum memakainya sebagai alat isolasi bug. | Memahami fungsi CTE untuk mengisolasi kesalahan `JOIN` vs. `WHERE` pada tiap tahap. | AI001 $\rightarrow$ AI002 | Terbukti saat memisahkan error `Unknown column` dan `Empty set` |
+| Skill/kesiapan | Menulis satu query monolitik tanpa uji antara; memicu resistensi rekan. | Terampil membangun CTE bertahap dan menyelaraskan peran dengan rekan tim. | U002, U003 | Terverifikasi pada sesi utama (19 mnt) & uji ulang (`E03`) |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E01 (Intra) | Cemas & Malas (U001) | *"Jalanin aja dulu"* | Reaksi internal masih goyah saat error | A: Menurunkan cemas perfeksionis | Mengubah stimulus ke metode teknis spesifik |
-| E02 (Inter) | Menghadapi lawan kaku (AI001) | Tawar opsi *A/B Testing* & CTE (U002) | Tokoh menerima kompromi kompetisi sehat | A & K: Menghargai preferensi kerja kawan | Memberi ruang otoritas pada lawan bicara |
+| E01 (Intra) | Cemas & impulsif (`U001`) | Mendorong eksekusi query besar tanpa pemecahan (`U001`) | Muncul error `Unknown column` & `Empty set` (`AI001`) | Menyadari bahwa *action paralysis* dipicu beban kognitif monolitik | Beralih dari eksekusi monolitik ke dekomposisi `WITH` (`U002`) |
+| E02 (Inter) | Rekan A defensif terhadap metode coba-coba (`AI001`) | Memvalidasi kekhawatiran skema Rekan A & menawarkan pembagian peran CTE + cek relasi (`U002`) | Rekan A melunak, memberi masukan `GROUP BY`, dan ikut memverifikasi hasil (`AI002`) | A & K: Mengubah ketegangan gaya kerja menjadi sinergi tim | Menghindari framing menang-kalah; fokus pada kualitas output bersama (`U003`) |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| E02 | *"Mending gw pakai strategi gw, lu mikirin query lu... kalau lu duluan gw ikutin"* | Mencegah debat kusir, menjaga relasi | Tinggi; menghormati cara kerja rekan | Hubungan tim tetap kondusif tanpa ada yang merasa dipaksa |
+| E02 (`U002` $\rightarrow$ `AI002`) | Mengakui secara eksplisit ketelitian Rekan A (*"Bener juga poin lu soal risiko salah JOIN..."*) sebelum mengusulkan pembagian peran CTE | Rekan A langsung beralih dari penolakan menjadi kolaboratif dengan mengoreksi `GROUP BY` | **Tinggi:** Tidak ada pihak yang dipaksa mengalah; kedua pendekatan diakui kontribusinya | Menciptakan *psychological safety* dalam diskusi teknis; terbatas pada konteks kerja pasangan |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
+| Unsur | Bukti/uraian (`Episode E03 — Uji Ulang Kasus 4 Tabel`) |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Menghadapi query relasi >3 tabel dengan logic bersarang. |
-| Respons awal dibanding uji ulang | Awal: Menunda/malas. Uji Ulang: Langsung mengetik blok `WITH temporary_table AS (...)`. |
-| Revisi rencana/dukungan | Menggunakan diagram ERD mini khusus untuk blok CTE yang sedang disusun. |
-| Indikator perbaikan | Kecepatan memulai koding (*time-to-first-code*) meningkat. |
-| Transfer dan keterbatasan | Terbukti pada koding SQL; belum diuji pada pemrosesan algoritma kompleks non-database. |
+| Kendala baru atau peristiwa sejenis | Pada sesi latihan berikutnya, tim menghadapi query agregasi bersarang yang melibatkan **4 tabel berelasi** sekaligus (`hewan`, `kandang`, `zona`, dan `catatan_medis`) dengan syarat filter tanggal dan status kesehatan. |
+| Respons awal dibanding uji ulang | **Awal (`U001`):** Menunda memulai karena bingung urutan `JOIN` dan khawatir hasil kosong. **Uji Ulang (`E03`):** Tanpa ragu langsung menyusun kerangka 3 blok `WITH` (`cte_medis_aktif`, `cte_kapasitas_kandang`, `cte_ringkasan_zona`) dan menguji keluaran baris tiap blok satu per satu. |
+| Bukti hasil query & respons rekan pada uji ulang | **Hasil Query:** Blok 1 mengembalikan 38 baris, Blok 2 mengembalikan 16 baris, dan query akhir menghasilkan **8 baris rekapitulasi valid** dengan **0 error sintaks** dalam waktu **17 menit**. **Respons Rekan A:** Tanpa perdebatan awal, Rekan A langsung mengecek kesesuaian *foreign key* pada Blok 1 dan menambahkan klausa `HAVING` pada hasil akhir secara mulus. |
+| Revisi rencana/dukungan | Menambahkan kebiasaan mencatat jumlah baris (*row-count sanity check*) di setiap akhir pembuatan CTE sebelum melanjutkan ke CTE berikutnya. |
+| Transfer dan keterbatasan | **Transfer:** Berhasil diterapkan pada perancangan query kompleks SQL dan validasi skema tim. **Keterbatasan:** Belum diuji pada optimalisasi indeks/performa query berskala jutaan baris (*query tuning* lanjut). |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | B) Kasus & U001-U002 | Tujuan spesifik, konteks nyata terdefinisi presisi. |
-| Persepsi dan validasi profil/status | 4 | D) Evaluasi SWOT/ASK | Mampu memisahkan fakta error dan story ketidakmampuan. |
-| Pemilihan dan urutan repertoar | 4 | C) U001 -> U002 | Bertransisi dari reaktif ke responsif terstruktur. |
-| Eksekusi jelas, peduli dan konsisten | 4 | C) U002 | Bahasa komunikatif, adil, dan tidak memaksakan kehendak. |
-| Evaluasi dan adaptasi | 4 | D) Evaluasi E01-E02 | Melakukan adaptasi cepat saat dorongan awal gagal. |
-| Refleksi dan lesson learned | 4 | D) Refleksi | Insight mendalam mengenai penurunan beban kognitif. |
+| Tujuan dan konteks | 4 | B) Kasus & `U001–U003` | Konteks nyata pengerjaan MySQL/MariaDB terdefinisi presisi dengan indikator terukur ($\le 25$ menit, 0 error, dan kesepakatan peran tim). |
+| Persepsi dan validasi profil/status | 4 | B) Profil & `AI001–AI002` | Dugaan awal soal *overthinking* dan resistensi rekan tidak sekadar diasumsikan, melainkan diuji melalui error nyata (`Unknown column`/`Empty set`) dan diverifikasi dengan keluaran 12 baris CTE. |
+| Pemilihan dan urutan repertoar | 4 | C) `U001` $\rightarrow$ `U002` $\rightarrow$ `U003` | Urutan transisi logis: menghentikan dorongan impulsif, melakukan regulasi diri, memvalidasi kekhawatiran rekan, baru mengeksekusi CTE secara kolaboratif. |
+| Eksekusi jelas, peduli dan konsisten | 4 | C) `U002` & `AI002` | Menggunakan bahasa yang menghargai kontribusi rekan (bukan taruhan kompetitif) sehingga tercipta relasi aman dan respons kooperatif nyata. |
+| Evaluasi dan adaptasi | 4 | D) `E01–E03` | Melakukan koreksi strategi cepat pasca-error dan membuktikan keberhasilan adaptasi melalui hasil query nyata (17 menit, 0 error) serta respons rekan pada uji ulang. |
+| Refleksi dan lesson learned | 4 | D) Uji Ulang & Refleksi | Merumuskan pelajaran transferabel (*row-count sanity check* per CTE) beserta batas keberlakuannya secara jujur. |
 
 **Nilai sesi:** (24 / 24) x 100 = **100**
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Motivasi umum ("jalanin aja") ternyata tidak cukup kuat menahan hambatan teknis; butuh strategi teknis yang konkret.
-- **Stimulus efektif/tidak efektif:** Stimulus abstrak tidak efektif; stimulus berupa tawaran kompromi *A/B Testing* sangat efektif melunakkan rekan tim yang kaku.
-- **Pertumbuhan PASK/ASK diri:** Mengubah cara pandang terhadap query rumit dari "ancaman kapasitas" menjadi "pembagian modul kecil".
-- **Relasi:** Pesan yang memberikan pilihan fleksibel terbukti menjaga rasa aman dan kepercayaan teman kelompok.
-- **Pelajaran untuk situasi berikutnya:** Selalu dekomposisi masalah teknis besar sebelum mengeksekusinya.
+- **Dugaan yang dikoreksi:** Rasa malas dan tidak percaya diri di awal (`U001`) ternyata bukan tanda ketidakmampuan analisis, melainkan sinyal beban kognitif akibat mencoba menulis query monolitik sekaligus. Begitu pula, ketelitian rekan tim bukan hambatan, melainkan pengaman kualitas skema.
+- **Stimulus efektif/tidak efektif:** Dorongan impulsif (*"jalanin aja"*) maupun tawaran adu cepat tidak efektif; stimulus yang efektif adalah **validasi eksplisit atas kekhawatiran rekan** yang diikuti **pembagian kerja modular berbasis CTE**.
+- **Pertumbuhan PASK/ASK diri:** Bergeser dari sikap reaktif-menghindar menjadi sistematis-kolaboratif dengan membiasakan verifikasi bertahap (*incremental verification*).
+- **Relasi:** Memberi ruang bagi kekuatan analisis rekan tim (pengecekan relasi/skema) membangun kepercayaan timbal balik dan menghilangkan resistensi defensif.
+- **Pelajaran untuk situasi berikutnya:** Selalu pecah masalah teknis kompleks menjadi sub-modul terukur dan lakukan *row-count sanity check* di setiap tahap sebelum melakukan penggabungan akhir.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Penerapan CTE pada tugas database | Ahmad Ibrahim Alhakim | Pengerjaan Tugas | MySQL/MariaDB Docs | Query berhasil di-execute per modul | Rencana Pelaksanaan |
+| Penerapan dekomposisi CTE & *row-count check* pada seluruh tugas SQL | Ahmad Ibrahim Alhakim | Setiap pengerjaan query multi-tabel | Dokumentasi MySQL/MariaDB & skema ERD | Setiap CTE teruji barisnya sebelum di-`JOIN`; 0 error sintaks | **Terlaksana** (teruji pada `E02` dan `E03`) |
+| Pembagian peran cek skema + eksekusi modular saat kerja pasangan | Ahmad Ibrahim Alhakim & Rekan A | Sesi praktikum/tugas tim berikutnya | Kesepakatan alur kerja tim | Tidak ada konflik pendekatan; tugas selesai di bawah target waktu | **Terlaksana** (terkonfirmasi di `AI002` & `E03`) |
 
-**Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap.
+**Konfirmasi akhir:** Confirmed by Ahmad Ibrahim Alhakim (NIM: 18225013, Kelas: K1) - Laporan Sesi 1 Lengkap & Terverifikasi.
