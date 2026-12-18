@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0feaf79cbd63e6c35ceae3a32d95930e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -278,23 +278,30 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
+  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#persons-characters-objective-dan-state" id="toc-persons-characters-objective-dan-state" class="nav-link" data-scroll-target="#persons-characters-objective-dan-state">Persons, characters, objective, dan state</a>
   <ul class="collapse">
   <li><a href="#konteks-komunikasi-bermediasi-ai-ai-mediated-communication" id="toc-konteks-komunikasi-bermediasi-ai-ai-mediated-communication" class="nav-link" data-scroll-target="#konteks-komunikasi-bermediasi-ai-ai-mediated-communication">Konteks komunikasi bermediasi AI (<em>AI-Mediated Communication</em>)</a></li>
   <li><a href="#pemetaan-persons-characters-objective-dan-state" id="toc-pemetaan-persons-characters-objective-dan-state" class="nav-link" data-scroll-target="#pemetaan-persons-characters-objective-dan-state">Pemetaan <em>persons</em>, <em>characters</em>, <em>objective</em>, dan <em>state</em></a></li>
   </ul></li>
-  <li><a href="#ai-role-promptoutput-serta-human-revision" id="toc-ai-role-promptoutput-serta-human-revision" class="nav-link" data-scroll-target="#ai-role-promptoutput-serta-human-revision">AI role, prompt/output, serta human revision</a>
+  <li><a href="#pemilihan-peran-ai-dan-zona-risiko-traffic-light-boundary" id="toc-pemilihan-peran-ai-dan-zona-risiko-traffic-light-boundary" class="nav-link" data-scroll-target="#pemilihan-peran-ai-dan-zona-risiko-traffic-light-boundary">Pemilihan peran AI dan zona risiko (<em>Traffic-Light Boundary</em>)</a></li>
+  <li><a href="#prompt-output-dan-bukti-konkret-revisi-manusia-human-in-the-loop" id="toc-prompt-output-dan-bukti-konkret-revisi-manusia-human-in-the-loop" class="nav-link" data-scroll-target="#prompt-output-dan-bukti-konkret-revisi-manusia-human-in-the-loop">Prompt, output, dan bukti konkret revisi manusia (<em>Human-in-the-Loop</em>)</a>
   <ul class="collapse">
-  <li><a href="#peran-yang-dipilih-untuk-ai-dan-evolusi-prompting" id="toc-peran-yang-dipilih-untuk-ai-dan-evolusi-prompting" class="nav-link" data-scroll-target="#peran-yang-dipilih-untuk-ai-dan-evolusi-prompting">Peran yang dipilih untuk AI dan evolusi <em>prompting</em></a></li>
+  <li><a href="#evolusi-prompting-dari-instruksi-implisit-ke-instruksi-berbatas" id="toc-evolusi-prompting-dari-instruksi-implisit-ke-instruksi-berbatas" class="nav-link" data-scroll-target="#evolusi-prompting-dari-instruksi-implisit-ke-instruksi-berbatas">Evolusi <em>prompting</em> dari instruksi implisit ke instruksi berbatas</a></li>
+  <li><a href="#tabel-bukti-konkret-intervensi-dan-koreksi-manusia" id="toc-tabel-bukti-konkret-intervensi-dan-koreksi-manusia" class="nav-link" data-scroll-target="#tabel-bukti-konkret-intervensi-dan-koreksi-manusia">Tabel bukti konkret intervensi dan koreksi manusia</a></li>
   </ul></li>
   <li><a href="#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" id="toc-privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" class="nav-link" data-scroll-target="#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai">Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI</a>
   <ul class="collapse">
-  <li><a href="#tinjauan-privacy-authority-dan-risk" id="toc-tinjauan-privacy-authority-dan-risk" class="nav-link" data-scroll-target="#tinjauan-privacy-authority-dan-risk">Tinjauan <em>privacy</em>, <em>authority</em>, dan <em>risk</em></a></li>
-  <li><a href="#alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-boundary-setting" id="toc-alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-boundary-setting" class="nav-link" data-scroll-target="#alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-boundary-setting">Alasan sengaja tidak menggunakan lebih banyak AI (<em>boundary setting</em>)</a></li>
+  <li><a href="#tinjauan-risiko-privacy-authority-dan-risk" id="toc-tinjauan-risiko-privacy-authority-dan-risk" class="nav-link" data-scroll-target="#tinjauan-risiko-privacy-authority-dan-risk">Tinjauan risiko (<em>privacy</em>, <em>authority</em>, dan <em>risk</em>)</a></li>
+  <li><a href="#alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-stopping-boundary" id="toc-alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-stopping-boundary" class="nav-link" data-scroll-target="#alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-stopping-boundary">Alasan sengaja tidak menggunakan lebih banyak AI (<em>stopping boundary</em>)</a></li>
   </ul></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
+  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <ul class="collapse">
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -330,17 +337,27 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><strong>Nama:</strong> Ahmad Ibrahim Alhakim<br>
-<strong>NIM:</strong> 18225013</p>
+<strong>NIM:</strong> 18225013<br>
+<strong>Peran &amp; Konteks:</strong> Mahasiswa STI ITB &amp; Penyusun Portofolio KIPP (Minggu 06–14, Semester Ganjil 2026)</p>
 <section id="kompetensi-target" class="level2">
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
 <p>Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.</p>
+</section>
+<section id="evidence-wajib" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<ol type="1">
+<li><em>Persons</em>, <em>characters</em>, <em>objective</em>, dan <em>state</em>.</li>
+<li><em>AI role</em>, <em>prompt/output</em>, serta <em>human revision</em>.</li>
+<li><em>Privacy/authority/risk review</em> dan alasan tidak menggunakan lebih banyak AI.</li>
+</ol>
+<hr>
 </section>
 <section id="persons-characters-objective-dan-state" class="level2">
 <h2 class="anchored" data-anchor-id="persons-characters-objective-dan-state">Persons, characters, objective, dan state</h2>
 <section id="konteks-komunikasi-bermediasi-ai-ai-mediated-communication" class="level3">
 <h3 class="anchored" data-anchor-id="konteks-komunikasi-bermediasi-ai-ai-mediated-communication">Konteks komunikasi bermediasi AI (<em>AI-Mediated Communication</em>)</h3>
-<p>Dalam menyusun dan mengomunikasikan rangkaian portofolio mata kuliah <strong>KIPP (Minggu 06 hingga Minggu 14)</strong> kepada dosen penilai serta menata ulang refleksi komunikasi nyata di berbagai konteks (kepanitiaan <strong>DINAMIKA 2026</strong>, UKM <strong>KPA-ITB</strong>, kerja kelompok <strong>UAS KIPP</strong>, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (<strong>Large Language Model / LLM</strong>) sebagai mitra perancangan struktur dan refleksi analitis.</p>
-<p>Tantangan utamanya adalah memanfaatkan AI untuk mempercepat pemetaan kerangka TAIDA dan penyusunan dokumen Quarto tanpa membiarkan AI mengambil alih suara autentik saya, memalsukan bukti lapangan, atau membocorkan privasi pihak lain yang terlibat dalam percakapan nyata.</p>
+<p>Dalam menyusun dan menata ulang rangkaian portofolio mata kuliah <strong>KIPP (Minggu 06 hingga Minggu 14)</strong> dari pengalaman komunikasi lapangan nyata (negosiasi media <em>Tribun Jabar</em>, penyusunan pasal denda SOP <strong>DINAMIKA 2026</strong>, koordinasi repositori GitHub kelompok UAS KIPP, bentrok praktikum Basis Data vs penampilan <strong>KPA-ITB</strong>, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (<strong>Large Language Model / LLM</strong>) sebagai mitra refleksi dan penataan struktur dokumen Quarto.</p>
+<p>Tantangan komunikasi yang muncul adalah ketika saya memberikan konteks kejadian secara <strong>implisit</strong> kepada AI—LLM cenderung salah menangkap maksud atau mengisi celah detail yang tidak terucap dengan asumsi sendiri. Oleh karena itu, diperlukan desain batas peran AI yang ketat serta pemeriksaan manusia (<em>human-in-the-loop</em>) sebelum dokumen dipublikasikan.</p>
 </section>
 <section id="pemetaan-persons-characters-objective-dan-state" class="level3">
 <h3 class="anchored" data-anchor-id="pemetaan-persons-characters-objective-dan-state">Pemetaan <em>persons</em>, <em>characters</em>, <em>objective</em>, dan <em>state</em></h3>
@@ -354,45 +371,44 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Aktor / Entitas</th>
-<th>Peran &amp; karakter</th>
+<th>Character &amp; hubungan</th>
 <th>Objective (tujuan)</th>
-<th>State saat interaksi</th>
+<th>State awal → akhir</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Ahmad Ibrahim Alhakim (Penulis &amp; Pengambil Keputusan)</strong></td>
-<td>Mahasiswa Sistem Informasi (NIM 18225013) yang memiliki pengalaman lapangan nyata (negosiasi media <em>Tribun Jabar</em>, revisi SOP DINAMIKA 2026, koordinasi repo Kelompok 3 UAS KIPP, bentrok praktikum Basis Data vs KPA-ITB) tetapi membutuhkan struktur penulisan reflektif yang rapi dan konsisten dengan rubrik Quarto.</td>
-<td>Menghasilkan portofolio komunikasi yang akurat, jujur, terstruktur rapi, dan mencerminkan pengalaman pribadi secara autentik tanpa plagiarisme maupun fabrikasi bukti.</td>
-<td><strong>Action-oriented dengan kontrol ketat:</strong> Aktif memasok konteks kejadian nyata dan tangkapan layar asli, lalu meninjau setiap keluaran AI sebelum dipublikasikan.</td>
+<td>Mahasiswa STI (NIM 18225013) yang memiliki pengalaman lapangan nyata tetapi cenderung menyampaikan konteks awal secara ringkas/implisit saat berinteraksi dengan AI.</td>
+<td>Menghasilkan portofolio komunikasi yang jujur, akurat secara fakta, rapi dalam format Quarto, dan tetap mencerminkan suara pribadi tanpa fabrikasi bukti.</td>
+<td><strong>Implicit prompting → Critical human editor:</strong> Menyadari kecenderungan AI salah menangkap maksud implisit lalu memperketat konteks eksplisit dan audit akhir.</td>
 </tr>
 <tr class="even">
 <td><strong>Asisten LLM (AI Collaborator)</strong></td>
-<td>Sistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA, sintaksis Markdown/Quarto, dan pemetaan konsep komunikasi, namun tidak memiliki akses langsung terhadap fakta lapangan maupun konteks emosional hubungan antarmanusia.</td>
-<td>Membantu menstrukturkan narasi pengalaman pengguna ke dalam format portofolio akademik dan mengidentifikasi celah analisis berdasarkan rubrik.</td>
-<td><strong>Stateless &amp; memerlukan batasan (<em>guardrail</em>):</strong> Cenderung mengisi kekosongan detail dengan asumsi atau simulasi apabila tidak dibatasi secara eksplisit oleh pengguna.</td>
+<td>Sistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA dan sintaksis Quarto, namun tidak memiliki akses ke konteks emosional maupun fakta lapangan yang tidak dituliskan secara eksplisit.</td>
+<td>Membantu menstrukturkan refleksi pengalaman pengguna ke dalam format rubrik portofolio dan menandai bagian analisis yang masih kurang lengkap.</td>
+<td><strong>Stateless &amp; rentan asumsi:</strong> Mudah salah menafsirkan maksud implisit pengguna jika tidak diberi batasan eksplisit.</td>
 </tr>
 <tr class="odd">
 <td><strong>Dosen Penilai / Asesor KIPP</strong></td>
-<td>Penilai akademik yang mengevaluasi kedalaman analisis komunikasi, keaslian bukti (<em>empirical evidence</em>), transparansi penggunaan AI, serta kepatuhan terhadap etika privasi.</td>
-<td>Memastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan mampu menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir.</td>
-<td><strong>Evaluatif &amp; kritis:</strong> Memeriksa kesesuaian antara klaim analisis, artefak visual, dan deklarasi penggunaan AI pada tiap minggu.</td>
+<td>Penilai akademik yang menguji keaslian perilaku komunikasi mahasiswa, konsistensi bukti lapangan, kejujuran batas klaim, dan kepatuhan etika privasi.</td>
+<td>Memastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir.</td>
+<td><strong>Evaluatif &amp; kritis terhadap celah bukti:</strong> Menilai substansi perilaku manusia yang terverifikasi, bukan sekadar kelancaran teks buatan AI.</td>
 </tr>
 <tr class="even">
-<td><strong>Pihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia, Kating UKM)</strong></td>
-<td>Pihak-pihak nyata yang muncul dalam tangkapan layar koordinasi (seperti anggota Kelompok 3 UAS KIPP, panitia DINAMIKA 2026, dan <em>Music Director</em> KPA-ITB).</td>
-<td>Menjalankan koordinasi tugas/kegiatan sehari-hari secara wajar tanpa informasi pribadi mereka (seperti nomor telepon) terekspos di repositori publik.</td>
-<td><strong>Tidak terlibat langsung dalam proses <em>prompting</em>:</strong> Hak privasi dan representasi mereka wajib dilindungi oleh penulis manusia.</td>
+<td><strong>Pihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia DINAMIKA, Kating KPA-ITB)</strong></td>
+<td>Rekan kolaborasi nyata dalam tangkapan layar WhatsApp dan rapat Zoom (seperti Afifah, Gibeee, Teh Alya, Rafta, serta anggota kelompok UAS KIPP).</td>
+<td>Menjalankan koordinasi kegiatan secara alami tanpa nomor telepon atau data pribadi mereka terekspos di repositori publik.</td>
+<td><strong>Tidak terlibat dalam <em>prompting</em>:</strong> Hak privasi dan keaslian relasi interpersonal mereka wajib dilindungi sepenuhnya oleh penulis manusia.</td>
 </tr>
 </tbody>
 </table>
+<hr>
 </section>
 </section>
-<section id="ai-role-promptoutput-serta-human-revision" class="level2">
-<h2 class="anchored" data-anchor-id="ai-role-promptoutput-serta-human-revision">AI role, prompt/output, serta human revision</h2>
-<section id="peran-yang-dipilih-untuk-ai-dan-evolusi-prompting" class="level3">
-<h3 class="anchored" data-anchor-id="peran-yang-dipilih-untuk-ai-dan-evolusi-prompting">Peran yang dipilih untuk AI dan evolusi <em>prompting</em></h3>
-<p>Saya menetapkan peran AI secara spesifik sebagai <strong>mitra wawancara reflektif dan penata struktur Quarto (<em>structural editor</em>)</strong>, bukan sebagai penulis otonom maupun pembuat bukti.</p>
+<section id="pemilihan-peran-ai-dan-zona-risiko-traffic-light-boundary" class="level2">
+<h2 class="anchored" data-anchor-id="pemilihan-peran-ai-dan-zona-risiko-traffic-light-boundary">Pemilihan peran AI dan zona risiko (<em>Traffic-Light Boundary</em>)</h2>
+<p>Mengacu pada kerangka enam peran AI (<em>Mirror, Coach, Translator, Copilot, Mediator, Delegate</em>) serta tingkat risiko relasi dan akurasi, batas kewenangan AI saya tetapkan dalam tiga zona:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -402,39 +418,97 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Tahap interaksi</th>
-<th>Ringkasan <em>prompt</em> / instruksi</th>
-<th>Keluaran (<em>output</em>) AI</th>
-<th>Revisi &amp; intervensi manusia (<em>human revision</em>)</th>
+<th>Tugas komunikasi</th>
+<th>Zona risiko</th>
+<th>Peran AI yang dipilih</th>
+<th>Tanggung jawab manusia (<em>Human-Owned</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>1. Pemetaan kronologi lapangan ke kerangka rubrik</strong></td>
-<td>Memberikan konteks kejadian nyata (misalnya negosiasi harga media <em>Tribun Jabar</em> Rp4 juta vs pagu Rp2 juta, revisi denda maksimal Rp10.000 pada SOP DINAMIKA 2026, dan bentrok jadwal praktikum Basis Data vs penampilan angklung KPA-ITB 27 November) beserta tangkapan layar asli.</td>
-<td>Draf tabel pemetaan <em>stakeholder</em>, <em>barrier–authority</em>, <em>options–trade-off</em>, serta sintaksis penyematan gambar Quarto (<code>#fig-evidence</code>).</td>
-<td><strong>Koreksi fakta &amp; detail lokal:</strong> Memperbaiki detail yang luput dari pembacaan awal AI, seperti mengonfirmasi bahwa undangan <em>contributor</em> GitHub dari ketua kelompok masih tertunda karena ia masih berada di luar rumah tanpa laptop (Minggu 10) serta memastikan nama anggota dan tanggal kejadian sesuai fakta asli.</td>
+<td>Merapikan sintaksis Markdown/Quarto dan menata tabel kerangka TAIDA dari catatan kronologi nyata</td>
+<td><strong>Hijau</strong> <em>(Risiko rendah — pemformatan struktur)</em></td>
+<td><strong>Translator &amp; Copilot</strong></td>
+<td>Memasok seluruh fakta lapangan nyata (nominal, tanggal, nama peran, kutipan verbatim) sebelum struktur disusun.</td>
 </tr>
 <tr class="even">
-<td><strong>2. Penanganan minggu tanpa arsip percakapan nyata</strong></td>
-<td>Menyampaikan secara jujur bahwa pada Minggu 09 dan Minggu 11 tidak tersedia arsip percakapan multi-pihak yang terdokumentasi rapi, lalu meminta opsi penyelesaian yang tetap memenuhi rubrik tanpa berbohong.</td>
-<td>AI menawarkan dua pilihan: membuat interaksi nyata baru hari itu atau menyusun studi kasus simulasi terstruktur dengan label transparansi eksplisit.</td>
-<td><strong>Keputusan etis manusia:</strong> Memilih jalur simulasi terstruktur untuk Minggu 09 dan Minggu 11 dengan mencantumkan catatan transparansi eksplisit di awal bagian analisis dan menetapkan skor <em>self-assessment</em> lebih rendah (16/20) dibanding minggu dengan bukti nyata (18–19/20).</td>
+<td>Mengaudit kelengkapan sub-rubrik portofolio dan menguji kejelasan batas klaim (<em>no overpromise</em>)</td>
+<td><strong>Kuning</strong> <em>(Risiko sedang — akurasi klaim &amp; tafsir konteks)</em></td>
+<td><strong>Mirror &amp; Coach</strong></td>
+<td>Memperjelas maksud implisit yang salah ditangkap AI, mengoreksi detail yang meleset, dan menetapkan skor <em>self-assessment</em> secara mandiri.</td>
 </tr>
 <tr class="odd">
-<td><strong>3. Audit kualitas &amp; peninjauan portofolio</strong></td>
-<td>Meminta AI mengevaluasi celah peningkatan nilai di seluruh portofolio sebelum pengumpulan akhir.</td>
-<td>AI menyarankan pendalaman bukti tertulis (melampirkan <em>rate card</em> dan pasal SOP), mengganti simulasi dengan bukti nyata bila memungkinkan, serta menjaga kebersihan privasi tangkapan layar.</td>
-<td><strong>Eksekusi teknis &amp; kurasi mandiri:</strong> Mengelola langsung penamaan file gambar di folder <code>portfolio/images/</code>, memeriksa hasil <em>render</em> Quarto di lokal, dan melakukan <em>commit/push</em> ke cabang <code>main</code> repositori GitHub secara mandiri.</td>
+<td>Menyampaikan pesan negosiasi, permintaan izin, maupun respons keberatan di WhatsApp/Zoom (ke Aslab, Teh Alya, Afifah, atau rekan kelompok)</td>
+<td><strong>Merah</strong> <em>(Risiko relasi, kepercayaan, &amp; otoritas tinggi)</em></td>
+<td><strong>Tidak digunakan</strong> (<em>Human-only / Red Zone</em>)</td>
+<td>Berkomunikasi langsung secara lisan maupun tertulis dengan bahasa alami mahasiswa tanpa teks buatan AI.</td>
 </tr>
 </tbody>
 </table>
+<hr>
+</section>
+<section id="prompt-output-dan-bukti-konkret-revisi-manusia-human-in-the-loop" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-output-dan-bukti-konkret-revisi-manusia-human-in-the-loop">Prompt, output, dan bukti konkret revisi manusia (<em>Human-in-the-Loop</em>)</h2>
+<section id="evolusi-prompting-dari-instruksi-implisit-ke-instruksi-berbatas" class="level3">
+<h3 class="anchored" data-anchor-id="evolusi-prompting-dari-instruksi-implisit-ke-instruksi-berbatas">Evolusi <em>prompting</em> dari instruksi implisit ke instruksi berbatas</h3>
+<ul>
+<li><strong>Contoh <em>prompt</em> awal (cenderung implisit):</strong><br>
+&gt; <em>“Bantu rapihin kronologi SOP DINAMIKA 2026 dan bentrok praktikum Basdat vs angklung KPA-ITB ini jadi portofolio KIPP yang lengkap sesuai rubrik.”</em></li>
+<li><strong>Masalah yang muncul dari <em>prompt</em> implisit:</strong> Karena konteks disampaikan secara tersirat, AI sempat salah menangkap maksud alur kejadian (menganggap seluruh diskusi terjadi dalam satu waktu atau menyarankan skor <code>20/20</code> tanpa batas klaim).</li>
+<li><strong>Contoh <em>prompt</em> perbaikan (eksplisit &amp; berbatas):</strong><br>
+&gt; <em>“Susun analisis Minggu 7 dan Minggu 12 dengan memisahkan mana percakapan yang direkonstruksi dari ingatan (rapat Zoom Afifah, chat awal Aslab/Teh Alya) dan mana kutipan verbatim dari screenshot WhatsApp, tambahkan batas klaim (no overpromise), dan jangan mengarang kejadian tambahan.”</em></li>
+</ul>
+</section>
+<section id="tabel-bukti-konkret-intervensi-dan-koreksi-manusia" class="level3">
+<h3 class="anchored" data-anchor-id="tabel-bukti-konkret-intervensi-dan-koreksi-manusia">Tabel bukti konkret intervensi dan koreksi manusia</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output / saran awal AI</th>
+<th>Revisi atau keputusan manusia</th>
+<th>Alasan koreksi (<em>Accuracy, Authority, Honesty</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Salah menangkap konteks implisit alur diskusi SOP DINAMIKA 2026 seolah seluruh negosiasi terjadi di WhatsApp saja</td>
+<td><strong>Dikoreksi:</strong> Menjelaskan secara eksplisit bahwa kesepakatan batas maksimal Rp10.000 bersama Afifah terjadi di <strong>rapat Zoom</strong>, sedangkan chat WhatsApp pukul <strong>20.27 WIB</strong> adalah verifikasi redaksi draf dokumen</td>
+<td>Menjaga akurasi kronologi dan kesesuaian dengan artefak visual <code>evidenceweek7.png</code></td>
+</tr>
+<tr class="even">
+<td>Menyajikan percakapan pembuka dengan Aslab Basis Data dan Teh Alya seolah seluruhnya memiliki rekaman verbatim</td>
+<td><strong>Diubah:</strong> Menambahkan catatan batas bukti secara terbuka bahwa dialog awal merupakan <strong>rekonstruksi dari ingatan</strong>, sementara kutipan persetujuan Teh Alya bersumber dari tangkapan layar asli <code>evidenceweek12.jpg</code></td>
+<td>Kejujuran epistemik (<em>evidence honesty</em>) agar tidak menimbulkan klaim bukti palsu</td>
+</tr>
+<tr class="odd">
+<td>Menyarankan skor penilaian diri sempurna (<code>20 / 20</code>) pada hampir semua minggu portofolio</td>
+<td><strong>Ditolak &amp; dikalibrasi ulang:</strong> Menurunkan skor mandiri ke <strong>18–19 / 20</strong> dengan mencantumkan keterbatasan arsip (seperti ketiadaan rekaman Zoom atau log <em>pre-test</em>)</td>
+<td><em>Self-assessment</em> adalah otoritas dan akuntabilitas pribadi penulis, bukan keputusan AI</td>
+</tr>
+<tr class="even">
+<td>Mengusulkan penyusunan skenario simulasi fiktif untuk mengisi minggu yang arsip chat-nya tidak lengkap</td>
+<td><strong>Ditolak untuk disamarkan:</strong> Menetapkan bahwa setiap klaim empiris harus berbasis pengalaman nyata atau ditandai secara transparan sesuai batas bukti</td>
+<td>Menjaga integritas akademik dan kepercayaan dosen penilai</td>
+</tr>
+<tr class="odd">
+<td>Menyarankan penyertaan tangkapan layar penuh grup koordinasi tanpa penyuntingan</td>
+<td><strong>Dimodifikasi:</strong> Melakukan pengecekan visual dan menyensor/mem-blur nomor telepon anggota grup WhatsApp sebelum file diunggah ke folder <code>portfolio/images/</code></td>
+<td>Melindungi privasi data pihak ketiga di repositori publik</td>
+</tr>
+</tbody>
+</table>
+<hr>
 </section>
 </section>
 <section id="privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" class="level2">
 <h2 class="anchored" data-anchor-id="privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai">Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI</h2>
-<section id="tinjauan-privacy-authority-dan-risk" class="level3">
-<h3 class="anchored" data-anchor-id="tinjauan-privacy-authority-dan-risk">Tinjauan <em>privacy</em>, <em>authority</em>, dan <em>risk</em></h3>
+<section id="tinjauan-risiko-privacy-authority-dan-risk" class="level3">
+<h3 class="anchored" data-anchor-id="tinjauan-risiko-privacy-authority-dan-risk">Tinjauan risiko (<em>privacy</em>, <em>authority</em>, dan <em>risk</em>)</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -444,37 +518,42 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi risiko</th>
-<th>Potensi risiko jika AI digunakan tanpa batas</th>
-<th>Langkah mitigasi dan kontrol manusia yang diterapkan</th>
+<th>Potensi masalah pada alur kerja saya</th>
+<th>Mitigasi dan <em>human gate</em> yang diterapkan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Privacy (privasi data pihak ketiga)</strong></td>
-<td>Mengunggah tangkapan layar percakapan mentah atau membiarkan AI menyalin metadata sensitif (seperti nomor telepon anggota grup WhatsApp pada bukti Minggu 10 atau detail kontrak internal) ke repositori GitHub publik.</td>
-<td>Melakukan peninjauan visual terhadap seluruh file bukti sebelum diunggah, menyensor/mem-blur informasi nomor telepon pribadi, dan hanya mencantumkan nama panggilan atau <em>username</em> publik yang relevan dengan konteks kolaborasi.</td>
+<td><strong>Misinterpretation of implicit intent</strong></td>
+<td>Ketika instruksi diberikan secara implisit, AI mengisi bagian yang samar dengan asumsi umum yang tidak sesuai kejadian lapangan.</td>
+<td>Melakukan pembacaan ulang baris demi baris setiap keluaran AI dan memperbaiki detail yang meleset dari konteks nyata.</td>
 </tr>
 <tr class="even">
-<td><strong>Authority (wewenang &amp; kepemilikan keputusan)</strong></td>
-<td>AI dapat menyarankan gaya bahasa yang terlalu formal/kaku (<em>corporate tone</em>) atau mengambil keputusan negosiasi atas nama penulis, sehingga merusak keaslian komunikasi interpersonal dengan teman sebaya atau kakak tingkat.</td>
-<td>Seluruh komunikasi nyata di WhatsApp, rapat panitia, dan laboratorium dilakukan <strong>100% secara langsung oleh saya tanpa teks buatan AI</strong>. AI hanya dilibatkan <em>setelah</em> kejadian berlangsung untuk membantu refleksi pasca-tindakan (<em>post-action reflection</em>).</td>
+<td><strong>Hallucination &amp; fabrication</strong></td>
+<td>AI berisiko menambahkan detail angka, ucapan, atau hasil pasca-kegiatan yang tidak pernah terjadi agar tabel terlihat terisi penuh.</td>
+<td>Mewajibkan setiap klaim hasil merujuk pada fakta nyata (seperti praktikum Basis Data yang benar-benar <em>overtime</em> pada 27 November) serta menambahkan baris <strong>batas klaim</strong>.</td>
 </tr>
 <tr class="odd">
-<td><strong>Risk of hallucination &amp; academic integrity</strong></td>
-<td>Jika diminta menulis laporan tanpa pasokan fakta, AI berisiko mengarang skenario fiktif yang seolah-olah nyata (<em>fabrication</em>), yang melanggar integritas akademik.</td>
-<td>Menerapkan aturan ketat bahwa AI dilarang mengarang bukti empiris; setiap klaim kejadian nyata wajib ditautkan dengan artefak visual asli (<code>evidenceweek06</code> hingga <code>evweek13-4</code>), sedangkan skenario latihan wajib diberi label simulasi secara terbuka.</td>
+<td><strong>Privacy leakage</strong></td>
+<td>Risiko mengekspos nomor telepon anggota grup WhatsApp atau dokumen internal kepanitiaan ke publik.</td>
+<td>Menyensor nomor telepon pada gambar bukti dan hanya menyebut nama panggilan atau peran yang relevan.</td>
+</tr>
+<tr class="even">
+<td><strong>Authority &amp; authenticity loss</strong></td>
+<td>Menggunakan teks buatan AI saat membalas chat teman kelompok, kating UKM, atau asisten laboratorium membuat nada bicara kaku dan mengikis kepercayaan.</td>
+<td>Menetapkan batas mutlak <strong>Zona Merah</strong>: 100% komunikasi interpersonal nyata dilakukan langsung oleh saya tanpa bantuan AI.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-boundary-setting" class="level3">
-<h3 class="anchored" data-anchor-id="alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-boundary-setting">Alasan sengaja tidak menggunakan lebih banyak AI (<em>boundary setting</em>)</h3>
-<p>Saya secara sadar menetapkan batas berhenti (<em>stopping boundary</em>) dalam penggunaan AI pada tiga titik krusial berikut:</p>
+<section id="alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-stopping-boundary" class="level3">
+<h3 class="anchored" data-anchor-id="alasan-sengaja-tidak-menggunakan-lebih-banyak-ai-stopping-boundary">Alasan sengaja tidak menggunakan lebih banyak AI (<em>stopping boundary</em>)</h3>
 <ol type="1">
-<li><strong>Tidak menggunakan AI untuk menulis atau membalas pesan interpersonal secara <em>real-time</em>:</strong> Dalam percakapan dengan teman kelompok (Kelompok 3 UAS KIPP), kakak tingkat (<em>Music Director</em> KPA-ITB), maupun sesama panitia DINAMIKA 2026, penggunaan pesan yang disusun AI akan terasa kaku, tidak wajar, dan mengikis kepercayaan (<em>trust</em>) yang bertumpu pada keakraban mahasiswa.</li>
-<li><strong>Tidak menyerahkan penilaian akhir (<em>self-assessment</em>) sepenuhnya kepada AI:</strong> Meskipun AI dapat membantu memetakan indikator rubrik, penetapan skor akhir setiap minggu (membedakan 16/20 untuk studi kasus simulasi vs 18–19/20 untuk bukti lapangan terverifikasi) tetap saya putuskan sendiri sebagai bentuk akuntabilitas refleksi diri.</li>
-<li><strong>Tidak menggunakan AI untuk menghasilkan gambar bukti sintetis:</strong> Seluruh artefak visual dalam portofolio ini berasal dari dokumentasi asli (tangkapan layar percakapan WhatsApp, dokumen SOP, dan unggahan Instagram pribadi) guna menjaga kejujuran bukti (<em>evidence integrity</em>).</li>
+<li><strong>Menjaga keaslian relasi sebaya (<em>peer trust</em>):</strong> Dalam koordinasi dengan teman divisi di DINAMIKA 2026, kakak tingkat di KPA-ITB, maupun teman sekelompok tugas besar, kepercayaan lahir dari respons yang tulus dan spontan. Mendelegasikan balasan chat ke AI justru merusak keakraban dan rasa kepemilikan (<em>ownership</em>) atas komitmen yang disepakati.</li>
+<li><strong>Menghindari ketergantungan kognitif dalam refleksi:</strong> AI hanya membantu merapikan kerangka analisis <em>setelah</em> kejadian selesai (<em>post-action reflection</em>), sehingga proses membaca situasi, bernegosiasi, dan beradaptasi di lapangan tetap melatih kompetensi interpersonal saya sendiri sebagai manusia.</li>
+<li><strong>Menjaga integritas bukti visual:</strong> Saya tidak menggunakan AI generatif untuk membuat gambar percakapan palsu; seluruh artefak visual berasal dari dokumentasi asli yang diverifikasi secara manual.</li>
 </ol>
+<hr>
 </section>
 </section>
 <section id="analisis-komunikasi" class="level2">
@@ -493,40 +572,51 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><strong>Person &amp; character</strong></td>
-<td>Memposisikan AI sesuai kapabilitas teknisnya (penataan struktur dan pemetaan konsep) sambil mempertahankan peran manusia sebagai pemilik pengalaman, penjaga empati, dan pengambil keputusan etis.</td>
+<td>Memposisikan AI sebagai <em>Translator, Copilot, Mirror,</em> dan <em>Coach</em> sesuai zona risikonya, sambil mempertahankan peran manusia sebagai pemilik pengalaman dan pengambil keputusan akhir.</td>
 </tr>
 <tr class="even">
 <td><strong>Objective &amp; state</strong></td>
-<td>Berhasil menggunakan bantuan AI untuk meningkatkan kejelasan struktur portofolio Quarto tanpa mengorbankan kejujuran akademis maupun keaslian suara penulis.</td>
+<td>Berhasil mengatasi masalah salah tangkap maksud implisit AI melalui perbaikan <em>prompt</em> eksplisit dan audit fakta berlapis sehingga portofolio tetap akurat dan jujur.</td>
 </tr>
 <tr class="odd">
 <td><strong>Repertoire &amp; language</strong></td>
-<td>Memadukan bahasa analisis akademik yang sistematis pada dokumen laporan dengan tetap mempertahankan gaya komunikasi alami mahasiswa pada interaksi lapangan yang terdokumentasi.</td>
+<td>Memadukan struktur penulisan akademik Quarto dengan gaya bahasa mahasiswa yang natural pada bukti percakapan lapangan.</td>
 </tr>
 <tr class="even">
 <td><strong>Response &amp; adaptation</strong></td>
-<td>Menyesuaikan strategi pemanfaatan AI berdasarkan ketersediaan bukti tiap minggu—menggunakan AI untuk mengekstrak pelajaran dari bukti nyata pada Minggu 06, 07, 10, 12, 13 dan membatasinya pada kerangka simulasi berlabel transparan pada Minggu 09 dan 11.</td>
+<td>Beradaptasi ketika melihat keluaran AI terlalu melebih-lebihkan skor (<code>20/20</code>) atau salah membaca konteks implisit dengan melakukan koreksi manual dan menurunkan skor ke level yang terkalibrasi.</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement/action</strong></td>
-<td>Terbentuk batas kerja (<em>boundary</em>) yang jelas antara peran AI sebagai alat bantu refleksi dan tanggung jawab penuh penulis dalam kurasi bukti, perlindungan privasi, serta publikasi repositori akhir.</td>
+<td>Terbentuk protokol kerja <em>human-in-the-loop</em> yang konsisten di seluruh minggu portofolio: AI menata struktur, manusia memverifikasi fakta, privasi, dan skor.</td>
 </tr>
 <tr class="even">
 <td><strong>Relationship outcome</strong></td>
-<td>Menjaga kepercayaan dalam hubungan interpersonal nyata (karena interaksi manusia tidak digantikan oleh bot) sekaligus membangun hubungan akademik yang transparan dan dapat dipertanggungjawabkan kepada dosen penilai.</td>
+<td>Menjaga kepercayaan rekan kolaborasi di dunia nyata (karena interaksi tidak digantikan AI) sekaligus menjaga akuntabilitas akademik kepada dosen penilai.</td>
 </tr>
 </tbody>
 </table>
+<hr>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
 <ul>
-<li><strong>Alat dan peran AI:</strong> Menggunakan model bahasa besar (LLM) sebagai mitra perancangan struktur Quarto, pembedah kerangka analisis <em>AI-Mediated Communication Design</em>, dan penyunting kejelasan bahasa.</li>
-<li><strong>Prompt atau instruksi penting:</strong> Menginstruksikan AI memetakan pengalaman nyata saya dalam membatasi peran AI sepanjang penyusunan portofolio KIPP Minggu 06–13 ke dalam struktur wajib Minggu 14 (<em>persons/characters</em>, <em>AI role &amp; human revision</em>, <em>privacy/authority/risk review</em>, serta <em>stopping boundary</em>).</li>
-<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong> Menggunakan struktur tabel pemetaan aktor, matriks evolusi <em>prompt–revision</em>, dan tinjauan risiko etika yang disusun AI; menyesuaikan seluruh contoh kejadian nyata agar merujuk secara akurat pada riwayat pengerjaan portofolio saya sendiri.</li>
-<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Memastikan seluruh klaim penggunaan AI konsisten dengan deklarasi pada Minggu 06 hingga Minggu 13 serta menegaskan bahwa tidak ada pesan interpersonal nyata yang didelegasikan kepada AI.</li>
-<li><strong>Apa yang tetap dipelajari sebagai manusia:</strong> Memahami bahwa nilai utama penggunaan AI dalam komunikasi bukan pada seberapa banyak teks yang bisa dihasilkan secara otomatis, melainkan pada kedisiplinan manusia dalam menetapkan batas (<em>boundary</em>), melindungi privasi orang lain, dan menjaga keaslian relasi antarmanusia.</li>
+<li><strong>Alat dan peran AI:</strong> Model bahasa besar (LLM) digunakan sebagai <em>Translator/Copilot</em> (penataan struktur Quarto) dan <em>Mirror/Coach</em> (pemeriksaan kelengkapan sub-rubrik Minggu 14).</li>
+<li><strong>Prompt atau instruksi penting:</strong> <em>“Susun dokumentasi AI-Mediated Communication Design Minggu 14 berdasarkan pengalaman nyata saya mengoreksi salah tangkap maksud implisit AI, membatasi AI pada Zona Hijau dan Kuning, serta menjaga Zona Merah tetap 100% komunikasi manusia.”</em></li>
+<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong> Menggunakan kerangka tabel <em>traffic-light risk zones</em> dan matriks <em>human-in-the-loop</em>; menyesuaikan seluruh contoh koreksi agar merujuk secara spesifik pada revisi Minggu 07, Minggu 12, dan kalibrasi skor mandiri saya.</li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Memastikan seluruh klaim konsisten dengan deklarasi AI pada minggu-minggu sebelumnya serta menegaskan tidak ada komunikasi interpersonal <em>real-time</em> yang didelegasikan kepada AI.</li>
+<li><strong>Apa yang tetap dipelajari sebagai manusia:</strong> AI tidak bisa membaca maksud implisit manusia secara akurat tanpa konteks eksplisit; nilai utama komunikasi bermediasi AI terletak pada disiplin manusia melakukan verifikasi fakta, menjaga privasi, dan memegang kendali penuh atas relasi antarmanusia.</li>
 </ul>
+<hr>
+</section>
+<section id="feedback-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
+<ul>
+<li><strong>Feedback yang diterima:</strong> Evaluasi rubrik Minggu 14 menekankan perlunya pemetaan peran AI (<em>Mirror, Coach, Translator, Copilot, Mediator, Delegate</em>), pemisahan zona risiko, bukti konkret revisi manusia atas keluaran AI, dan <em>stopping boundary</em> yang jelas.</li>
+<li><strong>Adaptation/replay:</strong> Menambahkan tabel zona risiko (<em>Hijau, Kuning, Merah</em>), bukti lima koreksi konkret manusia atas kesalahan tafsir implisit dan skor AI, serta kalibrasi skor akhir ke <code>18 / 20</code>.</li>
+<li><strong>Next practice:</strong> Membiasakan menulis konteks, batasan fakta, dan larangan mengarang detail secara eksplisit sejak <em>prompt</em> pertama serta menyimpan arsip draf sebelum–sesudah revisi AI.</li>
+</ul>
+<hr>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
@@ -547,33 +637,38 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong>Person &amp; Character</strong></td>
 <td style="text-align: right;">4</td>
-<td>Memetakan hubungan dan batas peran antara penulis manusia, asisten LLM, dosen penilai, dan pihak ketiga dalam artefak komunikasi secara jelas.</td>
+<td>Memetakan batas peran antara penulis manusia, asisten LLM, dosen penilai, dan pihak ketiga dalam bukti komunikasi secara tegas.</td>
 </tr>
 <tr class="even">
 <td><strong>Objective &amp; State</strong></td>
 <td style="text-align: right;">4</td>
-<td>Menjaga keseimbangan antara efisiensi penyusunan struktur dokumen Quarto dan keaslian pengalaman komunikasi interpersonal.</td>
+<td>Mengatasi celah salah tangkap maksud implisit AI melalui perbaikan konteks eksplisit dan verifikasi fakta lapangan.</td>
 </tr>
 <tr class="odd">
 <td><strong>Repertoire, Language &amp; AI</strong></td>
 <td style="text-align: right;">3</td>
-<td>Mendokumentasikan peran AI, evolusi <em>prompt</em>, serta revisi manusia secara transparan di seluruh rangkaian portofolio, dengan ruang pengembangan berupa lampiran log <em>prompt</em> visual tambahan.</td>
+<td>Menetapkan peran AI berbasis zona risiko (Hijau/Kuning vs Merah) dan mencatat koreksi manusia secara jujur, meski log <em>diff</em> per kalimat tidak diarsipkan terpisah.</td>
 </tr>
 <tr class="even">
 <td><strong>Response &amp; Adaptation</strong></td>
 <td style="text-align: right;">4</td>
-<td>Menerapkan strategi berbeda secara adaptif antara minggu yang memiliki bukti lapangan dan minggu simulasi agar integritas akademik tetap terjaga.</td>
+<td>Secara aktif menolak skor berlebihan (<code>20/20</code>) dan mengoreksi asumsi implisit AI sebelum dokumen diunggah ke repositori.</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement, Action &amp; Relationship</strong></td>
 <td style="text-align: right;">3</td>
-<td>Menetapkan <em>stopping boundary</em> yang tegas terhadap privasi dan interaksi <em>real-time</em> manusia sehingga kepercayaan relasi tetap terjaga.</td>
+<td>Menjaga <em>Red Zone</em> tetap 100% komunikasi manusia sehingga kepercayaan rekan tim terjaga; perlu pembiasaan menyimpan log <em>prompt</em> sebagai lampiran audit.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> 18 / 20</p>
-<p><strong>Prioritas perbaikan:</strong><br>
-Menyimpan arsip ringkas log <em>prompt</em> utama pada proyek kolaboratif berikutnya sebagai lampiran audit tambahan apabila diperlukan untuk peninjauan proses kerja.</p>
+<p><strong>Total: 18 / 20</strong></p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
+<p><strong>Skor:</strong> — / 20<br>
+<strong>Evidence yang mendukung:</strong> —<br>
+<strong>Prioritas perbaikan:</strong> —<br>
+<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+</section>
 
 
 </section>
