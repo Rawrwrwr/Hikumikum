@@ -2,96 +2,147 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "18 / 20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
 **Nama:** Ahmad Ibrahim Alhakim  
-**NIM:** 18225013
+**NIM:** 18225013  
+**Peran & Konteks:** Mahasiswa STI ITB & Penyusun Portofolio KIPP (Minggu 06–14, Semester Ganjil 2026)
 
 ## Kompetensi target
 
 Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
 
+## Evidence wajib
+
+1. *Persons*, *characters*, *objective*, dan *state*.
+2. *AI role*, *prompt/output*, serta *human revision*.
+3. *Privacy/authority/risk review* dan alasan tidak menggunakan lebih banyak AI.
+
+---
+
 ## Persons, characters, objective, dan state
 
 ### Konteks komunikasi bermediasi AI (*AI-Mediated Communication*)
 
-Dalam menyusun dan mengomunikasikan rangkaian portofolio mata kuliah **KIPP (Minggu 06 hingga Minggu 14)** kepada dosen penilai serta menata ulang refleksi komunikasi nyata di berbagai konteks (kepanitiaan **DINAMIKA 2026**, UKM **KPA-ITB**, kerja kelompok **UAS KIPP**, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (**Large Language Model / LLM**) sebagai mitra perancangan struktur dan refleksi analitis.
+Dalam menyusun dan menata ulang rangkaian portofolio mata kuliah **KIPP (Minggu 06 hingga Minggu 14)** dari pengalaman komunikasi lapangan nyata (negosiasi media *Tribun Jabar*, penyusunan pasal denda SOP **DINAMIKA 2026**, koordinasi repositori GitHub kelompok UAS KIPP, bentrok praktikum Basis Data vs penampilan **KPA-ITB**, hingga publikasi edukasi di Instagram), saya menggunakan model bahasa besar (**Large Language Model / LLM**) sebagai mitra refleksi dan penataan struktur dokumen Quarto.
 
-Tantangan utamanya adalah memanfaatkan AI untuk mempercepat pemetaan kerangka TAIDA dan penyusunan dokumen Quarto tanpa membiarkan AI mengambil alih suara autentik saya, memalsukan bukti lapangan, atau membocorkan privasi pihak lain yang terlibat dalam percakapan nyata.
+Tantangan komunikasi yang muncul adalah ketika saya memberikan konteks kejadian secara **implisit** kepada AI—LLM cenderung salah menangkap maksud atau mengisi celah detail yang tidak terucap dengan asumsi sendiri. Oleh karena itu, diperlukan desain batas peran AI yang ketat serta pemeriksaan manusia (*human-in-the-loop*) sebelum dokumen dipublikasikan.
 
 ### Pemetaan *persons*, *characters*, *objective*, dan *state*
 
-| Aktor / Entitas | Peran & karakter | Objective (tujuan) | State saat interaksi |
+| Aktor / Entitas | Character & hubungan | Objective (tujuan) | State awal → akhir |
 |---|---|---|---|
-| **Ahmad Ibrahim Alhakim (Penulis & Pengambil Keputusan)** | Mahasiswa Sistem Informasi (NIM 18225013) yang memiliki pengalaman lapangan nyata (negosiasi media *Tribun Jabar*, revisi SOP DINAMIKA 2026, koordinasi repo Kelompok 3 UAS KIPP, bentrok praktikum Basis Data vs KPA-ITB) tetapi membutuhkan struktur penulisan reflektif yang rapi dan konsisten dengan rubrik Quarto. | Menghasilkan portofolio komunikasi yang akurat, jujur, terstruktur rapi, dan mencerminkan pengalaman pribadi secara autentik tanpa plagiarisme maupun fabrikasi bukti. | **Action-oriented dengan kontrol ketat:** Aktif memasok konteks kejadian nyata dan tangkapan layar asli, lalu meninjau setiap keluaran AI sebelum dipublikasikan. |
-| **Asisten LLM (AI Collaborator)** | Sistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA, sintaksis Markdown/Quarto, dan pemetaan konsep komunikasi, namun tidak memiliki akses langsung terhadap fakta lapangan maupun konteks emosional hubungan antarmanusia. | Membantu menstrukturkan narasi pengalaman pengguna ke dalam format portofolio akademik dan mengidentifikasi celah analisis berdasarkan rubrik. | **Stateless & memerlukan batasan (*guardrail*):** Cenderung mengisi kekosongan detail dengan asumsi atau simulasi apabila tidak dibatasi secara eksplisit oleh pengguna. |
-| **Dosen Penilai / Asesor KIPP** | Penilai akademik yang mengevaluasi kedalaman analisis komunikasi, keaslian bukti (*empirical evidence*), transparansi penggunaan AI, serta kepatuhan terhadap etika privasi. | Memastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan mampu menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir. | **Evaluatif & kritis:** Memeriksa kesesuaian antara klaim analisis, artefak visual, dan deklarasi penggunaan AI pada tiap minggu. |
-| **Pihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia, Kating UKM)** | Pihak-pihak nyata yang muncul dalam tangkapan layar koordinasi (seperti anggota Kelompok 3 UAS KIPP, panitia DINAMIKA 2026, dan *Music Director* KPA-ITB). | Menjalankan koordinasi tugas/kegiatan sehari-hari secara wajar tanpa informasi pribadi mereka (seperti nomor telepon) terekspos di repositori publik. | **Tidak terlibat langsung dalam proses *prompting*:** Hak privasi dan representasi mereka wajib dilindungi oleh penulis manusia. |
+| **Ahmad Ibrahim Alhakim (Penulis & Pengambil Keputusan)** | Mahasiswa STI (NIM 18225013) yang memiliki pengalaman lapangan nyata tetapi cenderung menyampaikan konteks awal secara ringkas/implisit saat berinteraksi dengan AI. | Menghasilkan portofolio komunikasi yang jujur, akurat secara fakta, rapi dalam format Quarto, dan tetap mencerminkan suara pribadi tanpa fabrikasi bukti. | **Implicit prompting → Critical human editor:** Menyadari kecenderungan AI salah menangkap maksud implisit lalu memperketat konteks eksplisit dan audit akhir. |
+| **Asisten LLM (AI Collaborator)** | Sistem pemrosesan bahasa yang mahir menyusun kerangka tabel TAIDA dan sintaksis Quarto, namun tidak memiliki akses ke konteks emosional maupun fakta lapangan yang tidak dituliskan secara eksplisit. | Membantu menstrukturkan refleksi pengalaman pengguna ke dalam format rubrik portofolio dan menandai bagian analisis yang masih kurang lengkap. | **Stateless & rentan asumsi:** Mudah salah menafsirkan maksud implisit pengguna jika tidak diberi batasan eksplisit. |
+| **Dosen Penilai / Asesor KIPP** | Penilai akademik yang menguji keaslian perilaku komunikasi mahasiswa, konsistensi bukti lapangan, kejujuran batas klaim, dan kepatuhan etika privasi. | Memastikan mahasiswa benar-benar menguasai kompetensi komunikasi interpersonal dan menggunakan AI secara bertanggung jawab tanpa kehilangan otonomi berpikir. | **Evaluatif & kritis terhadap celah bukti:** Menilai substansi perilaku manusia yang terverifikasi, bukan sekadar kelancaran teks buatan AI. |
+| **Pihak Ketiga dalam Bukti Percakapan (Rekan Kelompok, Panitia DINAMIKA, Kating KPA-ITB)** | Rekan kolaborasi nyata dalam tangkapan layar WhatsApp dan rapat Zoom (seperti Afifah, Gibeee, Teh Alya, Rafta, serta anggota kelompok UAS KIPP). | Menjalankan koordinasi kegiatan secara alami tanpa nomor telepon atau data pribadi mereka terekspos di repositori publik. | **Tidak terlibat dalam *prompting*:** Hak privasi dan keaslian relasi interpersonal mereka wajib dilindungi sepenuhnya oleh penulis manusia. |
 
-## AI role, prompt/output, serta human revision
+---
 
-### Peran yang dipilih untuk AI dan evolusi *prompting*
+## Pemilihan peran AI dan zona risiko (*Traffic-Light Boundary*)
 
-Saya menetapkan peran AI secara spesifik sebagai **mitra wawancara reflektif dan penata struktur Quarto (*structural editor*)**, bukan sebagai penulis otonom maupun pembuat bukti.
+Mengacu pada kerangka enam peran AI (*Mirror, Coach, Translator, Copilot, Mediator, Delegate*) serta tingkat risiko relasi dan akurasi, batas kewenangan AI saya tetapkan dalam tiga zona:
 
-| Tahap interaksi | Ringkasan *prompt* / instruksi | Keluaran (*output*) AI | Revisi & intervensi manusia (*human revision*) |
+| Tugas komunikasi | Zona risiko | Peran AI yang dipilih | Tanggung jawab manusia (*Human-Owned*) |
 |---|---|---|---|
-| **1. Pemetaan kronologi lapangan ke kerangka rubrik** | Memberikan konteks kejadian nyata (misalnya negosiasi harga media *Tribun Jabar* Rp4 juta vs pagu Rp2 juta, revisi denda maksimal Rp10.000 pada SOP DINAMIKA 2026, dan bentrok jadwal praktikum Basis Data vs penampilan angklung KPA-ITB 27 November) beserta tangkapan layar asli. | Draf tabel pemetaan *stakeholder*, *barrier–authority*, *options–trade-off*, serta sintaksis penyematan gambar Quarto (`#fig-evidence`). | **Koreksi fakta & detail lokal:** Memperbaiki detail yang luput dari pembacaan awal AI, seperti mengonfirmasi bahwa undangan *contributor* GitHub dari ketua kelompok masih tertunda karena ia masih berada di luar rumah tanpa laptop (Minggu 10) serta memastikan nama anggota dan tanggal kejadian sesuai fakta asli. |
-| **2. Penanganan minggu tanpa arsip percakapan nyata** | Menyampaikan secara jujur bahwa pada Minggu 09 dan Minggu 11 tidak tersedia arsip percakapan multi-pihak yang terdokumentasi rapi, lalu meminta opsi penyelesaian yang tetap memenuhi rubrik tanpa berbohong. | AI menawarkan dua pilihan: membuat interaksi nyata baru hari itu atau menyusun studi kasus simulasi terstruktur dengan label transparansi eksplisit. | **Keputusan etis manusia:** Memilih jalur simulasi terstruktur untuk Minggu 09 dan Minggu 11 dengan mencantumkan catatan transparansi eksplisit di awal bagian analisis dan menetapkan skor *self-assessment* lebih rendah (16/20) dibanding minggu dengan bukti nyata (18–19/20). |
-| **3. Audit kualitas & peninjauan portofolio** | Meminta AI mengevaluasi celah peningkatan nilai di seluruh portofolio sebelum pengumpulan akhir. | AI menyarankan pendalaman bukti tertulis (melampirkan *rate card* dan pasal SOP), mengganti simulasi dengan bukti nyata bila memungkinkan, serta menjaga kebersihan privasi tangkapan layar. | **Eksekusi teknis & kurasi mandiri:** Mengelola langsung penamaan file gambar di folder `portfolio/images/`, memeriksa hasil *render* Quarto di lokal, dan melakukan *commit/push* ke cabang `main` repositori GitHub secara mandiri. |
+| Merapikan sintaksis Markdown/Quarto dan menata tabel kerangka TAIDA dari catatan kronologi nyata | **Hijau** *(Risiko rendah — pemformatan struktur)* | **Translator & Copilot** | Memasok seluruh fakta lapangan nyata (nominal, tanggal, nama peran, kutipan verbatim) sebelum struktur disusun. |
+| Mengaudit kelengkapan sub-rubrik portofolio dan menguji kejelasan batas klaim (*no overpromise*) | **Kuning** *(Risiko sedang — akurasi klaim & tafsir konteks)* | **Mirror & Coach** | Memperjelas maksud implisit yang salah ditangkap AI, mengoreksi detail yang meleset, dan menetapkan skor *self-assessment* secara mandiri. |
+| Menyampaikan pesan negosiasi, permintaan izin, maupun respons keberatan di WhatsApp/Zoom (ke Aslab, Teh Alya, Afifah, atau rekan kelompok) | **Merah** *(Risiko relasi, kepercayaan, & otoritas tinggi)* | **Tidak digunakan** (*Human-only / Red Zone*) | Berkomunikasi langsung secara lisan maupun tertulis dengan bahasa alami mahasiswa tanpa teks buatan AI. |
+
+---
+
+## Prompt, output, dan bukti konkret revisi manusia (*Human-in-the-Loop*)
+
+### Evolusi *prompting* dari instruksi implisit ke instruksi berbatas
+
+- **Contoh *prompt* awal (cenderung implisit):**  
+  > *"Bantu rapihin kronologi SOP DINAMIKA 2026 dan bentrok praktikum Basdat vs angklung KPA-ITB ini jadi portofolio KIPP yang lengkap sesuai rubrik."*
+- **Masalah yang muncul dari *prompt* implisit:** Karena konteks disampaikan secara tersirat, AI sempat salah menangkap maksud alur kejadian (menganggap seluruh diskusi terjadi dalam satu waktu atau menyarankan skor `20/20` tanpa batas klaim).
+- **Contoh *prompt* perbaikan (eksplisit & berbatas):**  
+  > *"Susun analisis Minggu 7 dan Minggu 12 dengan memisahkan mana percakapan yang direkonstruksi dari ingatan (rapat Zoom Afifah, chat awal Aslab/Teh Alya) dan mana kutipan verbatim dari screenshot WhatsApp, tambahkan batas klaim (no overpromise), dan jangan mengarang kejadian tambahan."*
+
+### Tabel bukti konkret intervensi dan koreksi manusia
+
+| Output / saran awal AI | Revisi atau keputusan manusia | Alasan koreksi (*Accuracy, Authority, Honesty*) |
+|---|---|---|
+| Salah menangkap konteks implisit alur diskusi SOP DINAMIKA 2026 seolah seluruh negosiasi terjadi di WhatsApp saja | **Dikoreksi:** Menjelaskan secara eksplisit bahwa kesepakatan batas maksimal Rp10.000 bersama Afifah terjadi di **rapat Zoom**, sedangkan chat WhatsApp pukul **20.27 WIB** adalah verifikasi redaksi draf dokumen | Menjaga akurasi kronologi dan kesesuaian dengan artefak visual `evidenceweek7.png` |
+| Menyajikan percakapan pembuka dengan Aslab Basis Data dan Teh Alya seolah seluruhnya memiliki rekaman verbatim | **Diubah:** Menambahkan catatan batas bukti secara terbuka bahwa dialog awal merupakan **rekonstruksi dari ingatan**, sementara kutipan persetujuan Teh Alya bersumber dari tangkapan layar asli `evidenceweek12.jpg` | Kejujuran epistemik (*evidence honesty*) agar tidak menimbulkan klaim bukti palsu |
+| Menyarankan skor penilaian diri sempurna (`20 / 20`) pada hampir semua minggu portofolio | **Ditolak & dikalibrasi ulang:** Menurunkan skor mandiri ke **18–19 / 20** dengan mencantumkan keterbatasan arsip (seperti ketiadaan rekaman Zoom atau log *pre-test*) | *Self-assessment* adalah otoritas dan akuntabilitas pribadi penulis, bukan keputusan AI |
+| Mengusulkan penyusunan skenario simulasi fiktif untuk mengisi minggu yang arsip chat-nya tidak lengkap | **Ditolak untuk disamarkan:** Menetapkan bahwa setiap klaim empiris harus berbasis pengalaman nyata atau ditandai secara transparan sesuai batas bukti | Menjaga integritas akademik dan kepercayaan dosen penilai |
+| Menyarankan penyertaan tangkapan layar penuh grup koordinasi tanpa penyuntingan | **Dimodifikasi:** Melakukan pengecekan visual dan menyensor/mem-blur nomor telepon anggota grup WhatsApp sebelum file diunggah ke folder `portfolio/images/` | Melindungi privasi data pihak ketiga di repositori publik |
+
+---
 
 ## Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI
 
-### Tinjauan *privacy*, *authority*, dan *risk*
+### Tinjauan risiko (*privacy*, *authority*, dan *risk*)
 
-| Dimensi risiko | Potensi risiko jika AI digunakan tanpa batas | Langkah mitigasi dan kontrol manusia yang diterapkan |
+| Dimensi risiko | Potensi masalah pada alur kerja saya | Mitigasi dan *human gate* yang diterapkan |
 |---|---|---|
-| **Privacy (privasi data pihak ketiga)** | Mengunggah tangkapan layar percakapan mentah atau membiarkan AI menyalin metadata sensitif (seperti nomor telepon anggota grup WhatsApp pada bukti Minggu 10 atau detail kontrak internal) ke repositori GitHub publik. | Melakukan peninjauan visual terhadap seluruh file bukti sebelum diunggah, menyensor/mem-blur informasi nomor telepon pribadi, dan hanya mencantumkan nama panggilan atau *username* publik yang relevan dengan konteks kolaborasi. |
-| **Authority (wewenang & kepemilikan keputusan)** | AI dapat menyarankan gaya bahasa yang terlalu formal/kaku (*corporate tone*) atau mengambil keputusan negosiasi atas nama penulis, sehingga merusak keaslian komunikasi interpersonal dengan teman sebaya atau kakak tingkat. | Seluruh komunikasi nyata di WhatsApp, rapat panitia, dan laboratorium dilakukan **100% secara langsung oleh saya tanpa teks buatan AI**. AI hanya dilibatkan *setelah* kejadian berlangsung untuk membantu refleksi pasca-tindakan (*post-action reflection*). |
-| **Risk of hallucination & academic integrity** | Jika diminta menulis laporan tanpa pasokan fakta, AI berisiko mengarang skenario fiktif yang seolah-olah nyata (*fabrication*), yang melanggar integritas akademik. | Menerapkan aturan ketat bahwa AI dilarang mengarang bukti empiris; setiap klaim kejadian nyata wajib ditautkan dengan artefak visual asli (`evidenceweek06` hingga `evweek13-4`), sedangkan skenario latihan wajib diberi label simulasi secara terbuka. |
+| **Misinterpretation of implicit intent** | Ketika instruksi diberikan secara implisit, AI mengisi bagian yang samar dengan asumsi umum yang tidak sesuai kejadian lapangan. | Melakukan pembacaan ulang baris demi baris setiap keluaran AI dan memperbaiki detail yang meleset dari konteks nyata. |
+| **Hallucination & fabrication** | AI berisiko menambahkan detail angka, ucapan, atau hasil pasca-kegiatan yang tidak pernah terjadi agar tabel terlihat terisi penuh. | Mewajibkan setiap klaim hasil merujuk pada fakta nyata (seperti praktikum Basis Data yang benar-benar *overtime* pada 27 November) serta menambahkan baris **batas klaim**. |
+| **Privacy leakage** | Risiko mengekspos nomor telepon anggota grup WhatsApp atau dokumen internal kepanitiaan ke publik. | Menyensor nomor telepon pada gambar bukti dan hanya menyebut nama panggilan atau peran yang relevan. |
+| **Authority & authenticity loss** | Menggunakan teks buatan AI saat membalas chat teman kelompok, kating UKM, atau asisten laboratorium membuat nada bicara kaku dan mengikis kepercayaan. | Menetapkan batas mutlak **Zona Merah**: 100% komunikasi interpersonal nyata dilakukan langsung oleh saya tanpa bantuan AI. |
 
-### Alasan sengaja tidak menggunakan lebih banyak AI (*boundary setting*)
+### Alasan sengaja tidak menggunakan lebih banyak AI (*stopping boundary*)
 
-Saya secara sadar menetapkan batas berhenti (*stopping boundary*) dalam penggunaan AI pada tiga titik krusial berikut:
+1. **Menjaga keaslian relasi sebaya (*peer trust*):** Dalam koordinasi dengan teman divisi di DINAMIKA 2026, kakak tingkat di KPA-ITB, maupun teman sekelompok tugas besar, kepercayaan lahir dari respons yang tulus dan spontan. Mendelegasikan balasan chat ke AI justru merusak keakraban dan rasa kepemilikan (*ownership*) atas komitmen yang disepakati.
+2. **Menghindari ketergantungan kognitif dalam refleksi:** AI hanya membantu merapikan kerangka analisis *setelah* kejadian selesai (*post-action reflection*), sehingga proses membaca situasi, bernegosiasi, dan beradaptasi di lapangan tetap melatih kompetensi interpersonal saya sendiri sebagai manusia.
+3. **Menjaga integritas bukti visual:** Saya tidak menggunakan AI generatif untuk membuat gambar percakapan palsu; seluruh artefak visual berasal dari dokumentasi asli yang diverifikasi secara manual.
 
-1. **Tidak menggunakan AI untuk menulis atau membalas pesan interpersonal secara *real-time*:** Dalam percakapan dengan teman kelompok (Kelompok 3 UAS KIPP), kakak tingkat (*Music Director* KPA-ITB), maupun sesama panitia DINAMIKA 2026, penggunaan pesan yang disusun AI akan terasa kaku, tidak wajar, dan mengikis kepercayaan (*trust*) yang bertumpu pada keakraban mahasiswa.
-2. **Tidak menyerahkan penilaian akhir (*self-assessment*) sepenuhnya kepada AI:** Meskipun AI dapat membantu memetakan indikator rubrik, penetapan skor akhir setiap minggu (membedakan 16/20 untuk studi kasus simulasi vs 18–19/20 untuk bukti lapangan terverifikasi) tetap saya putuskan sendiri sebagai bentuk akuntabilitas refleksi diri.
-3. **Tidak menggunakan AI untuk menghasilkan gambar bukti sintetis:** Seluruh artefak visual dalam portofolio ini berasal dari dokumentasi asli (tangkapan layar percakapan WhatsApp, dokumen SOP, dan unggahan Instagram pribadi) guna menjaga kejujuran bukti (*evidence integrity*).
+---
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Memposisikan AI sesuai kapabilitas teknisnya (penataan struktur dan pemetaan konsep) sambil mempertahankan peran manusia sebagai pemilik pengalaman, penjaga empati, dan pengambil keputusan etis. |
-| **Objective & state** | Berhasil menggunakan bantuan AI untuk meningkatkan kejelasan struktur portofolio Quarto tanpa mengorbankan kejujuran akademis maupun keaslian suara penulis. |
-| **Repertoire & language** | Memadukan bahasa analisis akademik yang sistematis pada dokumen laporan dengan tetap mempertahankan gaya komunikasi alami mahasiswa pada interaksi lapangan yang terdokumentasi. |
-| **Response & adaptation** | Menyesuaikan strategi pemanfaatan AI berdasarkan ketersediaan bukti tiap minggu—menggunakan AI untuk mengekstrak pelajaran dari bukti nyata pada Minggu 06, 07, 10, 12, 13 dan membatasinya pada kerangka simulasi berlabel transparan pada Minggu 09 dan 11. |
-| **Agreement/action** | Terbentuk batas kerja (*boundary*) yang jelas antara peran AI sebagai alat bantu refleksi dan tanggung jawab penuh penulis dalam kurasi bukti, perlindungan privasi, serta publikasi repositori akhir. |
-| **Relationship outcome** | Menjaga kepercayaan dalam hubungan interpersonal nyata (karena interaksi manusia tidak digantikan oleh bot) sekaligus membangun hubungan akademik yang transparan dan dapat dipertanggungjawabkan kepada dosen penilai. |
+| **Person & character** | Memposisikan AI sebagai *Translator, Copilot, Mirror,* dan *Coach* sesuai zona risikonya, sambil mempertahankan peran manusia sebagai pemilik pengalaman dan pengambil keputusan akhir. |
+| **Objective & state** | Berhasil mengatasi masalah salah tangkap maksud implisit AI melalui perbaikan *prompt* eksplisit dan audit fakta berlapis sehingga portofolio tetap akurat dan jujur. |
+| **Repertoire & language** | Memadukan struktur penulisan akademik Quarto dengan gaya bahasa mahasiswa yang natural pada bukti percakapan lapangan. |
+| **Response & adaptation** | Beradaptasi ketika melihat keluaran AI terlalu melebih-lebihkan skor (`20/20`) atau salah membaca konteks implisit dengan melakukan koreksi manual dan menurunkan skor ke level yang terkalibrasi. |
+| **Agreement/action** | Terbentuk protokol kerja *human-in-the-loop* yang konsisten di seluruh minggu portofolio: AI menata struktur, manusia memverifikasi fakta, privasi, dan skor. |
+| **Relationship outcome** | Menjaga kepercayaan rekan kolaborasi di dunia nyata (karena interaksi tidak digantikan AI) sekaligus menjaga akuntabilitas akademik kepada dosen penilai. |
+
+---
 
 ## Penggunaan AI
 
-- **Alat dan peran AI:** Menggunakan model bahasa besar (LLM) sebagai mitra perancangan struktur Quarto, pembedah kerangka analisis *AI-Mediated Communication Design*, dan penyunting kejelasan bahasa.
-- **Prompt atau instruksi penting:** Menginstruksikan AI memetakan pengalaman nyata saya dalam membatasi peran AI sepanjang penyusunan portofolio KIPP Minggu 06–13 ke dalam struktur wajib Minggu 14 (*persons/characters*, *AI role & human revision*, *privacy/authority/risk review*, serta *stopping boundary*).
-- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan struktur tabel pemetaan aktor, matriks evolusi *prompt–revision*, dan tinjauan risiko etika yang disusun AI; menyesuaikan seluruh contoh kejadian nyata agar merujuk secara akurat pada riwayat pengerjaan portofolio saya sendiri.
-- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh klaim penggunaan AI konsisten dengan deklarasi pada Minggu 06 hingga Minggu 13 serta menegaskan bahwa tidak ada pesan interpersonal nyata yang didelegasikan kepada AI.
-- **Apa yang tetap dipelajari sebagai manusia:** Memahami bahwa nilai utama penggunaan AI dalam komunikasi bukan pada seberapa banyak teks yang bisa dihasilkan secara otomatis, melainkan pada kedisiplinan manusia dalam menetapkan batas (*boundary*), melindungi privasi orang lain, dan menjaga keaslian relasi antarmanusia.
+- **Alat dan peran AI:** Model bahasa besar (LLM) digunakan sebagai *Translator/Copilot* (penataan struktur Quarto) dan *Mirror/Coach* (pemeriksaan kelengkapan sub-rubrik Minggu 14).
+- **Prompt atau instruksi penting:** *"Susun dokumentasi AI-Mediated Communication Design Minggu 14 berdasarkan pengalaman nyata saya mengoreksi salah tangkap maksud implisit AI, membatasi AI pada Zona Hijau dan Kuning, serta menjaga Zona Merah tetap 100% komunikasi manusia."*
+- **Bagian output yang digunakan, diubah, atau ditolak:** Menggunakan kerangka tabel *traffic-light risk zones* dan matriks *human-in-the-loop*; menyesuaikan seluruh contoh koreksi agar merujuk secara spesifik pada revisi Minggu 07, Minggu 12, dan kalibrasi skor mandiri saya.
+- **Pemeriksaan accuracy, privacy, dan authority:** Memastikan seluruh klaim konsisten dengan deklarasi AI pada minggu-minggu sebelumnya serta menegaskan tidak ada komunikasi interpersonal *real-time* yang didelegasikan kepada AI.
+- **Apa yang tetap dipelajari sebagai manusia:** AI tidak bisa membaca maksud implisit manusia secara akurat tanpa konteks eksplisit; nilai utama komunikasi bermediasi AI terletak pada disiplin manusia melakukan verifikasi fakta, menjaga privasi, dan memegang kendali penuh atas relasi antarmanusia.
+
+---
+
+## Feedback dan tindak lanjut
+
+- **Feedback yang diterima:** Evaluasi rubrik Minggu 14 menekankan perlunya pemetaan peran AI (*Mirror, Coach, Translator, Copilot, Mediator, Delegate*), pemisahan zona risiko, bukti konkret revisi manusia atas keluaran AI, dan *stopping boundary* yang jelas.
+- **Adaptation/replay:** Menambahkan tabel zona risiko (*Hijau, Kuning, Merah*), bukti lima koreksi konkret manusia atas kesalahan tafsir implisit dan skor AI, serta kalibrasi skor akhir ke `18 / 20`.
+- **Next practice:** Membiasakan menulis konteks, batasan fakta, dan larangan mengarang detail secara eksplisit sejak *prompt* pertama serta menyimpan arsip draf sebelum–sesudah revisi AI.
+
+---
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 4 | Memetakan hubungan dan batas peran antara penulis manusia, asisten LLM, dosen penilai, dan pihak ketiga dalam artefak komunikasi secara jelas. |
-| **Objective & State** | 4 | Menjaga keseimbangan antara efisiensi penyusunan struktur dokumen Quarto dan keaslian pengalaman komunikasi interpersonal. |
-| **Repertoire, Language & AI** | 3 | Mendokumentasikan peran AI, evolusi *prompt*, serta revisi manusia secara transparan di seluruh rangkaian portofolio, dengan ruang pengembangan berupa lampiran log *prompt* visual tambahan. |
-| **Response & Adaptation** | 4 | Menerapkan strategi berbeda secara adaptif antara minggu yang memiliki bukti lapangan dan minggu simulasi agar integritas akademik tetap terjaga. |
-| **Agreement, Action & Relationship** | 3 | Menetapkan *stopping boundary* yang tegas terhadap privasi dan interaksi *real-time* manusia sehingga kepercayaan relasi tetap terjaga. |
+| **Person & Character** | 4 | Memetakan batas peran antara penulis manusia, asisten LLM, dosen penilai, dan pihak ketiga dalam bukti komunikasi secara tegas. |
+| **Objective & State** | 4 | Mengatasi celah salah tangkap maksud implisit AI melalui perbaikan konteks eksplisit dan verifikasi fakta lapangan. |
+| **Repertoire, Language & AI** | 3 | Menetapkan peran AI berbasis zona risiko (Hijau/Kuning vs Merah) dan mencatat koreksi manusia secara jujur, meski log *diff* per kalimat tidak diarsipkan terpisah. |
+| **Response & Adaptation** | 4 | Secara aktif menolak skor berlebihan (`20/20`) dan mengoreksi asumsi implisit AI sebelum dokumen diunggah ke repositori. |
+| **Agreement, Action & Relationship** | 3 | Menjaga *Red Zone* tetap 100% komunikasi manusia sehingga kepercayaan rekan tim terjaga; perlu pembiasaan menyimpan log *prompt* sebagai lampiran audit. |
 
-**Total:** 18 / 20
+**Total: 18 / 20**
 
-**Prioritas perbaikan:**  
-Menyimpan arsip ringkas log *prompt* utama pada proyek kolaboratif berikutnya sebagai lampiran audit tambahan apabila diperlukan untuk peninjauan proses kerja.
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
